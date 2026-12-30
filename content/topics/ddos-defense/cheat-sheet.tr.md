@@ -11,3 +11,4 @@
 - Savunma: CDN, scrubbing, rate limiting/uygulama kontrolleri, upstream koordinasyonu.
 - Kontroller farklı darboğazları çözer; tek bir savunma her DDoS’u durdurmaz.
 - Amplifikasyon katları yaklaşıktır ve servis yapılandırmasına göre değişir.
+- **Ek (kaynak dışı):** Yaklaşık bant genişliği katları (US-CERT TA14-017A): DNS ~28–54×, NTP `monlist` ~556,9×, SSDP ~30,8×, CharGEN ~358,8×, Memcached ~10.000–51.000×.

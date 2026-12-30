@@ -10,6 +10,10 @@ Base64URL kodlama şifreleme değildir; payload çoğu JWT türünde okunabilir.
 
 ## Token'ı kabul etmeden önce
 
-JWT'nin yapısını çözmek, doğrulamanın yerini tutmaz. Sunucu imzayı, beklenen issuer/audience değerlerini ve süreyi denetlemelidir; hatalı doğrulama örnekleri [güvenli JWT doğrulama](topic:jwt-validation) konusunda ele alınır. OIDC ID token'ı ile OAuth access token'ı farklı amaç ve hedef kitlelere sahiptir; birbirinin yerine kabul edilmemelidir. Uzun ömürlü token'ı iptal etmek zor olabilir, bu yüzden süre, anahtar ve [oturum güvenliği](topic:session-security) birlikte tasarlanır.
+JWT'nin yapısını çözmek, doğrulamanın yerini tutmaz. Sunucu imzayı, beklenen issuer/audience değerlerini ve süreyi denetlemelidir; hatalı doğrulama örnekleri [güvenli JWT doğrulama](topic:jwt-validation) konusunda ele alınır.
+
+**Ek açıklama (kaynak dışı):** OIDC ID token'ı doğrulanırken en az şunlar denetlenir: imza; `iss` beklenen sağlayıcı mı; `aud` istemcinin kendi `client_id` değerini içeriyor mu; `exp` geçmemiş mi; ve `nonce` claim'i istemcinin kimlik doğrulama isteğinde gönderdiği değerle aynı mı. `nonce` kontrolü, yakalanmış bir ID token'ın tekrar kullanılmasını (replay) önlemeye yardım eder.
+
+OIDC ID token'ı ile OAuth access token'ı farklı amaç ve hedef kitlelere sahiptir; birbirinin yerine kabul edilmemelidir. Uzun ömürlü token'ı iptal etmek zor olabilir, bu yüzden süre, anahtar ve [oturum güvenliği](topic:session-security) birlikte tasarlanır.
 
 _Teknik netleştirme:_ JWT bir taşıma biçimidir; kimlik kanıtı olup olmadığı issuer, audience, imza ve protokol bağlamına göre belirlenir.

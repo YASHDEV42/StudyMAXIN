@@ -6,6 +6,8 @@ setuid/setgid çalıştırılabilir dosyanın etkin kimliğini değiştirebilir.
 
 Yanlış izinler, geniş sudo kuralı, yazılabilir servis ikilisi veya güvenilmeyen `PATH` ayrıcalıklı davranışa giden bir yol oluşturabilir. Dirty COW tarihsel olarak Linux copy-on-write yarışındaki hatanın yerel ayrıcalık yükseltmesine nasıl yol açabileceğini gösterdi; güncel yamalı sistemlerde bu tarihsel açık düzeltilmiştir. Yarış koşulunda zamanlama kritik; TOCTOU’da kontrol ve kullanım arasında nesne değişebilir. Confused deputy (şaşkın vekil), yetkili bileşenin isteği yapanın bağlamını yeterince doğrulamadan yetkisini kullanmasıdır.
 
+**Ek açıklama (kaynak dışı):** Dirty COW, CVE-2016-5195 (2016) kimliğiyle bilinir: Linux çekirdeğinin copy-on-write işleyişindeki bir yarış koşulu, ayrıcalıksız bir kullanıcının salt okunur dosya eşlemelerine (ör. setuid ikilileri veya `/etc/passwd`) yazmasına izin veriyordu.
+
 Savunma başlangıç yetkisini ve kullanılabilir yolu azaltır: gereksiz setuid’i kaldırmak, capability’leri daraltmak, izinleri düzeltmek, yamaları uygulamak, kontrol ve kullanım işlemlerini güvenli/atomik yapmak, ayrıcalıklı eylemleri kaydetmek. Bir yerel ayrıcalık açığı, saldırganın sisteme zaten kod çalıştırma veya hesap erişimi elde etmiş olmasını gerektirebilir; önkoşulu belirtmeden “uzaktan root” diye tanımlamak yanlıştır.
 
 Ele geçirilmiş sürecin yetkisini sınırlamak için [sandbox ve izolasyon](topic:sandboxing-isolation) mekanizmaları uygulanır.

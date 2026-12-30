@@ -13,7 +13,7 @@ Haftanın alıştırmaları aynı temel beceriyi ölçer: sistem neden başarıs
 
 ## Çözümlü alıştırmalar 7–12
 
-7. **Aşırı veri ve toplu atama:** Yanıtta parola özeti/bakiye dönmesi aşırı veri açığa çıkarmadır; yalnızca izinli yanıt alanlarını seçin. İstekle `role=admin` yazılabilmesi mass assignment’tır; yalnızca izin verilen girdi alanlarını güncelleyin.
+7. **Aşırı veri ve toplu atama:** Yanıtta parola özeti/bakiye dönmesi aşırı veri açığa çıkarmadır; yalnızca izinli yanıt alanlarını seçin. İstekle `role=admin` yazılabilmesi mass assignment’tır; yalnızca izin verilen girdi alanlarını güncelleyin. **Ek açıklama (kaynak dışı):** OWASP API Security Top 10’un 2023 sürümünde bu iki risk (2019’daki Excessive Data Exposure ve Mass Assignment) **API3:2023 Broken Object Property Level Authorization (BOPLA)** başlığında birleştirildi.
 8. **Token bucket hesabı:** Nadir beş denemelik burst için `b=5`; uzun vadede dakikada bir deneme için `r=1/60` token/saniye seçilir. İlk dolu kova ve bir saatlik yenileme birlikte yaklaşık 65 denemeye izin verebilir; tam sayım zaman aralığının uç noktalarına bağlıdır. Dağıtık denemeyi azaltmak için hesap bazında da sınır koyun; IP sınırının NAT ve meşru kullanıcı etkisini değerlendirin.
 9. **Şifrelenmiş pickle:** Şifreleme tek başına bütünlük sağlamaz; kimlik doğrulamalı şifreleme bile güvenilmeyen pickle’ı çözmenin riskini ortadan kaldırmaz. Güvenli tasarım yalın JSON verisi, şema doğrulaması ve gerekiyorsa MAC’tir.
 10. **IMDSv2:** PUT ile token ve sonraki istekte özel başlık şartı, basit GET SSRF’sini metadata erişiminden alıkoyabilir. Bu, SSRF’nin kök nedenini kapatmaz; en az yetki ve ağ kısıtlaması da gerekir.

@@ -10,6 +10,8 @@ Kanıtlar üç ana grupta düşünülür: bilinen sır (parola veya PIN), sahip 
 
 Biyometrik doğrulama 1:1 karşılaştırmadır: örnek, iddia edilen kişinin kayıtlı örneğiyle kıyaslanır. Biyometrik tanımlama 1:N aramadır ve çok sayıda kayıt içinden eşleşme arar; arama kümesi büyüdükçe yanlış eşleşme olasılığı önem kazanır. Sistemler benzerlik eşiği kullanır. Yanlış kabul oranını (FAR) azaltacak kadar katı eşik, gerçek kullanıcıyı reddetme oranını (FRR) yükseltebilir. Dolayısıyla doğruluk, güvenlik ve kullanım kolaylığı birlikte değerlendirilir.
 
+**Ek açıklama (kaynak dışı):** FAR (False Acceptance Rate), yetkisiz kişinin yanlışlıkla kabul edilme oranıdır; FRR (False Rejection Rate), yetkili kişinin yanlışlıkla reddedilme oranıdır. Eşik değiştikçe biri azalırken diğeri artar. İki eğrinin kesiştiği, yani FAR = FRR olduğu noktaya **CER (Crossover Error Rate)** veya **EER (Equal Error Rate)** denir. Farklı biyometrik sistemleri karşılaştırırken CER/EER değeri düşük olan sistem daha doğrudur.
+
 ## Biyometri parola değildir
 
 Biyometrik özellikler değiştirilemeyen ve çoğu zaman gizli olmayan özelliklerdir. Bu nedenle parmak izini ağ üzerinden sunucuya parola gibi göndermek iyi bir model değildir. Daha güvenli kullanımda biyometri cihazdan çıkmaz; cihazın korunan özel anahtarını yerel olarak kullanıma açar. Passkey yaklaşımı bu fikri uygular, ancak cihazın ele geçirilmesi, hesap kurtarma ve oturum hırsızlığı gibi riskleri ortadan kaldırmaz. Akıllı kart ve EMV örneğinde kartın ürettiği kriptografik kanıt “sahip olunan şey”, PIN ise “bilinen şey” olabilir.

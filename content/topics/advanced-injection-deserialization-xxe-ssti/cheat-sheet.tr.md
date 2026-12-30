@@ -8,6 +8,8 @@
 
 - Serileştirme veriyi bayta; serileştirmeden çıkarma baytı nesneye dönüştürür. Nesne kurulumu pasif olmayabilir.
 - Şifreleme gizlilik sağlar; bütünlük için MAC/imza gerekir. MAC anahtarı istemcide bulunmamalı; karşılaştırma sabit zamanlı olmalı.
+- **Ek (kaynak dışı):** AEAD kipleri (ör. AES-GCM, ChaCha20-Poly1305) gizlilik ve bütünlüğü birlikte sağlar; yine de güvenilmeyen `pickle` verisini güvenli yapmaz.
+- **Ek (kaynak dışı):** `pickle` tehlikesi `pickle.loads` (unpickling) anındadır: `__reduce__` ile belirlenen çağrılabilir nesne o anda çalışır.
 - XXE ve SSRF kesişebilir: XML parser dış URL’ye gidebilir. Dış varlık kapatmak temel önlemdir.
 - SSTI sunucuda, XSS tarayıcıda yürür; bağlam ve düzeltme yeri farklıdır.
 - Girişin oturum açmış kullanıcıdan gelmesi onu güvenilir yapmaz. Parser varsayılanlarını ayrıca denetle.

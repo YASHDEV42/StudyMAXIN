@@ -8,4 +8,6 @@ Tarayıcı veya mobil uygulama gibi public client, güvenilir biçimde saklayabi
 
 Scope, devredilen yetkinin kapsamıdır. Yalnızca fotoğraf okumak isteyen istemciye silme veya tüm hesap erişimi verilmemelidir; bu [en az yetki](topic:access-control-models) ilkesinin token düzeyindeki karşılığıdır. Bearer token'ı kim sunarsa kullanabilir, bu nedenle URL, günlük veya tarayıcı geçmişine koymayın. Kısa süre, dar kapsam, güvenli saklama ve iptal/yenileme stratejisi önemlidir. TLS aktarım kanalını korur, ancak uç cihazda çalınan token'ı etkisizleştirmez.
 
+**Ek açıklama (kaynak dışı):** **Refresh token** uzun ömürlüdür ve kullanıcıyı yeniden onaya göndermeden yeni, kısa ömürlü access token almak için yalnızca token uç noktasına sunulur. Değeri yüksek olduğundan her kullanımda döndürülmeli (rotation) veya istemciye bağlanmalı ve iptal edilebilmelidir. Kullanıcı olmadan makineden makineye (servis–servis) erişim için **client credentials** akışı kullanılır; istemci kendi kimliğiyle token alır. **Implicit** ve **resource owner password credentials** akışları OAuth 2.0 Security BCP tarafından önerilmez ve OAuth 2.1'de kaldırılmıştır; yerlerine PKCE'li Authorization Code kullanılır.
+
 _Öğretim örneği:_ Fotoğraf baskı uygulaması `photos.read` ister. Bu, kullanıcı parolasını vermekten ve tüm fotoğraf hesabına yetki tanımaktan daha sınırlıdır.

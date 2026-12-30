@@ -1,9 +1,24 @@
-## Bir hesaptan daha güçlü yetkiye geçiş
+## ميّز نوع التصعيد وشرط البداية
 
-Yatay yükseltme, aynı yetki düzeyindeki başka kullanıcı/hesabın kaynaklarına erişme; dikey yükseltme daha yüksek ayrıcalık edinmedir. Linux dosya izinleri sahip, grup ve diğerleri için okuma-yazma-çalıştırma bitleri verir. Root geniş yetkiye sahiptir; bu yüzden tek parça “root ya da hiç” modelinin yerine Linux capabilities belirli ayrıcalıkları bölüştürebilir. Ancak çok geniş capability veya gereksiz ayrıcalık taşıyan süreç yine ciddi risk oluşturur.
+التصعيد الأفقي (yatay yükseltme) هو الوصول إلى صلاحيات أو موارد مستخدم/حساب آخر في المستوى نفسه، أما التصعيد العمودي (dikey yükseltme) فهو الانتقال إلى دور أقوى أو امتياز أعلى. تحدد أذونات Linux القراءة والكتابة والتنفيذ لكل من المالك والمجموعة والآخرين. ويملك root صلاحيات واسعة؛ ولذلك بدلاً من نموذج «root أو لا شيء» يمكن لـ capabilities أن تمنح العمليات أجزاء محددة من هذه القوة. لكن capability غير ضرورية أو واسعة جداً، أو عملية تحمل امتيازات زائدة، تُخلّ بمبدأ أقل امتياز وتبقى خطراً جدياً.
 
-setuid/setgid çalıştırılabilir dosyada etkin kimlik değiştirir; dosya sahibi root ise program yükseltilmiş etkin kimlikle çalışabilir. Güvenilmeyen girdiyi güvenli işlemeyen veya ortam değişkenine, dosya yoluna, geçici dosyaya güvenen setuid programı tehlikelidir. Sticky bit ortak yazılabilir dizinde kullanıcıların başkasının dosyasını silmesini sınırlayan klasik örnektir; işlevi dizin/dosya bağlamına göre anlaşılmalıdır. Windows tarafında token kullanıcı ve grupları, ayrıcalıkları ve erişim belirteçlerini taşır; SYSTEM ve UAC farklı güven bağlamlarıdır, UAC her zaman bir “güvenlik sınırı” değildir.
+يمكن لـ setuid/setgid أن يغيّر الهوية الفعلية effective identity للملف التنفيذي؛ فإذا كان مالك الملف root فقد يعمل البرنامج بهوية فعلية مرتفعة. لذلك يجب على البرامج ذات الامتياز أن تعالج الإدخال ومتغيرات البيئة ومسارات الملفات والملفات المؤقتة بعناية؛ وبرنامج setuid الذي لا يعالج الإدخال غير الموثوق بأمان أو يثق بهذه العناصر خطير. ويحدّ sticky bit من سلوك حذف الملفات في الأدلة المشتركة القابلة للكتابة، فيمنع المستخدمين من حذف ملفات غيرهم، وهو مثال كلاسيكي تُفهم وظيفته بحسب سياق الدليل/الملف. وفي Windows يحمل access token (erişim token’ı) سياق المستخدم والمجموعات والامتيازات؛ وSYSTEM حساب عالي الامتياز. يساعد UAC على ضبط العمليات المرفوعة الصلاحية، لكن لا ينبغي اعتباره في كل الحالات حدّاً أمنياً مستقلاً.
 
-Yanlış yapılandırmalar (yazılabilir servis dosyası, geniş sudo kuralı, güvensiz PATH veya izinler) saldırı önkoşulunu hazırlar. Dirty COW, Linux çekirdeğinin copy-on-write yolundaki yarış kusurunun yerel ayrıcalık yükseltmeye nasıl dönüşebileceğini gösteren tarihsel örnektir; güncel sistemlerde yamalanmış olmalıdır. Yarış koşulu, eşzamanlı işlemler beklenmeyen sırada ilerleyince doğar; TOCTOU’da kontrol edilen dosya/nesne ile sonra kullanılan aynı kalmayabilir. Şaşkın vekil, yetkili bileşenin isteği yapanın yetkisini doğru bağlamadan kullanmasıdır.
+الأذونات الخاطئة، أو قاعدة sudo واسعة، أو ملف خدمة تنفيذي قابل للكتابة، أو `PATH` غير موثوق، كلها قد تفتح طريقاً إلى سلوك ذي امتياز وتهيئ الشرط المسبق للهجوم. وقد أظهر Dirty COW تاريخياً كيف يمكن لخطأ سباق في آلية copy-on-write في نواة Linux أن يؤدي إلى تصعيد امتياز محلي؛ وهذه الثغرة التاريخية مُصلحة في الأنظمة الحديثة المرقّعة. في حالة السباق race condition (yarış koşulu) يكون التوقيت حاسماً، إذ تتقدم العمليات المتزامنة بترتيب غير متوقع؛ وفي TOCTOU قد يتغير الكائن بين الفحص والاستخدام، فلا يبقى الملف المفحوص هو نفسه المستخدم لاحقاً. أما النائب المرتبك confused deputy (şaşkın vekil) فهو مكوّن ذو صلاحية يستخدم صلاحيته من دون أن يتحقق بشكل كافٍ من سياق من طلب منه ذلك.
 
-Savunma: en az ayrıcalık, küçük capability kümesi, güvenli dosya izinleri, yamalı çekirdek, atomik dosya işlemleri, güvenilir yol çözümleme, ayrıcalıklı kodu azaltma ve denetim. Her olguda saldırganın başlangıç erişimini ve yükselme yolunu ayır; “local” olmak zararsız değildir, fakat yerel açık koşulu ağdan doğrudan sömürüldüğü anlamına da gelmez.
+**توضيح خارج المصدر:** تُعرف Dirty COW بالمعرّف CVE-2016-5195 (عام 2016): كانت حالة سباق في معالجة copy-on-write داخل نواة Linux تسمح لمستخدم بلا امتيازات بالكتابة إلى تعيينات ملفات للقراءة فقط (مثل ملفات setuid التنفيذية أو `/etc/passwd`).
+
+الدفاع يقلل الصلاحية الابتدائية والطرق القابلة للاستخدام: إزالة setuid غير الضروري، وتضييق capabilities، وتصحيح الأذونات، وتطبيق الترقيعات وإبقاء النواة محدّثة، وجعل عمليتي الفحص والاستخدام آمنتين/ذريّتين (atomic)، وحل المسارات بشكل موثوق، وتقليل الشيفرة ذات الامتياز، وتسجيل الإجراءات ذات الامتياز وتدقيقها. وقد تتطلب ثغرة امتياز محلية أن يكون المهاجم قد حصل مسبقاً على تنفيذ شيفرة أو وصول إلى حساب على النظام؛ لذلك من الخطأ وصفها بـ«root عن بُعد» من دون ذكر هذا الشرط المسبق. فكون الثغرة «محلية» لا يعني أنها غير ضارة، لكنه لا يعني أيضاً أنها تُستغل مباشرة من الشبكة؛ وفي كل حالة افصل بين الوصول الابتدائي للمهاجم وطريق التصعيد.
+
+لتقييد صلاحية العملية المخترقة تُطبَّق آليات [sandbox والعزل](topic:sandboxing-isolation).
+
+## مصطلحات تركية أساسية
+
+| المصطلح بالإنجليزية   | المقابل التركي    |
+| --------------------- | ----------------- |
+| horizontal escalation | (Yatay yükseltme) |
+| vertical escalation   | (Dikey yükseltme) |
+| access token          | (Erişim token’ı)  |
+| race condition        | (Yarış koşulu)    |
+| confused deputy       | (Şaşkın vekil)    |
+| least privilege       | (En az ayrıcalık) |

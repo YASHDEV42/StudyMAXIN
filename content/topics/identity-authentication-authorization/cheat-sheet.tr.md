@@ -18,5 +18,6 @@
 - Biyometrik doğrulama 1:1; tanımlama 1:N aramadır.
 - FAR: yetkisizin yanlış kabul edilmesi. FRR: yetkilinin yanlış reddedilmesi.
 - Eşiği sıkılaştırmak FAR'ı azaltabilir, FRR'yi artırabilir.
+- (Kaynak dışı) **CER/EER:** FAR = FRR olduğu kesişim noktası; CER/EER düşük olan biyometrik sistem daha doğrudur.
 - Biyometri tercihen cihazda kalır ve korunan anahtarı açar; sunucuya parola gibi gönderilmez.
 - Yetkilendirme denetimi her kaynak/işlem için yapılmalıdır; bu, en az yetkiyi destekler.

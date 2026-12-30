@@ -1,11 +1,24 @@
-## Bellek hataları neden güvenlik sorunudur?
+## العلاقة بين إدارة الذاكرة والأمن
 
-C ve C++ programcıya bellek ayırma, işaretçiyle adres gösterme ve belleği serbest bırakma esnekliği verir. Bu denetim çekirdek, sürücü ve gömülü sistemlerde değerlidir; fakat dil her erişimin sınır içinde olduğunu otomatik olarak garanti etmez. Dizi sınırını aşma, serbest bırakılmış nesneyi kullanma veya yanlış boyut hesaplama, program çökmeden de veri ya da kontrol akışını bozabilir. C/C++ standardının tanımsız davranış dediği durumlarda derleyici belirli bir sonucu garanti etmez; “makinede genelde böyle oluyor” güvenli varsayım değildir.
+قدرة البرنامج على الوصول إلى الذاكرة في مستوى منخفض تمنحه أداءً عالياً وتحكماً في العتاد، وهذا مفيد في النوى والمشغّلات والأنظمة المدمجة. في C وC++ يدير المبرمج العناوين بالمؤشرات، ويحجز المساحة ويحررها. ولا توقف اللغة في كل الحالات الكتابة خارج الحدود، أو استخدام مؤشر غير صالح، أو الوصول إلى كائن بعد تحريره؛ كما أن حساب الحجم الخاطئ قد يُفسد البيانات أو مسار التحكم من دون أن ينهار البرنامج. وقد تكون النتيجة سلوكاً غير معرّف undefined behavior (tanımsız davranış)، وفيه لا يعد المترجم ولا بيئة التشغيل بنتيجة محددة؛ لذلك فإن عبارة «على جهازي يحدث هذا عادة» ليست افتراضاً آمناً.
 
-Bellek güvenli diller bu hata sınıfını farklı yollarla azaltır. Java, Python ve Go gibi diller çalışma zamanı sınır kontrolleri ve otomatik bellek yönetiminden yararlanır. Rust sahiplik ve ödünç alma kurallarıyla birçok hatalı erişimi derleme sırasında önler; yine de `unsafe` bloklar, mantık hataları veya güvenli olmayan arayüzlerle risk tümüyle yok olmaz. Bellek güvenliği, SQL enjeksiyonu ya da hatalı yetkilendirme gibi diğer açıkları çözmez. Kaynakta Microsoft ve Chromium analizlerinden aktarılan yaklaşık üçte iki–%70 düzeyindeki oranlar, ilgili dönem ve ürün incelemelerinin bulgularıdır; her yazılımın bugünkü evrensel oranı değildir.
+اللغات الآمنة للذاكرة memory-safe (bellek güvenli) تقلل هذه الفئة من الأخطاء بطرق مختلفة. تستخدم Java وPython وGo فحوص حدود في وقت التشغيل وإدارة تلقائية للذاكرة. أما Rust فتمنع عند الترجمة كثيراً من حالات مدة الحياة غير الصالحة والوصول المتزامن الخاطئ بفضل قواعد الملكية ownership (sahiplik) والاستعارة borrowing (ödünç alma). ومع ذلك لا تحل اللغة الآمنة أخطاء منطق التطبيق أو المصادقة أو ثغرات الحقن مثل SQL injection أو التفويض الخاطئ؛ كما أن حدود `unsafe` والواجهات غير الآمنة، حتى مع مكتبات آمنة للذاكرة، تحتاج إلى انتباه، فلا يزول الخطر كلياً. والنسب الكبيرة التي يوردها المصدر (من نحو الثلثين إلى قرابة 70%) تعود إلى تحليلات ثغرات Microsoft وChromium في فترات ومنتجات محددة، وليست ثابتاً عالمياً لكل برنامج اليوم.
 
-Bir süreç çalışırken adres alanı metin/kod, başlatılmış veri, BSS, öbek (heap) ve yığın (stack) gibi bölümlere ayrılır. Tipik düzende kod salt okunur ve çalıştırılabilir; veri alanları okunur-yazılır; öbek dinamik ayırmalara; yığın çağrı çerçeveleri ve yerel değişkenlere hizmet eder. Büyüme yönü ve kesin yerleşim ABI, mimari, derleyici ve ASLR gibi ayarlara bağlıdır; ders şeması kavramsal bir modeldir. NX/DEP veri sayfalarının çalıştırılmasını kısıtlayabilir. Heap ile stack adlarının Türkçede benzer karşılıklarla kullanılması kafa karıştırır: öbek dinamik nesneler, yığın çağrı çerçeveleri içindir.
+يُقسَّم فضاء العناوين مفاهيمياً إلى الشيفرة (text/code) والبيانات المهيأة وBSS والكومة heap (öbek) والمكدس stack (yığın). الشيفرة تكون عادة للقراءة والتنفيذ؛ والبيانات قابلة للقراءة والكتابة؛ والكومة تحمل الحجوزات الديناميكية؛ والمكدس يحمل إطارات استدعاء الدوال والمتغيرات المحلية. ويتغير التخطيط الدقيق واتجاه النمو بحسب المترجم وABI والمعمارية ونظام التشغيل وASLR؛ فالمخطط نموذج مفاهيمي ولا ينبغي اعتباره خريطة حرفية لكل ملف تنفيذي. وتحدّ أذونات الصفحات وNX/DEP من تنفيذ التعليمات من صفحات البيانات. وانتبه إلى أن التسميتين التركيتين متقاربتان وقد تسببان الخلط: öbek للكائنات الديناميكية (heap)، وyığın لإطارات الاستدعاء (stack).
 
-Ağ ayrıştırıcısı örneğinde dışarıdan gelen uzunluk alanı `n` ise, yalnızca `n` değerine inanmak yetmez: `n` ile öğe boyutunu çarparken tamsayı taşması olmamalı, ayrılan alan gerçekten yeterli olmalı ve her okuma sınırı denetlemelidir. Bellek güvenli dil seçimi, statik analiz, sanitizer, fuzzing ve süreç yalıtımı birbirini tamamlayan önlemlerdir; tek başına “dikkatli kod yazacağız” sistematik riski ortadan kaldırmaz. Bu temel, sonraki yığın taşması ve heap hatalarını anlamaya hazırlar.
+**توضيح خارج المصدر:** في x86/x86-64 ينمو المكدس نحو العناوين الأدنى، بينما تتقدم الكتابة داخل المخزن المؤقت buffer نحو العناوين الأعلى. لذلك عند تجاوز سعة مخزن محلي في تخطيط الإطار التقليدي (الذي يستخدم مؤشر الإطار) تصل الكتابة أولاً إلى مؤشر الإطار المحفوظ (EBP/RBP) ثم إلى عنوان العودة المحفوظ؛ وإذا كان كناري المكدس مفعّلاً فهو يقع قبلهما فيتلف أولاً.
 
-**Terimler:** memory safety (bellek güvenliği), undefined behavior (tanımsız davranış), ownership (sahiplik), heap (öbek), stack (yığın).
+من ناحية أمنية، في الشيفرات التي تستقبل إدخالاً غير موثوق مثل محلل الشبكة، يجب فحص الطول والحدود وتحويلات الأعداد ذات الإشارة/بلا إشارة وفيضان الضرب معاً. فإذا كان حقل الطول `n` قادماً من الخارج، فلا يكفي تصديق قيمة `n`: يجب ألا يحدث فيضان عددي عند ضرب `n` في حجم العنصر، وأن تكون المساحة المحجوزة كافية فعلاً، وأن يُفحص الحد عند كل قراءة. وقد يكون الانتقال إلى لغة آمنة للذاكرة أكثر وسائل التخفيف جذرية؛ وإن لم يكن ممكناً فيُقلَّل الأثر بحمايات المترجم والتحليل الساكن والديناميكي وأدوات sanitizer وfuzzing وعزل العمليات مثل seccomp. وتعمل هذه الدفاعات في مراحل مختلفة: منع الخطأ، واكتشافه مبكراً، وتقييد الصلاحيات بعد الاستغلال. أما عبارة «سنكتب شيفرة بعناية» وحدها فلا تزيل الخطر المنهجي.
+
+هذا النموذج للذاكرة أساس لفهم كيف يحدث [تجاوز سعة المكدس](topic:stack-buffer-overflow) وسائر [عيوب الذاكرة](topic:memory-bug-families).
+
+## مصطلحات تركية أساسية
+
+| المصطلح بالإنجليزية | المقابل التركي      |
+| ------------------- | ------------------- |
+| memory safety       | (Bellek güvenliği)  |
+| undefined behavior  | (Tanımsız davranış) |
+| ownership           | (Sahiplik)          |
+| borrowing           | (Ödünç alma)        |
+| heap                | (Öbek)              |
+| stack               | (Yığın)             |

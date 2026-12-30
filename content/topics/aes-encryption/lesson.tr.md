@@ -15,6 +15,8 @@ Başlangıçta durum, ilk tur anahtarıyla XOR’lanır. AES-128’in dokuz tam 
 - **MixColumns:** Her sütun, GF(2⁸) üzerinde sabit bir matrisle çarpılır. Kaynak vektörü `(D4,BF,5D,30)` bu adım sonunda `(04,66,81,E5)` olur. Bir bayttaki fark sütun boyunca yayılır.
 - **AddRoundKey:** Durum ilgili tur anahtarıyla XOR’lanır; gizli anahtarın dönüşüme katıldığı adımdır.
 
+**Ek açıklama (kaynak dışı):** Shannon'un iki tasarım ilkesi bu adımlarla eşleşir. **Karışıklık (confusion)**, anahtar ile şifreli metin arasındaki ilişkiyi gizler; AES'te bunu esas olarak doğrusal olmayan S-box (SubBytes) sağlar. **Yayılma (diffusion)**, her düz metin bitinin etkisini çok sayıda şifreli metin bitine dağıtır; AES'te bunu ShiftRows ve MixColumns sağlar. Yayılmanın gözlenen sonucu çığ etkisidir. AddRoundKey ise gizli anahtarı bu karışıma katar.
+
 Son turda MixColumns yoktur. Çözme, bu işlemlerin terslerini ters sırada uygular; AddRoundKey değişmeden kalır, çünkü XOR kendi tersidir.
 
 ## Tur anahtarı nereden gelir?

@@ -12,5 +12,6 @@
 - İmza bütünlüğe yardım eder; gizlilik sağlamaz.
 - JWT doğrulama adımları için [ayrı konuya](topic:jwt-validation) bakın.
 - ID token ve access token farklı kullanım ve audience'a sahiptir.
+- (Kaynak dışı) ID token doğrulama: imza + `iss` beklenen sağlayıcı + `aud` = kendi `client_id` + `exp` geçmemiş + `nonce` istekte gönderilenle aynı (replay'e karşı).
 - Geçerli imza, token'ın yanlış API veya işlem için kullanılmasını tek başına engellemez.
 - Uzun ömürlü JWT'nin iptali zordur; kısa süre ve oturum/token yaşam döngüsü gerekir.

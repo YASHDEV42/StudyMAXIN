@@ -5,6 +5,7 @@
 ### Hızlı kararlar: 15 alıştırma
 
 1. **Hastane fidye yazılımı:** erişilebilirlik kesin etkilenir; gizlilik ancak veri sızdıysa; bütünlük ancak veri değişti/yok olduysa.
+   - (Kaynak dışı) Birçok hoca dosyanın şifreli metinle üzerine yazılmasını da yetkisiz değişiklik (bütünlük) sayar: sınavda erişilebilirliği kesin yaz, bütünlük görüşünü açıkla.
 2. **Gizli algoritma:** algoritmanın gizliliği güvenlik kanıtı değildir. Kerckhoffs’a göre anahtar gizli kalmalıdır.
 3. **Saldırı yüzeyi:** gereksiz API, SDK izinleri ve geniş WebView yetkilerini kapat/sınırla.
 4. **STRIDE eşlemesi:** yetki yükseltme → yetkilendirme; inkâr → güvenilir denetim izi ve kanıt.

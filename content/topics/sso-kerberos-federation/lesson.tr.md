@@ -10,6 +10,8 @@ Kerberos, parola bilgisini her hizmete tekrar göndermeden ağda kimlik doğrula
 
 Biletin çalınması geçerlilik süresi boyunca risk yaratabilir; zaman damgası tek başına her tekrar kullanım veya uç cihaz saldırısını yok etmez. Bilet süreleri, istemci/sunucu saat eşleşmesi, KDC güvenliği ve iptal/yenileme tasarımı önemlidir.
 
+**Ek açıklama (kaynak dışı):** Kerberos yalnızca simetrik anahtarlar kullanır. Mesaj adımları şöyledir: (1) **AS-REQ/AS-REP:** istemci AS'den TGT ve bir oturum anahtarı alır; TGT, KDC'nin `krbtgt` hesabının anahtarıyla şifrelenmiştir, bu yüzden istemci onu okuyamaz, yalnızca taşır. (2) **TGS-REQ/TGS-REP:** istemci TGT ile birlikte bir authenticator gönderir ve hedef hizmetin anahtarıyla şifrelenmiş hizmet biletini alır. (3) **AP-REQ:** istemci hizmet biletini ve yeni bir authenticator'ı hizmete sunar. Authenticator zaman damgası taşıdığından istemci, KDC ve hizmet saatleri eşleşmiş olmalıdır (tipik tolerans ±5 dakika); bu, yakalanan mesajın tekrar oynatılmasını (replay) zorlaştırır.
+
 ## Federasyon ve protokol ayrımı
 
 Federasyon, farklı kurumların önceden tanımlanmış güven ve protokol kurallarıyla kimlik beyanlarına dayanmasıdır. SAML ve OpenID Connect federatif girişte kullanılabilir. OAuth ise esas olarak bir uygulamaya kullanıcı adına sınırlı kaynak erişimi devreder; kimlik doğrulama ile yetki devrini karıştırmamak gerekir. Ayrıntı için [OAuth yetkilendirmeye](topic:oauth-authorization) bakın. Her protokolde güven, doğru yapılandırma ve taraflar arası doğrulama koşullarına bağlıdır.

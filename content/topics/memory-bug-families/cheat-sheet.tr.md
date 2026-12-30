@@ -1,6 +1,7 @@
 ## Sınav özeti
 
 - Format string: dış girdi biçim şablonu olarak yorumlanır; sabit şablon kullan.
+- Format string mekanizması (kaynak dışı): `%x`/`%p` yığını sızdırır, `%s` saldırganın etkilediği adresten okur (veya çökertir), `%n` yazdırılan bayt sayısını belleğe yazar → keyfi yazma. Düzeltme: `printf("%s", input)` + `-Wformat-security`.
 - Tamsayı taşması: boyut hesabını bozup küçük tahsis/büyük yazma doğurabilir. Çarpma öncesi sınır denetle.
 - Use-after-free: serbest bırakılan nesneye eski işaretçiyle erişim.
 - Heap overflow: heap nesnesinin sınırının dışına yazma; komşu tahsisler etkilenebilir.

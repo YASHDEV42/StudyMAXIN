@@ -9,4 +9,4 @@
 - Her senaryoda önkoşul, kök neden, etki, savunma ve artık riski belirt.
 
 - Tek taşma savunmaları aşamazsa olası ek önkoşullardan biri bilgi sızıntısıdır; adres/kanarya sızıntısı bazı rastgeleleştirme ve canary varsayımlarını zayıflatır.
-- XZ (CVE-2024-3094) build/release zinciri vakasıdır; SolarWinds dağıtım zinciri örneğidir; ikisini Thompson’ın derleyici self-propagation tekniğiyle özdeşleştirme.
+- XZ (CVE-2024-3094) build/release zinciri vakasıdır; SolarWinds bir build sistemi ele geçirme vakasıdır (SUNSPOT, Orion derlenirken SUNBURST arka kapısını koda enjekte etti; ardından imzalı güncelleme müşterilere dağıtıldı); ikisini Thompson’ın derleyici self-propagation tekniğiyle özdeşleştirme.

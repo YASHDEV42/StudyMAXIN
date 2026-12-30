@@ -6,6 +6,7 @@
 - Sticky bit ortak yazılabilir dizinde dosya silmeyi sınırlar.
 - Windows token yetki bağlamını taşır; UAC yükseltilmiş işlemleri denetler.
 - Dirty COW: tarihsel yerel kernel yarış kusuru; güncel sistemde yamalıdır.
+- Ek (kaynak dışı): Dirty COW = CVE-2016-5195 (2016); Linux çekirdeği copy-on-write yarış koşulu, ayrıcalıksız kullanıcının salt okunur dosya eşlemelerine (setuid ikilisi, `/etc/passwd`) yazmasına izin verdi.
 - TOCTOU: kontrol ile kullanım arasında nesne değişir. Confused deputy: yetkili vekil isteği yapanı doğru bağlamaz.
 - En az ayrıcalık, yamalar, dar capability, güvenli izinler ve atomik işlemler.
 

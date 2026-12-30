@@ -6,9 +6,11 @@
 
 Serileştirme, bellekteki bir nesneyi depolama veya aktarım için bayt dizisine dönüştürür; serileştirmeden çıkarma ise bu baytlardan nesne kurar. JSON gibi yalın veri biçimleri genellikle nesne grafiğini ve çalıştırılabilir davranışı yeniden üretmez. Buna karşılık `pickle` veya bazı dil içi nesne biçimleri, türleri ve nesne kurulurken otomatik çağrılan metotları yeniden oluşturabilir.
 
-Güvenilmeyen bir çerezi bu tür mekanizmayla çözmek, saldırganın veriyi özel geri çağrıları tetikleyecek biçimde kurmasına yol açabilir. Python örneğinde `pickle` sırasında `__reduce__` davranışı; Java, PHP ve .NET örneklerinde nesne kurulum callback’leri veya gadget zincirleri açıklanır. Saldırganın kendi kodunu yüklemesi gerekmez: uygulamada zaten bulunan bileşenlerin çağrı sırasını beklenmedik biçimde tetikleyebilir. Sonuç, koşullara göre veri okuma, yetki kötüye kullanımı veya uzaktan kod çalıştırmaya kadar çıkabilir.
+Güvenilmeyen bir çerezi bu tür mekanizmayla çözmek, saldırganın veriyi özel geri çağrıları tetikleyecek biçimde kurmasına yol açabilir. Python örneğinde tehlike, serileştirmeden çıkarma (unpickling) anında, yani `pickle.loads` çağrısındadır: veri, saldırganın `__reduce__` ile belirlediği çağrılabilir nesneyi (ör. `os.system`) argümanlarıyla birlikte o anda çalıştırır. Java, PHP ve .NET örneklerinde nesne kurulum callback’leri veya gadget zincirleri açıklanır. Saldırganın kendi kodunu yüklemesi gerekmez: uygulamada zaten bulunan bileşenlerin çağrı sırasını beklenmedik biçimde tetikleyebilir. Sonuç, koşullara göre veri okuma, yetki kötüye kullanımı veya uzaktan kod çalıştırmaya kadar çıkabilir.
 
 Temel kural, güvenilmeyen girdiyi zengin nesne serileştiricileriyle çözmemektir. Yalın veri biçimi kullanın; JSON’u da alan, tür, uzunluk ve beklenen değerler açısından şema ile doğrulayın. Verinin kurcalanmadığını doğrulamak gerekiyorsa, güvenilir anahtarla MAC veya imza kullanın. Şifreleme gizliliği sağlar; tek başına bütünlük sağlamaz. İmza/MAC kontrolü, tehlikeli serileştirme tasarımını güvenli hâle getirmek için mazeret değildir. Karşılaştırmada sabit zamanlı fonksiyon kullanın; anahtarı istemciye vermeyin.
+
+**Ek açıklama (kaynak dışı):** AES-GCM veya ChaCha20-Poly1305 gibi AEAD (doğrulanmış şifreleme) kipleri gizlilik ve bütünlüğü birlikte sağlar. Yine de güvenilmeyen kaynaktan gelen `pickle` verisini güvenli hâle getirmez.
 
 ## XXE: XML ayrıştırıcısının dış kaynak erişimi
 

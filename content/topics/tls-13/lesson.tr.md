@@ -6,6 +6,8 @@ TLS (Transport Layer Security), HTTPS bağlantısının güvenlik protokolüdür
 
 İstemci `ClientHello` içinde sürüm ve algoritma seçenekleriyle geçici ECDHE açık değerini gönderir. Sunucu `ServerHello` ve kendi geçici değerini yollar. Taraflar ortak sırrı yerel hesaplar; sır ağdan geçmez. Bu sırdan el sıkışma anahtarları türetilir. Şifreli el sıkışma içinde sunucu sertifikasını ve `CertificateVerify` imzasını gönderir. İstemci sertifika zincirini, alan adını ve el sıkışma imzasını doğrular. İki tarafın `Finished` mesajı, el sıkışma içeriğinin değiştirilmediğini doğrular. Sonrasında HTTP kayıtları AES-GCM veya ChaCha20-Poly1305 gibi AEAD ile korunur.
 
+**Ek açıklama (kaynak dışı):** `ServerHello`'dan sonra sunucu sırasıyla `EncryptedExtensions`, `Certificate`, `CertificateVerify` ve `Finished` mesajlarını gönderir; bunların hepsi el sıkışma anahtarlarıyla şifrelidir. İstemci anahtar paylaşımını ilk mesajda gönderdiği için tam TLS 1.3 el sıkışması **1-RTT** sürer; TLS 1.2'de tam el sıkışma **2-RTT** gerekiyordu.
+
 `TLS_AES_256_GCM_SHA384` adı TLS 1.3’te veri şifresini, GCM kipini ve SHA-384’ü belirtir. Anahtar değişimi ile sertifika imza algoritması takım adının dışındadır; seçenekleri azaltmak hatalı yapılandırma olasılığını da düşürür. `openssl s_client` çıktısında sertifika zinciri ve `Verification: OK` görülebilir; bu sonuç ilgili istemcinin o anda yaptığı doğrulamayı gösterir.
 
 ## Anahtar türetme ve nonce
