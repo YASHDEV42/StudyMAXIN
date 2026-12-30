@@ -1,0 +1,75 @@
+{
+  "id": "privacy-gdpr-kvkk-principles",
+  "courseId": "information-systems-security",
+  "chapterId": "week-11",
+  "title": {
+    "tr": "Hukuki Çerçeve: GDPR ve KVKK İlkeleri, İlgili Kişi Hakları ve Tasarımdan Gizlilik",
+    "ar": "الإطار القانوني: مبادئ GDPR وKVKK وحقوق صاحب البيانات والخصوصية بالتصميم"
+  },
+  "order": 150,
+  "prerequisites": [],
+  "related": [
+    "security-governance-ethics-law",
+    "security-design-principles",
+    "privacy-differential-privacy-homomorphic"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الإطار القانوني: مبادئ GDPR وKVKK وحقوق صاحب البيانات والخصوصية بالتصميم",
+      "summary": "درس يشرح مبادئ GDPR وKVKK وحقوق صاحب البيانات والخصوصية بالتصميم وبالافتراض.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 6,
+              "to": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Hukuki Çerçeve: GDPR ve KVKK İlkeleri, İlgili Kişi Hakları ve Tasarımdan Gizlilik",
+      "summary": "GDPR ve KVKK'nın temel ilkelerini, ilgili kişi haklarını, tasarımdan ve varsayılandan gizliliği ve ihlal bildirimini öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 6,
+              "to": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Hukuki Çerçeve: GDPR ve KVKK İlkeleri, İlgili Kişi Hakları ve Tasarımdan Gizlilik — Sınav Özeti",
+      "summary": "Yedi ilke, yedi hak, privacy by design/default ve veri minimizasyonu örneklerinin özeti.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 6,
+              "to": 8
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

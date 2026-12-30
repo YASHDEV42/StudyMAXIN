@@ -1,0 +1,62 @@
+{
+  "id": "privacy-signal-double-ratchet",
+  "courseId": "information-systems-security",
+  "chapterId": "week-11",
+  "title": {
+    "tr": "Double Ratchet: İleri Gizlilik ve Gelecek Gizliliği",
+    "ar": "Double Ratchet: السرية الأمامية وسرية المستقبل"
+  },
+  "order": 50,
+  "prerequisites": ["privacy-signal-x3dh"],
+  "related": [
+    "privacy-aead-nonce-discipline",
+    "privacy-crypto-building-blocks",
+    "privacy-pgp-gpg-in-practice",
+    "privacy-metadata-traffic-analysis",
+    "privacy-mass-surveillance-backdoors"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "Double Ratchet: السرية الأمامية وسرية المستقبل",
+      "summary": "يشرح السقاطتين ومفاتيح الجذر والسلسلة والرسالة وتدفق المحادثة والفرق بين السرية الأمامية والشفاء الذاتي والمجموعات وأرقام الأمان، مع التمرينين 3.1 و3.2.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [{ "from": 24, "to": 28 }]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Double Ratchet: İleri Gizlilik ve Gelecek Gizliliği",
+      "summary": "Simetrik ve DH cırcırlarını, RK/CK/MK anahtarlarını, adım adım konuşma akışını, ileri gizlilik ile self-healing farkını, grup sohbetlerini ve yanılgıları Alıştırma 3.1–3.2 ile öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [{ "from": 24, "to": 28 }]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Double Ratchet: İleri Gizlilik ve Gelecek Gizliliği — Sınav Özeti",
+      "summary": "İki cırcır, üç anahtar türü, KDF adımları, başlık alanları ve ileri/gelecek gizliliği tablosu.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [{ "from": 24, "to": 28 }]
+        }
+      ]
+    }
+  ]
+}

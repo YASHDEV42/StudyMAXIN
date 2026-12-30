@@ -1,0 +1,77 @@
+{
+  "id": "ai-secure-deployment-governance",
+  "courseId": "information-systems-security",
+  "chapterId": "week-12",
+  "title": {
+    "tr": "Güvenli Yapay Zekâ Dağıtımı, Yönetişim (NIST AI RMF, MITRE ATLAS, EU AI Act) ve Kısa Kronoloji",
+    "ar": "النشر الآمن للذكاء الاصطناعي والحوكمة (NIST AI RMF وMITRE ATLAS وEU AI Act) وتسلسل زمني مختصر"
+  },
+  "order": 160,
+  "prerequisites": [],
+  "related": [
+    "ai-llm-layered-defenses-output-agency",
+    "ai-rag-agent-security",
+    "risk-management",
+    "security-governance-ethics-law",
+    "dependency-supply-chain-log4shell"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "النشر الآمن للذكاء الاصطناعي والحوكمة (NIST AI RMF وMITRE ATLAS وEU AI Act) وتسلسل زمني مختصر",
+      "summary": "يشرح جدار حماية الذكاء الاصطناعي والمبادئ الثلاثة وأطر الحوكمة وقائمة فحص النشر الآمن وتسلسل تطور المجال.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 3,
+              "to": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Güvenli Yapay Zekâ Dağıtımı, Yönetişim (NIST AI RMF, MITRE ATLAS, EU AI Act) ve Kısa Kronoloji",
+      "summary": "AI güvenlik duvarını, üç ilkeyi, NIST AI RMF dört işlevini, MITRE ATLAS’ı, EU AI Act’i, dağıtım kontrol listesini ve kronolojiyi açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 3,
+              "to": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Güvenli Yapay Zekâ Dağıtımı, Yönetişim (NIST AI RMF, MITRE ATLAS, EU AI Act) ve Kısa Kronoloji — Sınav Özeti",
+      "summary": "Govern/Map/Measure/Manage, ATLAS, EU AI Act, AI-BOM, kontrol listesi, kronoloji.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 3,
+              "to": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

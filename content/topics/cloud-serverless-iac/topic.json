@@ -1,0 +1,76 @@
+{
+  "id": "cloud-serverless-iac",
+  "courseId": "information-systems-security",
+  "chapterId": "week-10",
+  "title": {
+    "tr": "Sunucusuz Bilişim ve Altyapı-Kod-Olarak: Güvenliği Sola Kaydırmak",
+    "ar": "الحوسبة بلا خوادم والبنية التحتية ككود: إزاحة الأمن إلى اليسار"
+  },
+  "order": 140,
+  "prerequisites": ["cloud-iam-policies"],
+  "related": [
+    "secure-sdlc-devsecops",
+    "ssrf-cloud-metadata",
+    "cloud-software-supply-chain",
+    "cloud-security-posture"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الحوسبة بلا خوادم والبنية التحتية ككود: إزاحة الأمن إلى اليسار",
+      "summary": "شرح عربي لمخاطر الحوسبة بلا خوادم ودفاعاتها، ولفكرة البنية التحتية ككود والإزاحة إلى اليسار وفحص Terraform.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 46,
+              "to": 48
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Sunucusuz Bilişim ve Altyapı-Kod-Olarak: Güvenliği Sola Kaydırmak",
+      "summary": "FaaS'ta yer değiştiren sorumluluğu, sunucusuz riskleri, IaC ve sola kaydırma ilkesini güvensiz/güvenli Terraform ve IaC taramasıyla açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 46,
+              "to": 48
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Sunucusuz Bilişim ve Altyapı-Kod-Olarak: Güvenliği Sola Kaydırmak — Sınav Özeti",
+      "summary": "Sunucusuz riskler ve savunmalar, shift left, policy as code ve Terraform farkları için kısa tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 46,
+              "to": 48
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

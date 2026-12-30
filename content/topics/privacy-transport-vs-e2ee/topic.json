@@ -1,0 +1,62 @@
+{
+  "id": "privacy-transport-vs-e2ee",
+  "courseId": "information-systems-security",
+  "chapterId": "week-11",
+  "title": {
+    "tr": "Taşıma Şifrelemesi ve Uçtan Uca Şifreleme: Güven Kime?",
+    "ar": "تشفير النقل والتشفير من طرف إلى طرف: بمن نثق؟"
+  },
+  "order": 10,
+  "prerequisites": ["tls-13"],
+  "related": [
+    "privacy-aead-nonce-discipline",
+    "privacy-crypto-building-blocks",
+    "privacy-signal-x3dh",
+    "privacy-metadata-traffic-analysis",
+    "privacy-gdpr-kvkk-principles"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "تشفير النقل والتشفير من طرف إلى طرف: بمن نثق؟",
+      "summary": "يشرح الفرق بين الخصوصية والأمن، وبين تشفير النقل وE2EE، ونماذج الثقة الثلاثة وأخطاء تسويق \"مشفّر\" مع التمارين المحلولة.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [{ "from": 12, "to": 18 }]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Taşıma Şifrelemesi ve Uçtan Uca Şifreleme: Güven Kime?",
+      "summary": "Mahremiyet–güvenlik farkını, TLS ile E2EE'nin güven modellerini, üç modelin karşılaştırmasını ve \"şifreli\" pazarlama tuzaklarını çözümlü alıştırmalarla öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [{ "from": 12, "to": 18 }]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Taşıma Şifrelemesi ve Uçtan Uca Şifreleme: Güven Kime? — Sınav Özeti",
+      "summary": "Mahremiyet–güvenlik ayrımı, TLS/E2EE karşılaştırma tablosu, dört yanılgı ve alıştırma sonuçları.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [{ "from": 12, "to": 18 }]
+        }
+      ]
+    }
+  ]
+}

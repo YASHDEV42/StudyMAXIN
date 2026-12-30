@@ -1,0 +1,75 @@
+{
+  "id": "grc-career-future-synthesis",
+  "courseId": "information-systems-security",
+  "chapterId": "week-14",
+  "title": {
+    "tr": "Kariyer, Etik, Geleceğin Tehditleri ve Dönem Sentezi",
+    "ar": "المسار المهني والأخلاقيات وتهديدات المستقبل وخلاصة الفصل"
+  },
+  "order": 30,
+  "prerequisites": ["grc-governance-risk-frameworks"],
+  "related": [
+    "pqc-algorithms-migration",
+    "security-governance-ethics-law",
+    "grc-compliance-bcdr-supply-chain"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "المسار المهني والأخلاقيات وتهديدات المستقبل وخلاصة الفصل",
+      "summary": "ملخص قصير للمسارات المهنية والأخلاقيات وتهديدات المستقبل وخلاصة الفصل والتمارين المحلولة.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 92,
+              "to": 103
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Kariyer, Etik, Geleceğin Tehditleri ve Dönem Sentezi",
+      "summary": "Kariyer yolları, etik ve yasa, geleceğin tehditleri, dönem sentezi ve çözümlü alıştırmaların kısa özeti.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 92,
+              "to": 103
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Kariyer, Etik, Geleceğin Tehditleri ve Dönem Sentezi — Sınav Özeti",
+      "summary": "Sertifikalar, PQC geçişi ve alıştırma sonuçlarına dair kısa tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 92,
+              "to": 103
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

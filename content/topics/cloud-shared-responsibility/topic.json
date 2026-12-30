@@ -1,0 +1,75 @@
+{
+  "id": "cloud-shared-responsibility",
+  "courseId": "information-systems-security",
+  "chapterId": "week-10",
+  "title": {
+    "tr": "Paylaşılan Sorumluluk Modeli ve Sorumluluk Boşlukları",
+    "ar": "نموذج المسؤولية المشتركة وفجوات المسؤولية"
+  },
+  "order": 20,
+  "prerequisites": [],
+  "related": [
+    "cloud-service-models",
+    "cloud-iam-policies",
+    "cloud-data-encryption-kms"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "نموذج المسؤولية المشتركة وفجوات المسؤولية",
+      "summary": "درس يشرح كيف تتوزع مسؤولية الأمن بين المزوّد والعميل في IaaS وPaaS وSaaS، وأخطاء الإعداد وفجوات المسؤولية الشائعة.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 16,
+              "to": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Paylaşılan Sorumluluk Modeli ve Sorumluluk Boşlukları",
+      "summary": "Güvenlik sorumluluğunun IaaS, PaaS ve SaaS'te sağlayıcı ile müşteri arasında nasıl bölündüğünü, yanlış yapılandırmayı ve sorumluluk boşluklarını açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 16,
+              "to": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Paylaşılan Sorumluluk Modeli ve Sorumluluk Boşlukları — Sınav Özeti",
+      "summary": "Sorumluluk matrisi, değişmeyen müşteri katmanları ve üç klasik boşluk için hızlı tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 16,
+              "to": 18
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

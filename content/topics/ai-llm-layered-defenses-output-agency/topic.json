@@ -1,0 +1,76 @@
+{
+  "id": "ai-llm-layered-defenses-output-agency",
+  "courseId": "information-systems-security",
+  "chapterId": "week-12",
+  "title": {
+    "tr": "İstem Enjeksiyonuna Katmanlı Savunma, Sızıntı, Uygunsuz Çıktı İşleme ve Aşırı Yetki",
+    "ar": "الدفاع متعدد الطبقات ضد حقن التعليمات، والتسريب، والمعالجة غير السليمة للمخرجات، والصلاحيات المفرطة"
+  },
+  "order": 120,
+  "prerequisites": [],
+  "related": [
+    "ai-llm-prompt-injection",
+    "ai-rag-agent-security",
+    "security-design-principles",
+    "cross-site-scripting"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الدفاع متعدد الطبقات ضد حقن التعليمات، والتسريب، والمعالجة غير السليمة للمخرجات، والصلاحيات المفرطة",
+      "summary": "يشرح طبقات الدفاع الأربع (تصفية المدخلات، spotlighting، تصفية المخرجات، نمط النموذجين) ومخاطر التسريب والمخرجات غير الموثوقة والصلاحيات المفرطة.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 35,
+              "to": 38
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "İstem Enjeksiyonuna Katmanlı Savunma, Sızıntı, Uygunsuz Çıktı İşleme ve Aşırı Yetki",
+      "summary": "Girdi süzme, spotlighting, çıktı süzme ve çift-model desenini; sızıntı, uygunsuz çıktı işleme ve aşırı yetki risklerini kodla açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 35,
+              "to": 38
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "İstem Enjeksiyonuna Katmanlı Savunma, Sızıntı, Uygunsuz Çıktı İşleme ve Aşırı Yetki — Sınav Özeti",
+      "summary": "Dört savunma katmanı, sistem istemi sır yeri değildir, çıktı = güvenilmez girdi, en az yetki.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 35,
+              "to": 38
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

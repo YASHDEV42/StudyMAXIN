@@ -1,0 +1,63 @@
+{
+  "id": "privacy-pgp-gpg-in-practice",
+  "courseId": "information-systems-security",
+  "chapterId": "week-11",
+  "title": {
+    "tr": "PGP/GPG Uygulamada: Anahtar Yapısı, Komutlar ve Güven Ağı",
+    "ar": "PGP/GPG عملياً: بنية المفاتيح والأوامر وشبكة الثقة"
+  },
+  "order": 60,
+  "prerequisites": ["privacy-crypto-building-blocks"],
+  "related": [
+    "pgp-and-web-of-trust",
+    "pki-certificates",
+    "digital-signatures",
+    "privacy-signal-double-ratchet",
+    "key-management-lifecycle",
+    "privacy-metadata-traffic-analysis"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "PGP/GPG عملياً: بنية المفاتيح والأوامر وشبكة الثقة",
+      "summary": "يشرح تاريخ PGP وحروب التشفير وبنية مفتاح GPG وأوامره وشبكة الثقة ولماذا يبقى تشفير البريد صعباً، مع التمرينين 4.1 و4.2.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [{ "from": 29, "to": 34 }]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "PGP/GPG Uygulamada: Anahtar Yapısı, Komutlar ve Güven Ağı",
+      "summary": "PGP'nin tarihini ve kripto savaşlarını, birincil/alt anahtar yapısını, temel GPG komutlarını, güven ağını ve e-posta şifrelemenin zorluklarını Alıştırma 4.1–4.2 ile öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [{ "from": 29, "to": 34 }]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "PGP/GPG Uygulamada: Anahtar Yapısı, Komutlar ve Güven Ağı — Sınav Özeti",
+      "summary": "PGP tarihçesi, anahtar yapısı, komut tablosu, güven ağı ve PGP–Signal karşılaştırması.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [{ "from": 29, "to": 34 }]
+        }
+      ]
+    }
+  ]
+}

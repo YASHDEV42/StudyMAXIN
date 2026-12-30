@@ -1,0 +1,76 @@
+{
+  "id": "cloud-container-hardening",
+  "courseId": "information-systems-security",
+  "chapterId": "week-10",
+  "title": {
+    "tr": "Konteyner Güvenliği: Taban İmaj, Dockerfile Sertleştirme, Tarama ve Sırlar",
+    "ar": "أمن الحاويات: الصورة الأساسية وتقوية Dockerfile والفحص والأسرار"
+  },
+  "order": 120,
+  "prerequisites": ["cloud-containers-namespaces"],
+  "related": [
+    "cloud-container-vs-vm-escape",
+    "secrets-management-rotation",
+    "cloud-software-supply-chain",
+    "cloud-kubernetes-security"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "أمن الحاويات: الصورة الأساسية وتقوية Dockerfile والفحص والأسرار",
+      "summary": "شرح عربي لقواعد أمن الحاويات من الصورة المصغّرة وDockerfile المقوّى إلى الفحص بـ Trivy والتوقيع وتقييد الصلاحيات وإدارة الأسرار.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 36,
+              "to": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Konteyner Güvenliği: Taban İmaj, Dockerfile Sertleştirme, Tarama ve Sırlar",
+      "summary": "Minimal taban imaj, çok aşamalı Dockerfile, Trivy ile tarama, imza, ayrıcalık/yetenek sınırlama ve sır yönetimini örneklerle öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 36,
+              "to": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Konteyner Güvenliği: Taban İmaj, Dockerfile Sertleştirme, Tarama ve Sırlar — Sınav Özeti",
+      "summary": "Güvensiz/güvenli Dockerfile farkları, Trivy kararları, docker run bayrakları ve sır kuralları için kısa tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 36,
+              "to": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

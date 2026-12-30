@@ -1,0 +1,102 @@
+{
+  "id": "privacy-zero-knowledge-mpc",
+  "courseId": "information-systems-security",
+  "chapterId": "week-11",
+  "title": {
+    "tr": "Gizlilik Artırıcı Teknolojiler II: Sıfır-Bilgi İspatı ve Güvenli Çok Taraflı Hesaplama",
+    "ar": "تقنيات تعزيز الخصوصية (2): إثبات المعرفة الصفرية والحوسبة الآمنة متعددة الأطراف"
+  },
+  "order": 130,
+  "prerequisites": ["diffie-hellman-key-exchange"],
+  "related": [
+    "privacy-differential-privacy-homomorphic",
+    "digital-signatures",
+    "cryptographic-randomness"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "تقنيات تعزيز الخصوصية (2): إثبات المعرفة الصفرية والحوسبة الآمنة متعددة الأطراف",
+      "summary": "درس يشرح إثبات المعرفة الصفرية وبروتوكول Schnorr والحوسبة الآمنة متعددة الأطراف عبر المشاركة الجمعية للسر.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 42,
+              "to": 42
+            }
+          ]
+        },
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 1,
+              "to": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Gizlilik Artırıcı Teknolojiler II: Sıfır-Bilgi İspatı ve Güvenli Çok Taraflı Hesaplama",
+      "summary": "Sıfır-bilgi ispatını (Ali Baba mağarası, üç özellik, Schnorr) ve toplamsal gizli paylaşımla güvenli çok taraflı hesaplamayı öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 42,
+              "to": 42
+            }
+          ]
+        },
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 1,
+              "to": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Gizlilik Artırıcı Teknolojiler II: Sıfır-Bilgi İspatı ve Güvenli Çok Taraflı Hesaplama — Sınav Özeti",
+      "summary": "Schnorr adımları ve doğrulama denklemi, ZKP'nin üç özelliği, MPC ve PET karşılaştırma tablosunun özeti.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 42,
+              "to": 42
+            }
+          ]
+        },
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 1,
+              "to": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

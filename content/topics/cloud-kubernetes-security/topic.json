@@ -1,0 +1,76 @@
+{
+  "id": "cloud-kubernetes-security",
+  "courseId": "information-systems-security",
+  "chapterId": "week-10",
+  "title": {
+    "tr": "Kubernetes Güvenliği: RBAC, Ağ Politikaları, Pod Güvenliği ve Secrets",
+    "ar": "أمن Kubernetes: RBAC وسياسات الشبكة وأمن الـ Pod والأسرار"
+  },
+  "order": 130,
+  "prerequisites": ["cloud-container-hardening"],
+  "related": [
+    "access-control-models",
+    "firewalls-segmentation",
+    "cloud-iam-policies",
+    "secrets-management-rotation"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "أمن Kubernetes: RBAC وسياسات الشبكة وأمن الـ Pod والأسرار",
+      "summary": "شرح عربي لبنية Kubernetes وRBAC وسياسات الشبكة بالرفض الافتراضي وsecurityContext ومعايير أمن الـ Pod وحقيقة أن base64 ليس تشفيراً.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 40,
+              "to": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Kubernetes Güvenliği: RBAC, Ağ Politikaları, Pod Güvenliği ve Secrets",
+      "summary": "Kubernetes mimarisini, RBAC rol/bağlama örneklerini, varsayılan-ret ağ politikalarını, Pod Güvenlik Standartlarını ve Secret/etcd riskini açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 40,
+              "to": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Kubernetes Güvenliği: RBAC, Ağ Politikaları, Pod Güvenliği ve Secrets — Sınav Özeti",
+      "summary": "RBAC parçaları, cluster-admin tehlikesi, NetworkPolicy, PSS düzeyleri ve base64 uyarısı için kısa tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 40,
+              "to": 45
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

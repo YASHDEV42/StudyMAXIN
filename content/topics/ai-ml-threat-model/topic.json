@@ -1,0 +1,76 @@
+{
+  "id": "ai-ml-threat-model",
+  "courseId": "information-systems-security",
+  "chapterId": "week-12",
+  "title": {
+    "tr": "Makine Öğrenmesinin Tehdit Modeli",
+    "ar": "نموذج التهديد في تعلّم الآلة"
+  },
+  "order": 20,
+  "prerequisites": ["ai-security-foundations"],
+  "related": [
+    "threat-modeling-stride",
+    "ai-adversarial-examples",
+    "ai-poisoning-backdoors",
+    "ai-privacy-attacks"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "نموذج التهديد في تعلّم الآلة",
+      "summary": "يشرح مرحلتي التدريب والاستدلال، ومستويات معرفة المهاجم، ومحاور الهدف والمعرفة والقدرة، وMITRE ATLAS، وتصنيف الهجمات.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 17,
+              "to": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Makine Öğrenmesinin Tehdit Modeli",
+      "summary": "Eğitim/çıkarım aşamalarını, beyaz-gri-kara kutu bilgisini, amaç-bilgi-yetenek eksenlerini, MITRE ATLAS'ı ve saldırı sınıflandırmasını öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 17,
+              "to": 19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Makine Öğrenmesinin Tehdit Modeli — Sınav Özeti",
+      "summary": "Aşamalar, erişim düzeyleri tablosu, aktarılabilirlik, CIA eşlemesi ve ATLAS.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 17,
+              "to": 19
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

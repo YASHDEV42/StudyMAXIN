@@ -1,0 +1,75 @@
+{
+  "id": "cloud-container-vs-vm-escape",
+  "courseId": "information-systems-security",
+  "chapterId": "week-10",
+  "title": {
+    "tr": "Konteyner ve Sanal Makine: Yalıtım Farkı ve Konteyner Kaçışı",
+    "ar": "الحاوية مقابل الآلة الافتراضية والهروب من الحاوية"
+  },
+  "order": 110,
+  "prerequisites": ["cloud-containers-namespaces"],
+  "related": [
+    "sandboxing-isolation",
+    "privilege-escalation",
+    "cloud-container-hardening"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الحاوية مقابل الآلة الافتراضية والهروب من الحاوية",
+      "summary": "شرح عربي للفرق بين عزل الحاوية والآلة الافتراضية وطرق الهروب من الحاوية وأمثلتها الحقيقية والدفاع ضدها.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 34,
+              "to": 36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Konteyner ve Sanal Makine: Yalıtım Farkı ve Konteyner Kaçışı",
+      "summary": "Konteyner ile sanal makinenin yalıtım farkını, konteyner kaçışının üç yolunu, runc ve Dirty Pipe örneklerini ve katmanlı savunmayı açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 34,
+              "to": 36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Konteyner ve Sanal Makine: Yalıtım Farkı ve Konteyner Kaçışı — Sınav Özeti",
+      "summary": "VM–konteyner karşılaştırma tablosu, kaçış yolları, CVE örnekleri ve savunmalar için kısa tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 34,
+              "to": 36
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

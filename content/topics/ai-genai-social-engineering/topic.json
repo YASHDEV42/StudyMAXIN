@@ -1,0 +1,103 @@
+{
+  "id": "ai-genai-social-engineering",
+  "courseId": "information-systems-security",
+  "chapterId": "week-12",
+  "title": {
+    "tr": "Üretken Yapay Zekâ ve Sosyal Mühendislik: Ölçekli Oltalama ve Deepfake",
+    "ar": "الذكاء الاصطناعي التوليدي والهندسة الاجتماعية: التصيد واسع النطاق والتزييف العميق"
+  },
+  "order": 140,
+  "prerequisites": [],
+  "related": [
+    "phishing-resistant-authentication",
+    "multi-factor-authentication",
+    "security-economics-human-factor",
+    "digital-signatures"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الذكاء الاصطناعي التوليدي والهندسة الاجتماعية: التصيد واسع النطاق والتزييف العميق",
+      "summary": "يشرح كيف جعل الذكاء الاصطناعي التوليدي التصيد أرخص وأكثر تخصيصاً، ولماذا لم يعد الصوت والوجه دليلاً على الهوية، وما الدفاعات الإجرائية والتقنية.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 40,
+              "to": 40
+            }
+          ]
+        },
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 1,
+              "to": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Üretken Yapay Zekâ ve Sosyal Mühendislik: Ölçekli Oltalama ve Deepfake",
+      "summary": "Kişiselleştirilmiş ölçekli oltalamayı, deepfake dolandırıcılığını, C2PA’yı ve slopsquatting’i açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 40,
+              "to": 40
+            }
+          ]
+        },
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 1,
+              "to": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Üretken Yapay Zekâ ve Sosyal Mühendislik: Ölçekli Oltalama ve Deepfake — Sınav Özeti",
+      "summary": "Oltalama işaretlerinin çöküşü, çok kanallı doğrulama, C2PA, slopsquatting.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 40,
+              "to": 40
+            }
+          ]
+        },
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 1,
+              "to": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "cloud-data-encryption-kms",
+  "courseId": "information-systems-security",
+  "chapterId": "week-10",
+  "title": {
+    "tr": "Bulut Veri Koruması: Zarf Şifreleme, KMS ve BYOK",
+    "ar": "حماية بيانات السحابة: التشفير المغلّف وKMS وBYOK"
+  },
+  "order": 60,
+  "prerequisites": [],
+  "related": [
+    "key-management-lifecycle",
+    "cloud-shared-responsibility",
+    "cloud-iam-policies",
+    "tls-13",
+    "aes-encryption"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "حماية بيانات السحابة: التشفير المغلّف وKMS وBYOK",
+      "summary": "درس يشرح التشفير أثناء السكون والنقل والتشفير المغلّف وKMS ونماذج ملكية المفاتيح وحدود التشفير.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 28,
+              "to": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Bulut Veri Koruması: Zarf Şifreleme, KMS ve BYOK",
+      "summary": "Dinlenirken ve aktarılırken şifrelemeyi, zarf şifrelemeyi, KMS'yi, anahtar sahipliği modellerini ve şifrelemenin sınırlarını açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 28,
+              "to": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Bulut Veri Koruması: Zarf Şifreleme, KMS ve BYOK — Sınav Özeti",
+      "summary": "At rest/in transit, DEK/KEK/KMS akışı, anahtar modelleri ve şifrelemenin sınırları için hızlı tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 28,
+              "to": 30
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

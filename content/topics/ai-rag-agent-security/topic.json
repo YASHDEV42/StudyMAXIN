@@ -1,0 +1,76 @@
+{
+  "id": "ai-rag-agent-security",
+  "courseId": "information-systems-security",
+  "chapterId": "week-12",
+  "title": {
+    "tr": "RAG Sistemleri ve Yapay Zekâ Ajanı Güvenliği",
+    "ar": "أمن أنظمة RAG ووكلاء الذكاء الاصطناعي"
+  },
+  "order": 130,
+  "prerequisites": [],
+  "related": [
+    "ai-llm-prompt-injection",
+    "ai-llm-layered-defenses-output-agency",
+    "broken-access-control-idor",
+    "access-control-models"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "أمن أنظمة RAG ووكلاء الذكاء الاصطناعي",
+      "summary": "يشرح عمل RAG وجبهتيه الأمنيتين (الحقن عبر قاعدة المعرفة وتسريب الصلاحيات) وقواعد تصميم الوكلاء الآمنة.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 38,
+              "to": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "RAG Sistemleri ve Yapay Zekâ Ajanı Güvenliği",
+      "summary": "RAG’in işleyişini, bilgi tabanı yoluyla enjeksiyonu, arama aşamasında yetki denetimini ve ajan araç kapısını açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 38,
+              "to": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "RAG Sistemleri ve Yapay Zekâ Ajanı Güvenliği — Sınav Özeti",
+      "summary": "RAG akışı, LLM08, yetki arama aşamasında, ajanın altın kuralları.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 38,
+              "to": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

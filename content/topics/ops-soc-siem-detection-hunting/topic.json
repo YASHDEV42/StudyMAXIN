@@ -1,0 +1,71 @@
+{
+  "id": "ops-soc-siem-detection-hunting",
+  "courseId": "information-systems-security",
+  "chapterId": "week-13",
+  "title": {
+    "tr": "SOC, SIEM, Tespit Mühendisliği ve Tehdit Avcılığı",
+    "ar": "مركز العمليات الأمنية وSIEM وهندسة الكشف وصيد التهديدات"
+  },
+  "order": 20,
+  "prerequisites": ["ops-pentest-killchain-teams"],
+  "related": ["intrusion-detection-prevention", "packet-capture-wireshark"],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "مركز العمليات الأمنية وSIEM وهندسة الكشف وصيد التهديدات",
+      "summary": "ملخص قصير لبنية SOC وخطوات SIEM وقواعد Sigma ومقاييس الكشف وصيد التهديدات.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 32,
+              "to": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "SOC, SIEM, Tespit Mühendisliği ve Tehdit Avcılığı",
+      "summary": "SOC yapısı, SIEM adımları, Sigma kuralları, kesinlik/duyarlılık ve tehdit avcılığının kısa özeti.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 32,
+              "to": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "SOC, SIEM, Tespit Mühendisliği ve Tehdit Avcılığı — Sınav Özeti",
+      "summary": "SOC katmanları, SIEM/EDR/XDR/SOAR ayrımı ve tespit metriklerine dair kısa tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 32,
+              "to": 45
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

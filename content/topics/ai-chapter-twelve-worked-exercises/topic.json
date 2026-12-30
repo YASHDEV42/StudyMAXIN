@@ -1,0 +1,80 @@
+{
+  "id": "ai-chapter-twelve-worked-exercises",
+  "courseId": "information-systems-security",
+  "chapterId": "week-12",
+  "title": {
+    "tr": "Yapay Zekâ ve Güvenlik: Bütünü Bağlamak, Çözümlü Alıştırmalar ve Hafta Özeti",
+    "ar": "الذكاء الاصطناعي والأمن: ربط الصورة الكاملة وتمارين محلولة وملخص الأسبوع"
+  },
+  "order": 170,
+  "prerequisites": [],
+  "related": [
+    "ai-owasp-llm-top10",
+    "ai-llm-prompt-injection",
+    "ai-rag-agent-security",
+    "ai-for-defense-power-limits",
+    "ai-secure-deployment-governance",
+    "ai-adversarial-examples",
+    "ai-poisoning-backdoors",
+    "ai-privacy-attacks"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الذكاء الاصطناعي والأمن: ربط الصورة الكاملة وتمارين محلولة وملخص الأسبوع",
+      "summary": "يجمع خلاصة الأسبوع والتمارين الاثني عشر المحلولة وأسئلة الاختبار الذاتي مع مفتاح الإجابة.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 6,
+              "to": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Yapay Zekâ ve Güvenlik: Bütünü Bağlamak, Çözümlü Alıştırmalar ve Hafta Özeti",
+      "summary": "12. haftanın sentezini, 12 çözümlü alıştırmayı, öz-test sorularını ve cevap anahtarını içerir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 6,
+              "to": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Yapay Zekâ ve Güvenlik: Bütünü Bağlamak, Çözümlü Alıştırmalar ve Hafta Özeti — Sınav Özeti",
+      "summary": "Alıştırma çözümlerinin anahtar noktaları, öz-test cevapları ve hafta özeti.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 6,
+              "to": 11
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

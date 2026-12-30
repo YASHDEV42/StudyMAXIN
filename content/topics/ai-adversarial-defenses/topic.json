@@ -1,0 +1,71 @@
+{
+  "id": "ai-adversarial-defenses",
+  "courseId": "information-systems-security",
+  "chapterId": "week-12",
+  "title": {
+    "tr": "Çekişmeli Örneklere Karşı Savunmalar",
+    "ar": "الدفاعات ضد الأمثلة العدائية"
+  },
+  "order": 40,
+  "prerequisites": ["ai-adversarial-examples"],
+  "related": ["ai-ml-threat-model", "ai-privacy-attacks"],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الدفاعات ضد الأمثلة العدائية",
+      "summary": "يشرح التدريب العدائي بصيغة min-max، وانهيار التقطير الدفاعي، وفخ إخفاء التدرّج، والمتانة المُثبَتة.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 24,
+              "to": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Çekişmeli Örneklere Karşı Savunmalar",
+      "summary": "Min-maks çekişmeli eğitimi, savunucu damıtmanın çöküşünü, gradyan maskeleme tuzağını ve sertifikalı dayanıklılığı öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 24,
+              "to": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Çekişmeli Örneklere Karşı Savunmalar — Sınav Özeti",
+      "summary": "Min-maks formülü, bedeller, damıtma ve gradyan maskeleme, randomized smoothing.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 24,
+              "to": 25
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

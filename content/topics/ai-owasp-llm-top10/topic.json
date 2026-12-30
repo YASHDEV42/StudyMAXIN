@@ -1,0 +1,76 @@
+{
+  "id": "ai-owasp-llm-top10",
+  "courseId": "information-systems-security",
+  "chapterId": "week-12",
+  "title": {
+    "tr": "LLM Güvenliğinin Kök Nedeni ve OWASP LLM Top 10 (2025)",
+    "ar": "السبب الجذري لأمن نماذج اللغة الكبيرة وقائمة OWASP LLM Top 10 (2025)"
+  },
+  "order": 100,
+  "prerequisites": [],
+  "related": [
+    "ai-llm-prompt-injection",
+    "ai-llm-layered-defenses-output-agency",
+    "owasp-top-10-map",
+    "sql-injection"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "السبب الجذري لأمن نماذج اللغة الكبيرة وقائمة OWASP LLM Top 10 (2025)",
+      "summary": "يشرح لماذا لا يفصل نموذج اللغة بين التعليمات والبيانات، ويعرض مخاطر OWASP LLM Top 10 (2025) العشرة مصنفة في ثلاث مجموعات.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 32,
+              "to": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "LLM Güvenliğinin Kök Nedeni ve OWASP LLM Top 10 (2025)",
+      "summary": "Dil modelinde talimat–veri ayrımının olmayışını ve OWASP LLM Top 10 (2025) risklerini üç kümede açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 32,
+              "to": 33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "LLM Güvenliğinin Kök Nedeni ve OWASP LLM Top 10 (2025) — Sınav Özeti",
+      "summary": "LLM01–LLM10 listesi, kök neden ve girdi/çıktı/sistem kümeleri.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 32,
+              "to": 33
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

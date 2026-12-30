@@ -1,0 +1,104 @@
+{
+  "id": "cloud-software-supply-chain",
+  "courseId": "information-systems-security",
+  "chapterId": "week-10",
+  "title": {
+    "tr": "Yazılım Tedarik Zinciri: Trusting Trust, SBOM, Sigstore, SLSA ve CI/CD",
+    "ar": "سلسلة توريد البرمجيات: Trusting Trust وSBOM وSigstore وSLSA وCI/CD"
+  },
+  "order": 150,
+  "prerequisites": ["trusting-trust"],
+  "related": [
+    "dependency-supply-chain-log4shell",
+    "secure-sdlc-devsecops",
+    "zero-trust-architecture",
+    "digital-signatures",
+    "cloud-container-hardening"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "سلسلة توريد البرمجيات: Trusting Trust وSBOM وSigstore وSLSA وCI/CD",
+      "summary": "شرح عربي لهجمات سلسلة التوريد من Trusting Trust وSolarWinds إلى دفاعات SBOM وSigstore وSLSA وأمن CI/CD.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 48,
+              "to": 50
+            }
+          ]
+        },
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 1,
+              "to": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Yazılım Tedarik Zinciri: Trusting Trust, SBOM, Sigstore, SLSA ve CI/CD",
+      "summary": "Tedarik zinciri tehdidini, bağımlılık saldırılarını, SolarWinds vakasını ve SBOM, cosign imzalama, SLSA düzeyleri ile CI/CD sertleştirmesini öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 48,
+              "to": 50
+            }
+          ]
+        },
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 1,
+              "to": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Yazılım Tedarik Zinciri: Trusting Trust, SBOM, Sigstore, SLSA ve CI/CD — Sınav Özeti",
+      "summary": "Saldırı türleri, SolarWinds dersi, SPDX/CycloneDX, keyless imza ve SLSA L0–L3 için kısa tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 48,
+              "to": 50
+            }
+          ]
+        },
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 1,
+              "to": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

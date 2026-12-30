@@ -1,0 +1,71 @@
+{
+  "id": "privacy-aead-nonce-discipline",
+  "courseId": "information-systems-security",
+  "chapterId": "week-11",
+  "title": {
+    "tr": "AEAD: Kimlik Doğrulamalı Şifreleme ve Nonce Disiplini",
+    "ar": "AEAD: التشفير الموثَّق وانضباط الـ nonce"
+  },
+  "order": 20,
+  "prerequisites": ["block-cipher-modes"],
+  "related": [
+    "privacy-transport-vs-e2ee",
+    "encrypt-then-mac",
+    "message-authentication",
+    "privacy-signal-double-ratchet",
+    "tls-13"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "AEAD: التشفير الموثَّق وانضباط الـ nonce",
+      "summary": "يشرح مدخلات AEAD ومخرجاته ودور البيانات المرتبطة ولماذا يدمّر تكرار الـ nonce في AES-GCM السرية والسلامة معاً، مع التمرين 1.3.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            { "from": 15, "to": 15 },
+            { "from": 18, "to": 18 }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "AEAD: Kimlik Doğrulamalı Şifreleme ve Nonce Disiplini",
+      "summary": "AEAD'in girdi/çıktılarını, ilişkili veri alanını ve AES-GCM'de nonce tekrarının gizliliği ve bütünlüğü nasıl çökerttiğini Alıştırma 1.3 ile öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            { "from": 15, "to": 15 },
+            { "from": 18, "to": 18 }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "AEAD: Kimlik Doğrulamalı Şifreleme ve Nonce Disiplini — Sınav Özeti",
+      "summary": "AEAD tanımı, K/N/M/A → C/T, nonce tekrarının iki sonucu ve doğru çözümler.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            { "from": 15, "to": 15 },
+            { "from": 18, "to": 18 }
+          ]
+        }
+      ]
+    }
+  ]
+}

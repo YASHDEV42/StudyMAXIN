@@ -1,0 +1,75 @@
+{
+  "id": "ai-for-defense-power-limits",
+  "courseId": "information-systems-security",
+  "chapterId": "week-12",
+  "title": {
+    "tr": "Savunma İçin Yapay Zekâ: Güç ve Sınırlar",
+    "ar": "الذكاء الاصطناعي في خدمة الدفاع: القوة والحدود"
+  },
+  "order": 150,
+  "prerequisites": [],
+  "related": [
+    "intrusion-detection-prevention",
+    "ai-secure-deployment-governance",
+    "ai-llm-prompt-injection"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الذكاء الاصطناعي في خدمة الدفاع: القوة والحدود",
+      "summary": "يشرح استخدامات الذكاء الاصطناعي الدفاعية (كشف الشذوذ، مساعدات SOC، تصنيف البرمجيات الخبيثة) وحدودها مثل مغالطة المعدل الأساسي.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 1,
+              "to": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Savunma İçin Yapay Zekâ: Güç ve Sınırlar",
+      "summary": "Anomali tespiti, SOC yardımcıları ve kötücül yazılım sınıflandırmayı; yanlış pozitif, taban oran yanılgısı ve açıklanabilirlik sınırlarını açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 1,
+              "to": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Savunma İçin Yapay Zekâ: Güç ve Sınırlar — Sınav Özeti",
+      "summary": "Üç kullanım alanı, üç sınır, insan döngüde.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 1,
+              "to": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -5,8 +5,8 @@
     "ar": "نظم المعلومات وأمنها"
   },
   "description": {
-    "tr": "On dört haftalık teori notları. İlk sekiz haftanın içeriği kaynaklara göre ilk incelemeden geçirilip yayımlandı; diğer haftalar incelendikçe ekleniyor. Her konu için Arapça ve Türkçe ders ile ayrı Türkçe sınav özeti sunulur.",
-    "ar": "ملاحظات نظرية لأربعة عشر أسبوعًا. نُشر محتوى الأسابيع الثمانية الأولى بعد مراجعته أوليًا وفق المصادر، وتُضاف بقية الأسابيع بعد مراجعتها. لكل موضوع درس عربي وآخر تركي وملخص امتحان تركي مستقل."
+    "tr": "On dört haftalık teori notları. 1–12. haftalar kaynağa göre ayrıntılı, 13–14. haftalar kısa özet olarak yayımlandı. Her konu için Arapça ve Türkçe ders ile ayrı Türkçe sınav özeti sunulur.",
+    "ar": "ملاحظات نظرية لأربعة عشر أسبوعًا. الأسابيع 1–12 منشورة بالتفصيل وفق المصدر، والأسبوعان 13–14 كملخص قصير. لكل موضوع درس عربي وآخر تركي وملخص امتحان تركي مستقل."
   },
   "order": 0,
   "chapters": [

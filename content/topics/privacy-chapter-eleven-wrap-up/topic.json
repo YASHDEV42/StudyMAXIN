@@ -1,0 +1,79 @@
+{
+  "id": "privacy-chapter-eleven-wrap-up",
+  "courseId": "information-systems-security",
+  "chapterId": "week-11",
+  "title": {
+    "tr": "Uygulamalı Kriptografi ve Mahremiyet: Toparlama, Öz-Test ve Haftanın Özeti",
+    "ar": "التشفير التطبيقي والخصوصية: الخلاصة والاختبار الذاتي وملخص الأسبوع"
+  },
+  "order": 160,
+  "prerequisites": [],
+  "related": [
+    "privacy-metadata-traffic-analysis",
+    "privacy-tor-onion-routing",
+    "privacy-differential-privacy-homomorphic",
+    "privacy-zero-knowledge-mpc",
+    "privacy-mass-surveillance-backdoors",
+    "privacy-gdpr-kvkk-principles",
+    "pgp-and-web-of-trust"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "التشفير التطبيقي والخصوصية: الخلاصة والاختبار الذاتي وملخص الأسبوع",
+      "summary": "خلاصة الأسبوع الحادي عشر مع أسئلة الاختبار الذاتي وإجاباتها وملخص الأسبوع.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 8,
+              "to": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Uygulamalı Kriptografi ve Mahremiyet: Toparlama, Öz-Test ve Haftanın Özeti",
+      "summary": "11. haftanın toparlamasını, 12 soruluk öz-testi cevap anahtarıyla ve haftanın özetini sunar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 8,
+              "to": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Uygulamalı Kriptografi ve Mahremiyet: Toparlama, Öz-Test ve Haftanın Özeti — Sınav Özeti",
+      "summary": "Haftanın tüm başlıklarının tek sayfalık tekrarı ve öz-test cevaplarının kısa hâli.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 8,
+              "to": 11
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
