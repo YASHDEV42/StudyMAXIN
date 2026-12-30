@@ -22,7 +22,11 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props) {
   const { locale, courseId } = await params;
-  if (!isLocale(locale) || !["database-management", "software-design"].includes(courseId)) notFound();
+  if (
+    !isLocale(locale) ||
+    !["database-management", "software-design"].includes(courseId)
+  )
+    notFound();
   return {
     title:
       courseId === "software-design"
@@ -38,7 +42,11 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function CourseQuizPage({ params }: Props) {
   const { locale, courseId } = await params;
-  if (!isLocale(locale) || !["database-management", "software-design"].includes(courseId)) notFound();
+  if (
+    !isLocale(locale) ||
+    !["database-management", "software-design"].includes(courseId)
+  )
+    notFound();
   const bank = await loadQuizBank(undefined, undefined, courseId);
   return (
     <div className="quiz-shell">
@@ -54,10 +62,17 @@ export default async function CourseQuizPage({ params }: Props) {
               ? "İşletim Sistemleri testi"
               : "اختبار نظم التشغيل"}
           </Link>
-          <Link className="quiz-docs" href={`/${locale}/quiz/${courseId === "software-design" ? "database-management" : "software-design"}/`}>
+          <Link
+            className="quiz-docs"
+            href={`/${locale}/quiz/${courseId === "software-design" ? "database-management" : "software-design"}/`}
+          >
             {courseId === "software-design"
-              ? locale === "tr" ? "Veritabanı testi" : "اختبار قواعد البيانات"
-              : locale === "tr" ? "Yazılım Tasarımı testi" : "اختبار تصميم البرمجيات"}
+              ? locale === "tr"
+                ? "Veritabanı testi"
+                : "اختبار قواعد البيانات"
+              : locale === "tr"
+                ? "Yazılım Tasarımı testi"
+                : "اختبار تصميم البرمجيات"}
           </Link>
           <Link className="quiz-docs" href={routes.docs(locale)}>
             {quizMessages[locale].docs}

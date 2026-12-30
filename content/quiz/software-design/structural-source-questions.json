@@ -26,13 +26,7 @@
       "page": 37
     },
     "question": "OBS harici fetchPersonRecord() metodunu getStudentInfo() arayüzüne uyarlıyor. Hangi desen?",
-    "choices": [
-      "Composite",
-      "Facade",
-      "Proxy",
-      "Adapter",
-      "Flyweight"
-    ],
+    "choices": ["Composite", "Facade", "Proxy", "Adapter", "Flyweight"],
     "correctIndex": 3,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Adapter. Kaynak: PDF sayfa 37."
@@ -45,13 +39,7 @@
       "page": 37
     },
     "question": "50.000 ağaç aynı 3D modelini paylaşıyor. Hangi desen?",
-    "choices": [
-      "Proxy",
-      "Flyweight",
-      "Adapter",
-      "Composite",
-      "Facade"
-    ],
+    "choices": ["Proxy", "Flyweight", "Adapter", "Composite", "Facade"],
     "correctIndex": 1,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Flyweight. Kaynak: PDF sayfa 37."
@@ -64,13 +52,7 @@
       "page": 37
     },
     "question": "Farklı kargo API'leri tek createShipment() arayüzüne bağlanıyor. Hangi desen?",
-    "choices": [
-      "Flyweight",
-      "Composite",
-      "Facade",
-      "Proxy",
-      "Adapter"
-    ],
+    "choices": ["Flyweight", "Composite", "Facade", "Proxy", "Adapter"],
     "correctIndex": 4,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Adapter. Kaynak: PDF sayfa 37."
@@ -83,13 +65,7 @@
       "page": 59
     },
     "question": "Stok, ödeme ve bildirim servisleri placeOrder() ile tek çağrıdan yönetiliyor. Hangi desen?",
-    "choices": [
-      "Composite",
-      "Proxy",
-      "Facade",
-      "Adapter",
-      "Flyweight"
-    ],
+    "choices": ["Composite", "Proxy", "Facade", "Adapter", "Flyweight"],
     "correctIndex": 2,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Facade. Kaynak: PDF sayfa 59."
@@ -102,13 +78,7 @@
       "page": 59
     },
     "question": "pay() bekleyen sisteme makePayment() sunan banka bağlanıyor. Hangi desen?",
-    "choices": [
-      "Adapter",
-      "Flyweight",
-      "Composite",
-      "Facade",
-      "Proxy"
-    ],
+    "choices": ["Adapter", "Flyweight", "Composite", "Facade", "Proxy"],
     "correctIndex": 0,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Adapter. Kaynak: PDF sayfa 59."
@@ -140,13 +110,7 @@
       "page": 75
     },
     "question": "Bildirim sistemine loglama ve retry isteğe bağlı ekleniyor. Hangi desen?",
-    "choices": [
-      "Facade",
-      "Decorator",
-      "Adapter",
-      "Flyweight",
-      "Composite"
-    ],
+    "choices": ["Facade", "Decorator", "Adapter", "Flyweight", "Composite"],
     "correctIndex": 1,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Decorator. Kaynak: PDF sayfa 75."
@@ -159,13 +123,7 @@
       "page": 75
     },
     "question": "Hasta dosyasına erişmeden önce yetki kontrolü yapılıyor. Hangi desen?",
-    "choices": [
-      "Adapter",
-      "Flyweight",
-      "Composite",
-      "Facade",
-      "Proxy"
-    ],
+    "choices": ["Adapter", "Flyweight", "Composite", "Facade", "Proxy"],
     "correctIndex": 4,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Proxy. Kaynak: PDF sayfa 75."
@@ -178,13 +136,7 @@
       "page": 75
     },
     "question": "50 TL kahveye iki kez 10 TL MilkDecorator uygulanırsa fiyat?",
-    "choices": [
-      "80 TL",
-      "100 TL",
-      "70 TL",
-      "50 TL",
-      "60 TL"
-    ],
+    "choices": ["80 TL", "100 TL", "70 TL", "50 TL", "60 TL"],
     "correctIndex": 2,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: 70 TL. Kaynak: PDF sayfa 75."
@@ -216,13 +168,7 @@
       "page": 83
     },
     "question": "Normal ve acil bildirimler SMS, e-posta ve mobil kanallardan bağımsız gelişiyor. Hangi desen?",
-    "choices": [
-      "Flyweight",
-      "Composite",
-      "Facade",
-      "Bridge",
-      "Adapter"
-    ],
+    "choices": ["Flyweight", "Composite", "Facade", "Bridge", "Adapter"],
     "correctIndex": 3,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Bridge. Kaynak: PDF sayfa 83."
@@ -235,13 +181,7 @@
       "page": 83
     },
     "question": "3 rapor türü × 4 çıktı biçiminin her kombinasyonuna bir sınıf yazılırsa kaç sınıf?",
-    "choices": [
-      "24",
-      "12",
-      "3",
-      "4",
-      "7"
-    ],
+    "choices": ["24", "12", "3", "4", "7"],
     "correctIndex": 1,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: 12. Kaynak: PDF sayfa 83."
@@ -254,13 +194,7 @@
       "page": 83
     },
     "question": "Çalışma sırasında loglama ve yeniden deneme davranışı ekleniyor. Hangi desen?",
-    "choices": [
-      "Adapter",
-      "Flyweight",
-      "Composite",
-      "Facade",
-      "Decorator"
-    ],
+    "choices": ["Adapter", "Flyweight", "Composite", "Facade", "Decorator"],
     "correctIndex": 4,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Decorator. Kaynak: PDF sayfa 83."
@@ -273,13 +207,7 @@
       "page": 84
     },
     "question": "Yeni banka makePayment() metodunu pay() bekleyen sisteme dönüştürücüyle sunuyor. Hangi desen?",
-    "choices": [
-      "Facade",
-      "Proxy",
-      "Adapter",
-      "Flyweight",
-      "Composite"
-    ],
+    "choices": ["Facade", "Proxy", "Adapter", "Flyweight", "Composite"],
     "correctIndex": 2,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Adapter. Kaynak: PDF sayfa 84."
@@ -292,13 +220,7 @@
       "page": 84
     },
     "question": "20.000 asker ortak 3B model ve dokuyu paylaşıyor. Hangi desen?",
-    "choices": [
-      "Flyweight",
-      "Adapter",
-      "Composite",
-      "Facade",
-      "Proxy"
-    ],
+    "choices": ["Flyweight", "Adapter", "Composite", "Facade", "Proxy"],
     "correctIndex": 0,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Flyweight. Kaynak: PDF sayfa 84."
@@ -311,13 +233,7 @@
       "page": 84
     },
     "question": "Siparişi Tamamla; stok, ödeme ve bildirimi tek metotla başlatıyor. Hangi desen?",
-    "choices": [
-      "Flyweight",
-      "Composite",
-      "Proxy",
-      "Facade",
-      "Adapter"
-    ],
+    "choices": ["Flyweight", "Composite", "Proxy", "Facade", "Adapter"],
     "correctIndex": 3,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Facade. Kaynak: PDF sayfa 84."
@@ -330,13 +246,7 @@
       "page": 84
     },
     "question": "Hasta dosyasına yetkisiz erişim aracı tarafından engelleniyor. Hangi desen?",
-    "choices": [
-      "Facade",
-      "Proxy",
-      "Adapter",
-      "Flyweight",
-      "Composite"
-    ],
+    "choices": ["Facade", "Proxy", "Adapter", "Flyweight", "Composite"],
     "correctIndex": 1,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Proxy. Kaynak: PDF sayfa 84."
@@ -349,13 +259,7 @@
       "page": 84
     },
     "question": "Kahveye süt, karamel, çikolata dinamik katmanlar olarak ekleniyor. Hangi desen?",
-    "choices": [
-      "Adapter",
-      "Flyweight",
-      "Composite",
-      "Facade",
-      "Decorator"
-    ],
+    "choices": ["Adapter", "Flyweight", "Composite", "Facade", "Decorator"],
     "correctIndex": 4,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Decorator. Kaynak: PDF sayfa 84."
@@ -368,13 +272,7 @@
       "page": 84
     },
     "question": "Dosya ve klasörler aynı getSize() arayüzünü kullanıyor. Hangi desen?",
-    "choices": [
-      "Facade",
-      "Proxy",
-      "Composite",
-      "Adapter",
-      "Flyweight"
-    ],
+    "choices": ["Facade", "Proxy", "Composite", "Adapter", "Flyweight"],
     "correctIndex": 2,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Composite. Kaynak: PDF sayfa 84."
@@ -387,13 +285,7 @@
       "page": 84
     },
     "question": "Rapor türü ve PDF/Excel/HTML üretim motoru bağımsız değişiyor. Hangi desen?",
-    "choices": [
-      "Bridge",
-      "Adapter",
-      "Flyweight",
-      "Composite",
-      "Facade"
-    ],
+    "choices": ["Bridge", "Adapter", "Flyweight", "Composite", "Facade"],
     "correctIndex": 0,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Bridge. Kaynak: PDF sayfa 84."
@@ -406,13 +298,7 @@
       "page": 84
     },
     "question": "30.000 restoran aynı ikon grafiğini paylaşıyor. Hangi desen?",
-    "choices": [
-      "Composite",
-      "Facade",
-      "Proxy",
-      "Flyweight",
-      "Adapter"
-    ],
+    "choices": ["Composite", "Facade", "Proxy", "Flyweight", "Adapter"],
     "correctIndex": 3,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Flyweight. Kaynak: PDF sayfa 84."
@@ -425,13 +311,7 @@
       "page": 84
     },
     "question": "Dış öğrenci verisi üniversitenin beklediği arayüze dönüştürülüyor. Hangi desen?",
-    "choices": [
-      "Proxy",
-      "Adapter",
-      "Flyweight",
-      "Composite",
-      "Facade"
-    ],
+    "choices": ["Proxy", "Adapter", "Flyweight", "Composite", "Facade"],
     "correctIndex": 1,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Adapter. Kaynak: PDF sayfa 84."
@@ -444,13 +324,7 @@
       "page": 84
     },
     "question": "Fotoğraf gerçek yüklemesi sadece açıldığında yapılıyor. Hangi desen?",
-    "choices": [
-      "Adapter",
-      "Flyweight",
-      "Composite",
-      "Facade",
-      "Proxy"
-    ],
+    "choices": ["Adapter", "Flyweight", "Composite", "Facade", "Proxy"],
     "correctIndex": 4,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Proxy. Kaynak: PDF sayfa 84."
@@ -463,13 +337,7 @@
       "page": 85
     },
     "question": "Bildirimlere isteğe bağlı loglama ve retry davranışı ekleniyor. Hangi desen?",
-    "choices": [
-      "Composite",
-      "Facade",
-      "Decorator",
-      "Adapter",
-      "Flyweight"
-    ],
+    "choices": ["Composite", "Facade", "Decorator", "Adapter", "Flyweight"],
     "correctIndex": 2,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Decorator. Kaynak: PDF sayfa 85."
@@ -482,13 +350,7 @@
       "page": 85
     },
     "question": "Departmanlar ve çalışanlar tek hiyerarşide personel sayısını hesaplıyor. Hangi desen?",
-    "choices": [
-      "Composite",
-      "Adapter",
-      "Flyweight",
-      "Facade",
-      "Proxy"
-    ],
+    "choices": ["Composite", "Adapter", "Flyweight", "Facade", "Proxy"],
     "correctIndex": 0,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Composite. Kaynak: PDF sayfa 85."
@@ -501,13 +363,7 @@
       "page": 85
     },
     "question": "Para gönderme doğrulama, limit, transfer ve bildirimi tek çağrıyla yönetiyor. Hangi desen?",
-    "choices": [
-      "Flyweight",
-      "Composite",
-      "Proxy",
-      "Facade",
-      "Adapter"
-    ],
+    "choices": ["Flyweight", "Composite", "Proxy", "Facade", "Adapter"],
     "correctIndex": 3,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Facade. Kaynak: PDF sayfa 85."
@@ -520,13 +376,7 @@
       "page": 85
     },
     "question": "Kumanda türleri ile televizyon/radyo/hoparlör türleri ayrı geliştiriliyor. Hangi desen?",
-    "choices": [
-      "Facade",
-      "Bridge",
-      "Adapter",
-      "Flyweight",
-      "Composite"
-    ],
+    "choices": ["Facade", "Bridge", "Adapter", "Flyweight", "Composite"],
     "correctIndex": 1,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Bridge. Kaynak: PDF sayfa 85."
@@ -539,13 +389,7 @@
       "page": 85
     },
     "question": "Büyük PDF nesnesi belge açılana kadar oluşturulmuyor. Hangi desen?",
-    "choices": [
-      "Adapter",
-      "Flyweight",
-      "Composite",
-      "Facade",
-      "Proxy"
-    ],
+    "choices": ["Adapter", "Flyweight", "Composite", "Facade", "Proxy"],
     "correctIndex": 4,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Proxy. Kaynak: PDF sayfa 85."
@@ -558,13 +402,7 @@
       "page": 85
     },
     "question": "Eski calculateOldInvoice() metodu generateInvoice() arayüzüne bağlanıyor. Hangi desen?",
-    "choices": [
-      "Facade",
-      "Proxy",
-      "Adapter",
-      "Flyweight",
-      "Composite"
-    ],
+    "choices": ["Facade", "Proxy", "Adapter", "Flyweight", "Composite"],
     "correctIndex": 2,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Adapter. Kaynak: PDF sayfa 85."
@@ -577,13 +415,7 @@
       "page": 85
     },
     "question": "Şekiller SVG ve Canvas motorlarından bağımsız geliştiriliyor. Hangi desen?",
-    "choices": [
-      "Bridge",
-      "Adapter",
-      "Flyweight",
-      "Composite",
-      "Facade"
-    ],
+    "choices": ["Bridge", "Adapter", "Flyweight", "Composite", "Facade"],
     "correctIndex": 0,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Bridge. Kaynak: PDF sayfa 85."
@@ -596,13 +428,7 @@
       "page": 85
     },
     "question": "Siparişe hediye paketi ve sigorta dinamik ekleniyor. Hangi desen?",
-    "choices": [
-      "Flyweight",
-      "Composite",
-      "Facade",
-      "Decorator",
-      "Adapter"
-    ],
+    "choices": ["Flyweight", "Composite", "Facade", "Decorator", "Adapter"],
     "correctIndex": 3,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Decorator. Kaynak: PDF sayfa 85."
@@ -615,13 +441,7 @@
       "page": 85
     },
     "question": "500 öğrenci aynı CourseInfo nesnesini paylaşıyor. Hangi desen?",
-    "choices": [
-      "Proxy",
-      "Flyweight",
-      "Adapter",
-      "Composite",
-      "Facade"
-    ],
+    "choices": ["Proxy", "Flyweight", "Adapter", "Composite", "Facade"],
     "correctIndex": 1,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Flyweight. Kaynak: PDF sayfa 85."
@@ -634,13 +454,7 @@
       "page": 85
     },
     "question": "Tek şekil ve şekil grubu aynı move() işlemini kullanıyor. Hangi desen?",
-    "choices": [
-      "Adapter",
-      "Flyweight",
-      "Facade",
-      "Proxy",
-      "Composite"
-    ],
+    "choices": ["Adapter", "Flyweight", "Facade", "Proxy", "Composite"],
     "correctIndex": 4,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: Composite. Kaynak: PDF sayfa 85."

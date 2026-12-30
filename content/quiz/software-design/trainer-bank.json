@@ -116,9 +116,7 @@
       "explanation": "Doğru cevap: Mimari. PDF sayfa 36.",
       "source": {
         "id": "sd-source-architecture",
-        "slides": [
-          36
-        ]
+        "slides": [36]
       }
     },
     {
@@ -138,9 +136,7 @@
       "explanation": "Doğru cevap: Kod/tasarım. PDF sayfa 36.",
       "source": {
         "id": "sd-source-architecture",
-        "slides": [
-          36
-        ]
+        "slides": [36]
       }
     },
     {
@@ -160,9 +156,7 @@
       "explanation": "Doğru cevap: Mimari. PDF sayfa 36.",
       "source": {
         "id": "sd-source-architecture",
-        "slides": [
-          36
-        ]
+        "slides": [36]
       }
     },
     {
@@ -182,9 +176,7 @@
       "explanation": "Doğru cevap: İletişim ve operasyonel mimari. PDF sayfa 36.",
       "source": {
         "id": "sd-source-architecture",
-        "slides": [
-          36
-        ]
+        "slides": [36]
       }
     },
     {
@@ -204,9 +196,7 @@
       "explanation": "Doğru cevap: Mimari. PDF sayfa 36.",
       "source": {
         "id": "sd-source-architecture",
-        "slides": [
-          36
-        ]
+        "slides": [36]
       }
     },
     {
@@ -226,9 +216,7 @@
       "explanation": "Doğru cevap: Önemli davranışı seçmek ile iç durumu korumak. PDF sayfa 40.",
       "source": {
         "id": "sd-source-ood",
-        "slides": [
-          40
-        ]
+        "slides": [40]
       }
     },
     {
@@ -248,9 +236,7 @@
       "explanation": "Doğru cevap: İlişkili sorumlulukları odaklamak. PDF sayfa 40.",
       "source": {
         "id": "sd-source-ood",
-        "slides": [
-          40
-        ]
+        "slides": [40]
       }
     },
     {
@@ -270,9 +256,7 @@
       "explanation": "Doğru cevap: Gereksiz modüller arası bağımlılığı azaltmak. PDF sayfa 40.",
       "source": {
         "id": "sd-source-ood",
-        "slides": [
-          40
-        ]
+        "slides": [40]
       }
     },
     {
@@ -292,9 +276,7 @@
       "explanation": "Doğru cevap: Sıfır/bir, en az bir, sıfır veya daha çok. PDF sayfa 40.",
       "source": {
         "id": "sd-source-ood",
-        "slides": [
-          40
-        ]
+        "slides": [40]
       }
     },
     {
@@ -314,9 +296,7 @@
       "explanation": "Doğru cevap: Güçlü bütün-parça ve yaşam döngüsü sahipliği. PDF sayfa 40.",
       "source": {
         "id": "sd-source-ood",
-        "slides": [
-          40
-        ]
+        "slides": [40]
       }
     },
     {
@@ -336,9 +316,7 @@
       "explanation": "Doğru cevap: Kalıtım ile arayüz sözleşmesini uygulama. PDF sayfa 40.",
       "source": {
         "id": "sd-source-ood",
-        "slides": [
-          40
-        ]
+        "slides": [40]
       }
     },
     {
@@ -358,9 +336,7 @@
       "explanation": "Doğru cevap: Kişiyi değil rolü. PDF sayfa 32.",
       "source": {
         "id": "sd-source-uml",
-        "slides": [
-          32
-        ]
+        "slides": [32]
       }
     },
     {
@@ -380,9 +356,7 @@
       "explanation": "Doğru cevap: Kullanıcı hedefini anlatan fiille. PDF sayfa 32.",
       "source": {
         "id": "sd-source-uml",
-        "slides": [
-          32
-        ]
+        "slides": [32]
       }
     },
     {
@@ -402,9 +376,7 @@
       "explanation": "Doğru cevap: Zorunlu ortak davranış ile koşullu davranış. PDF sayfa 32.",
       "source": {
         "id": "sd-source-uml",
-        "slides": [
-          32
-        ]
+        "slides": [32]
       }
     },
     {
@@ -424,9 +396,7 @@
       "explanation": "Doğru cevap: Ne yapılır ve nasıl/hangi sırada yapılır. PDF sayfa 32.",
       "source": {
         "id": "sd-source-uml",
-        "slides": [
-          32
-        ]
+        "slides": [32]
       }
     },
     {
@@ -446,9 +416,7 @@
       "explanation": "Doğru cevap: Katılımcının etkileşimdeki varlığını. PDF sayfa 32.",
       "source": {
         "id": "sd-source-uml",
-        "slides": [
-          32
-        ]
+        "slides": [32]
       }
     },
     {
@@ -468,9 +436,7 @@
       "explanation": "Doğru cevap: Yanıtı bekleme ile beklemeden ilerleme. PDF sayfa 32.",
       "source": {
         "id": "sd-source-uml",
-        "slides": [
-          32
-        ]
+        "slides": [32]
       }
     },
     {
@@ -490,9 +456,7 @@
       "explanation": "Doğru cevap: Koşullu mesaj veya akışta. PDF sayfa 32.",
       "source": {
         "id": "sd-source-uml",
-        "slides": [
-          32
-        ]
+        "slides": [32]
       }
     },
     {
@@ -501,20 +465,12 @@
       "topicId": "solid",
       "difficulty": "intermediate",
       "question": "PaymentService doğrudan tek bankanın somut sınıfına bağlı. İlgili ilke?",
-      "choices": [
-        "YAGNI",
-        "DIP",
-        "ISP",
-        "SRP",
-        "OCP"
-      ],
+      "choices": ["YAGNI", "DIP", "ISP", "SRP", "OCP"],
       "correctIndex": 1,
       "explanation": "Doğru cevap: DIP. PDF sayfa 38.",
       "source": {
         "id": "sd-source-solid",
-        "slides": [
-          38
-        ]
+        "slides": [38]
       }
     },
     {
@@ -523,20 +479,12 @@
       "topicId": "solid",
       "difficulty": "intermediate",
       "question": "IWorker arayüzünde kullanılmayan 15 metot var. İlgili ilke?",
-      "choices": [
-        "DIP",
-        "SRP",
-        "OCP",
-        "YAGNI",
-        "ISP"
-      ],
+      "choices": ["DIP", "SRP", "OCP", "YAGNI", "ISP"],
       "correctIndex": 4,
       "explanation": "Doğru cevap: ISP. PDF sayfa 38.",
       "source": {
         "id": "sd-source-solid",
-        "slides": [
-          38
-        ]
+        "slides": [38]
       }
     },
     {
@@ -545,20 +493,12 @@
       "topicId": "solid",
       "difficulty": "intermediate",
       "question": "StudentService kayıt, PDF ve SMS yapıyor. İlgili ilke?",
-      "choices": [
-        "OCP",
-        "YAGNI",
-        "SRP",
-        "DIP",
-        "ISP"
-      ],
+      "choices": ["OCP", "YAGNI", "SRP", "DIP", "ISP"],
       "correctIndex": 2,
       "explanation": "Doğru cevap: SRP. PDF sayfa 38.",
       "source": {
         "id": "sd-source-solid",
-        "slides": [
-          38
-        ]
+        "slides": [38]
       }
     },
     {
@@ -567,20 +507,12 @@
       "topicId": "solid",
       "difficulty": "intermediate",
       "question": "Yeni indirim için switch sürekli değişiyor. İlgili ilke?",
-      "choices": [
-        "OCP",
-        "DIP",
-        "ISP",
-        "SRP",
-        "YAGNI"
-      ],
+      "choices": ["OCP", "DIP", "ISP", "SRP", "YAGNI"],
       "correctIndex": 0,
       "explanation": "Doğru cevap: OCP. PDF sayfa 38.",
       "source": {
         "id": "sd-source-solid",
-        "slides": [
-          38
-        ]
+        "slides": [38]
       }
     },
     {
@@ -589,20 +521,12 @@
       "topicId": "solid",
       "difficulty": "intermediate",
       "question": "Henüz istenmeyen 10 yıllık özellikler kodlanıyor. İlgili ilke?",
-      "choices": [
-        "ISP",
-        "SRP",
-        "OCP",
-        "YAGNI",
-        "DIP"
-      ],
+      "choices": ["ISP", "SRP", "OCP", "YAGNI", "DIP"],
       "correctIndex": 3,
       "explanation": "Doğru cevap: YAGNI. PDF sayfa 38.",
       "source": {
         "id": "sd-source-solid",
-        "slides": [
-          38
-        ]
+        "slides": [38]
       }
     },
     {
@@ -611,20 +535,12 @@
       "topicId": "solid",
       "difficulty": "intermediate",
       "question": "Alt sınıf üst türün zorunlu metodunu her zaman reddediyor. İlgili ilke?",
-      "choices": [
-        "OCP",
-        "LSP",
-        "DIP",
-        "ISP",
-        "SRP"
-      ],
+      "choices": ["OCP", "LSP", "DIP", "ISP", "SRP"],
       "correctIndex": 1,
       "explanation": "Doğru cevap: LSP. PDF sayfa 38.",
       "source": {
         "id": "sd-source-solid",
-        "slides": [
-          38
-        ]
+        "slides": [38]
       }
     },
     {
@@ -633,20 +549,12 @@
       "topicId": "solid",
       "difficulty": "intermediate",
       "question": "Küçük kulüp uygulaması için gereksiz mikroservis mimarisi kuruluyor. İlgili ilke?",
-      "choices": [
-        "DIP",
-        "ISP",
-        "SRP",
-        "OCP",
-        "KISS"
-      ],
+      "choices": ["DIP", "ISP", "SRP", "OCP", "KISS"],
       "correctIndex": 4,
       "explanation": "Doğru cevap: KISS. PDF sayfa 38.",
       "source": {
         "id": "sd-source-solid",
-        "slides": [
-          38
-        ]
+        "slides": [38]
       }
     },
     {
@@ -655,20 +563,12 @@
       "topicId": "solid",
       "difficulty": "intermediate",
       "question": "Aynı doğrulama kodu beş sınıfta tekrar ediyor. İlgili ilke?",
-      "choices": [
-        "SRP",
-        "OCP",
-        "DRY",
-        "DIP",
-        "ISP"
-      ],
+      "choices": ["SRP", "OCP", "DRY", "DIP", "ISP"],
       "correctIndex": 2,
       "explanation": "Doğru cevap: DRY. PDF sayfa 38.",
       "source": {
         "id": "sd-source-solid",
-        "slides": [
-          38
-        ]
+        "slides": [38]
       }
     },
     {
@@ -688,9 +588,7 @@
       "explanation": "Doğru cevap: Ortak 3D model ve doku. Kaynak: PDF sayfa 21.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          21
-        ]
+        "slides": [21]
       }
     },
     {
@@ -699,20 +597,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "OBS harici fetchPersonRecord() metodunu getStudentInfo() arayüzüne uyarlıyor. Hangi desen?",
-      "choices": [
-        "Composite",
-        "Facade",
-        "Proxy",
-        "Adapter",
-        "Flyweight"
-      ],
+      "choices": ["Composite", "Facade", "Proxy", "Adapter", "Flyweight"],
       "correctIndex": 3,
       "explanation": "Doğru cevap: Adapter. Kaynak: PDF sayfa 37.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          37
-        ]
+        "slides": [37]
       }
     },
     {
@@ -721,20 +611,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "50.000 ağaç aynı 3D modelini paylaşıyor. Hangi desen?",
-      "choices": [
-        "Proxy",
-        "Flyweight",
-        "Adapter",
-        "Composite",
-        "Facade"
-      ],
+      "choices": ["Proxy", "Flyweight", "Adapter", "Composite", "Facade"],
       "correctIndex": 1,
       "explanation": "Doğru cevap: Flyweight. Kaynak: PDF sayfa 37.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          37
-        ]
+        "slides": [37]
       }
     },
     {
@@ -743,20 +625,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Farklı kargo API'leri tek createShipment() arayüzüne bağlanıyor. Hangi desen?",
-      "choices": [
-        "Flyweight",
-        "Composite",
-        "Facade",
-        "Proxy",
-        "Adapter"
-      ],
+      "choices": ["Flyweight", "Composite", "Facade", "Proxy", "Adapter"],
       "correctIndex": 4,
       "explanation": "Doğru cevap: Adapter. Kaynak: PDF sayfa 37.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          37
-        ]
+        "slides": [37]
       }
     },
     {
@@ -765,20 +639,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Stok, ödeme ve bildirim servisleri placeOrder() ile tek çağrıdan yönetiliyor. Hangi desen?",
-      "choices": [
-        "Composite",
-        "Proxy",
-        "Facade",
-        "Adapter",
-        "Flyweight"
-      ],
+      "choices": ["Composite", "Proxy", "Facade", "Adapter", "Flyweight"],
       "correctIndex": 2,
       "explanation": "Doğru cevap: Facade. Kaynak: PDF sayfa 59.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          59
-        ]
+        "slides": [59]
       }
     },
     {
@@ -787,20 +653,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "pay() bekleyen sisteme makePayment() sunan banka bağlanıyor. Hangi desen?",
-      "choices": [
-        "Adapter",
-        "Flyweight",
-        "Composite",
-        "Facade",
-        "Proxy"
-      ],
+      "choices": ["Adapter", "Flyweight", "Composite", "Facade", "Proxy"],
       "correctIndex": 0,
       "explanation": "Doğru cevap: Adapter. Kaynak: PDF sayfa 59.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          59
-        ]
+        "slides": [59]
       }
     },
     {
@@ -820,9 +678,7 @@
       "explanation": "Doğru cevap: Hayır, servisler çalışmaya devam eder. Kaynak: PDF sayfa 59.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          59
-        ]
+        "slides": [59]
       }
     },
     {
@@ -831,20 +687,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Bildirim sistemine loglama ve retry isteğe bağlı ekleniyor. Hangi desen?",
-      "choices": [
-        "Facade",
-        "Decorator",
-        "Adapter",
-        "Flyweight",
-        "Composite"
-      ],
+      "choices": ["Facade", "Decorator", "Adapter", "Flyweight", "Composite"],
       "correctIndex": 1,
       "explanation": "Doğru cevap: Decorator. Kaynak: PDF sayfa 75.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          75
-        ]
+        "slides": [75]
       }
     },
     {
@@ -853,20 +701,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Hasta dosyasına erişmeden önce yetki kontrolü yapılıyor. Hangi desen?",
-      "choices": [
-        "Adapter",
-        "Flyweight",
-        "Composite",
-        "Facade",
-        "Proxy"
-      ],
+      "choices": ["Adapter", "Flyweight", "Composite", "Facade", "Proxy"],
       "correctIndex": 4,
       "explanation": "Doğru cevap: Proxy. Kaynak: PDF sayfa 75.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          75
-        ]
+        "slides": [75]
       }
     },
     {
@@ -875,20 +715,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "50 TL kahveye iki kez 10 TL MilkDecorator uygulanırsa fiyat?",
-      "choices": [
-        "80 TL",
-        "100 TL",
-        "70 TL",
-        "50 TL",
-        "60 TL"
-      ],
+      "choices": ["80 TL", "100 TL", "70 TL", "50 TL", "60 TL"],
       "correctIndex": 2,
       "explanation": "Doğru cevap: 70 TL. Kaynak: PDF sayfa 75.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          75
-        ]
+        "slides": [75]
       }
     },
     {
@@ -908,9 +740,7 @@
       "explanation": "Doğru cevap: Hayır. Kaynak: PDF sayfa 75.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          75
-        ]
+        "slides": [75]
       }
     },
     {
@@ -919,20 +749,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Normal ve acil bildirimler SMS, e-posta ve mobil kanallardan bağımsız gelişiyor. Hangi desen?",
-      "choices": [
-        "Flyweight",
-        "Composite",
-        "Facade",
-        "Bridge",
-        "Adapter"
-      ],
+      "choices": ["Flyweight", "Composite", "Facade", "Bridge", "Adapter"],
       "correctIndex": 3,
       "explanation": "Doğru cevap: Bridge. Kaynak: PDF sayfa 83.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          83
-        ]
+        "slides": [83]
       }
     },
     {
@@ -941,20 +763,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "3 rapor türü × 4 çıktı biçiminin her kombinasyonuna bir sınıf yazılırsa kaç sınıf?",
-      "choices": [
-        "24",
-        "12",
-        "3",
-        "4",
-        "7"
-      ],
+      "choices": ["24", "12", "3", "4", "7"],
       "correctIndex": 1,
       "explanation": "Doğru cevap: 12. Kaynak: PDF sayfa 83.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          83
-        ]
+        "slides": [83]
       }
     },
     {
@@ -963,20 +777,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Çalışma sırasında loglama ve yeniden deneme davranışı ekleniyor. Hangi desen?",
-      "choices": [
-        "Adapter",
-        "Flyweight",
-        "Composite",
-        "Facade",
-        "Decorator"
-      ],
+      "choices": ["Adapter", "Flyweight", "Composite", "Facade", "Decorator"],
       "correctIndex": 4,
       "explanation": "Doğru cevap: Decorator. Kaynak: PDF sayfa 83.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          83
-        ]
+        "slides": [83]
       }
     },
     {
@@ -985,20 +791,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Yeni banka makePayment() metodunu pay() bekleyen sisteme dönüştürücüyle sunuyor. Hangi desen?",
-      "choices": [
-        "Facade",
-        "Proxy",
-        "Adapter",
-        "Flyweight",
-        "Composite"
-      ],
+      "choices": ["Facade", "Proxy", "Adapter", "Flyweight", "Composite"],
       "correctIndex": 2,
       "explanation": "Doğru cevap: Adapter. Kaynak: PDF sayfa 84.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          84
-        ]
+        "slides": [84]
       }
     },
     {
@@ -1007,20 +805,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "20.000 asker ortak 3B model ve dokuyu paylaşıyor. Hangi desen?",
-      "choices": [
-        "Flyweight",
-        "Adapter",
-        "Composite",
-        "Facade",
-        "Proxy"
-      ],
+      "choices": ["Flyweight", "Adapter", "Composite", "Facade", "Proxy"],
       "correctIndex": 0,
       "explanation": "Doğru cevap: Flyweight. Kaynak: PDF sayfa 84.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          84
-        ]
+        "slides": [84]
       }
     },
     {
@@ -1029,20 +819,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Siparişi Tamamla; stok, ödeme ve bildirimi tek metotla başlatıyor. Hangi desen?",
-      "choices": [
-        "Flyweight",
-        "Composite",
-        "Proxy",
-        "Facade",
-        "Adapter"
-      ],
+      "choices": ["Flyweight", "Composite", "Proxy", "Facade", "Adapter"],
       "correctIndex": 3,
       "explanation": "Doğru cevap: Facade. Kaynak: PDF sayfa 84.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          84
-        ]
+        "slides": [84]
       }
     },
     {
@@ -1051,20 +833,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Hasta dosyasına yetkisiz erişim aracı tarafından engelleniyor. Hangi desen?",
-      "choices": [
-        "Facade",
-        "Proxy",
-        "Adapter",
-        "Flyweight",
-        "Composite"
-      ],
+      "choices": ["Facade", "Proxy", "Adapter", "Flyweight", "Composite"],
       "correctIndex": 1,
       "explanation": "Doğru cevap: Proxy. Kaynak: PDF sayfa 84.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          84
-        ]
+        "slides": [84]
       }
     },
     {
@@ -1073,20 +847,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Kahveye süt, karamel, çikolata dinamik katmanlar olarak ekleniyor. Hangi desen?",
-      "choices": [
-        "Adapter",
-        "Flyweight",
-        "Composite",
-        "Facade",
-        "Decorator"
-      ],
+      "choices": ["Adapter", "Flyweight", "Composite", "Facade", "Decorator"],
       "correctIndex": 4,
       "explanation": "Doğru cevap: Decorator. Kaynak: PDF sayfa 84.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          84
-        ]
+        "slides": [84]
       }
     },
     {
@@ -1095,20 +861,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Dosya ve klasörler aynı getSize() arayüzünü kullanıyor. Hangi desen?",
-      "choices": [
-        "Facade",
-        "Proxy",
-        "Composite",
-        "Adapter",
-        "Flyweight"
-      ],
+      "choices": ["Facade", "Proxy", "Composite", "Adapter", "Flyweight"],
       "correctIndex": 2,
       "explanation": "Doğru cevap: Composite. Kaynak: PDF sayfa 84.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          84
-        ]
+        "slides": [84]
       }
     },
     {
@@ -1117,20 +875,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Rapor türü ve PDF/Excel/HTML üretim motoru bağımsız değişiyor. Hangi desen?",
-      "choices": [
-        "Bridge",
-        "Adapter",
-        "Flyweight",
-        "Composite",
-        "Facade"
-      ],
+      "choices": ["Bridge", "Adapter", "Flyweight", "Composite", "Facade"],
       "correctIndex": 0,
       "explanation": "Doğru cevap: Bridge. Kaynak: PDF sayfa 84.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          84
-        ]
+        "slides": [84]
       }
     },
     {
@@ -1139,20 +889,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "30.000 restoran aynı ikon grafiğini paylaşıyor. Hangi desen?",
-      "choices": [
-        "Composite",
-        "Facade",
-        "Proxy",
-        "Flyweight",
-        "Adapter"
-      ],
+      "choices": ["Composite", "Facade", "Proxy", "Flyweight", "Adapter"],
       "correctIndex": 3,
       "explanation": "Doğru cevap: Flyweight. Kaynak: PDF sayfa 84.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          84
-        ]
+        "slides": [84]
       }
     },
     {
@@ -1161,20 +903,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Dış öğrenci verisi üniversitenin beklediği arayüze dönüştürülüyor. Hangi desen?",
-      "choices": [
-        "Proxy",
-        "Adapter",
-        "Flyweight",
-        "Composite",
-        "Facade"
-      ],
+      "choices": ["Proxy", "Adapter", "Flyweight", "Composite", "Facade"],
       "correctIndex": 1,
       "explanation": "Doğru cevap: Adapter. Kaynak: PDF sayfa 84.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          84
-        ]
+        "slides": [84]
       }
     },
     {
@@ -1183,20 +917,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Fotoğraf gerçek yüklemesi sadece açıldığında yapılıyor. Hangi desen?",
-      "choices": [
-        "Adapter",
-        "Flyweight",
-        "Composite",
-        "Facade",
-        "Proxy"
-      ],
+      "choices": ["Adapter", "Flyweight", "Composite", "Facade", "Proxy"],
       "correctIndex": 4,
       "explanation": "Doğru cevap: Proxy. Kaynak: PDF sayfa 84.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          84
-        ]
+        "slides": [84]
       }
     },
     {
@@ -1205,20 +931,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Bildirimlere isteğe bağlı loglama ve retry davranışı ekleniyor. Hangi desen?",
-      "choices": [
-        "Composite",
-        "Facade",
-        "Decorator",
-        "Adapter",
-        "Flyweight"
-      ],
+      "choices": ["Composite", "Facade", "Decorator", "Adapter", "Flyweight"],
       "correctIndex": 2,
       "explanation": "Doğru cevap: Decorator. Kaynak: PDF sayfa 85.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          85
-        ]
+        "slides": [85]
       }
     },
     {
@@ -1227,20 +945,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Departmanlar ve çalışanlar tek hiyerarşide personel sayısını hesaplıyor. Hangi desen?",
-      "choices": [
-        "Composite",
-        "Adapter",
-        "Flyweight",
-        "Facade",
-        "Proxy"
-      ],
+      "choices": ["Composite", "Adapter", "Flyweight", "Facade", "Proxy"],
       "correctIndex": 0,
       "explanation": "Doğru cevap: Composite. Kaynak: PDF sayfa 85.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          85
-        ]
+        "slides": [85]
       }
     },
     {
@@ -1249,20 +959,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Para gönderme doğrulama, limit, transfer ve bildirimi tek çağrıyla yönetiyor. Hangi desen?",
-      "choices": [
-        "Flyweight",
-        "Composite",
-        "Proxy",
-        "Facade",
-        "Adapter"
-      ],
+      "choices": ["Flyweight", "Composite", "Proxy", "Facade", "Adapter"],
       "correctIndex": 3,
       "explanation": "Doğru cevap: Facade. Kaynak: PDF sayfa 85.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          85
-        ]
+        "slides": [85]
       }
     },
     {
@@ -1271,20 +973,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Kumanda türleri ile televizyon/radyo/hoparlör türleri ayrı geliştiriliyor. Hangi desen?",
-      "choices": [
-        "Facade",
-        "Bridge",
-        "Adapter",
-        "Flyweight",
-        "Composite"
-      ],
+      "choices": ["Facade", "Bridge", "Adapter", "Flyweight", "Composite"],
       "correctIndex": 1,
       "explanation": "Doğru cevap: Bridge. Kaynak: PDF sayfa 85.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          85
-        ]
+        "slides": [85]
       }
     },
     {
@@ -1293,20 +987,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Büyük PDF nesnesi belge açılana kadar oluşturulmuyor. Hangi desen?",
-      "choices": [
-        "Adapter",
-        "Flyweight",
-        "Composite",
-        "Facade",
-        "Proxy"
-      ],
+      "choices": ["Adapter", "Flyweight", "Composite", "Facade", "Proxy"],
       "correctIndex": 4,
       "explanation": "Doğru cevap: Proxy. Kaynak: PDF sayfa 85.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          85
-        ]
+        "slides": [85]
       }
     },
     {
@@ -1315,20 +1001,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Eski calculateOldInvoice() metodu generateInvoice() arayüzüne bağlanıyor. Hangi desen?",
-      "choices": [
-        "Facade",
-        "Proxy",
-        "Adapter",
-        "Flyweight",
-        "Composite"
-      ],
+      "choices": ["Facade", "Proxy", "Adapter", "Flyweight", "Composite"],
       "correctIndex": 2,
       "explanation": "Doğru cevap: Adapter. Kaynak: PDF sayfa 85.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          85
-        ]
+        "slides": [85]
       }
     },
     {
@@ -1337,20 +1015,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Şekiller SVG ve Canvas motorlarından bağımsız geliştiriliyor. Hangi desen?",
-      "choices": [
-        "Bridge",
-        "Adapter",
-        "Flyweight",
-        "Composite",
-        "Facade"
-      ],
+      "choices": ["Bridge", "Adapter", "Flyweight", "Composite", "Facade"],
       "correctIndex": 0,
       "explanation": "Doğru cevap: Bridge. Kaynak: PDF sayfa 85.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          85
-        ]
+        "slides": [85]
       }
     },
     {
@@ -1359,20 +1029,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Siparişe hediye paketi ve sigorta dinamik ekleniyor. Hangi desen?",
-      "choices": [
-        "Flyweight",
-        "Composite",
-        "Facade",
-        "Decorator",
-        "Adapter"
-      ],
+      "choices": ["Flyweight", "Composite", "Facade", "Decorator", "Adapter"],
       "correctIndex": 3,
       "explanation": "Doğru cevap: Decorator. Kaynak: PDF sayfa 85.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          85
-        ]
+        "slides": [85]
       }
     },
     {
@@ -1381,20 +1043,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "500 öğrenci aynı CourseInfo nesnesini paylaşıyor. Hangi desen?",
-      "choices": [
-        "Proxy",
-        "Flyweight",
-        "Adapter",
-        "Composite",
-        "Facade"
-      ],
+      "choices": ["Proxy", "Flyweight", "Adapter", "Composite", "Facade"],
       "correctIndex": 1,
       "explanation": "Doğru cevap: Flyweight. Kaynak: PDF sayfa 85.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          85
-        ]
+        "slides": [85]
       }
     },
     {
@@ -1403,20 +1057,12 @@
       "topicId": "structural",
       "difficulty": "intermediate",
       "question": "Tek şekil ve şekil grubu aynı move() işlemini kullanıyor. Hangi desen?",
-      "choices": [
-        "Adapter",
-        "Flyweight",
-        "Facade",
-        "Proxy",
-        "Composite"
-      ],
+      "choices": ["Adapter", "Flyweight", "Facade", "Proxy", "Composite"],
       "correctIndex": 4,
       "explanation": "Doğru cevap: Composite. Kaynak: PDF sayfa 85.",
       "source": {
         "id": "sd-source-structural",
-        "slides": [
-          85
-        ]
+        "slides": [85]
       }
     },
     {
@@ -1436,9 +1082,7 @@
       "explanation": "Doğru cevap: Hayır. Kaynak PDF, sayfa 13.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          13
-        ]
+        "slides": [13]
       }
     },
     {
@@ -1458,9 +1102,7 @@
       "explanation": "Doğru cevap: Singleton. Kaynak PDF, sayfa 13.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          13
-        ]
+        "slides": [13]
       }
     },
     {
@@ -1480,9 +1122,7 @@
       "explanation": "Doğru cevap: Aynı nesne. Kaynak PDF, sayfa 13.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          13
-        ]
+        "slides": [13]
       }
     },
     {
@@ -1502,9 +1142,7 @@
       "explanation": "Doğru cevap: Factory. Kaynak PDF, sayfa 23.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          23
-        ]
+        "slides": [23]
       }
     },
     {
@@ -1524,9 +1162,7 @@
       "explanation": "Doğru cevap: Factory sınıfı veya oluşturucu yapı. Kaynak PDF, sayfa 23.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          23
-        ]
+        "slides": [23]
       }
     },
     {
@@ -1546,9 +1182,7 @@
       "explanation": "Doğru cevap: Singleton. Kaynak PDF, sayfa 23.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          23
-        ]
+        "slides": [23]
       }
     },
     {
@@ -1568,9 +1202,7 @@
       "explanation": "Doğru cevap: Notification arayüzü. Kaynak PDF, sayfa 23.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          23
-        ]
+        "slides": [23]
       }
     },
     {
@@ -1590,9 +1222,7 @@
       "explanation": "Doğru cevap: Nesne oluşturma işlemini soyutlamak. Kaynak PDF, sayfa 23.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          23
-        ]
+        "slides": [23]
       }
     },
     {
@@ -1612,9 +1242,7 @@
       "explanation": "Doğru cevap: Abstract Factory. Kaynak PDF, sayfa 32.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          32
-        ]
+        "slides": [32]
       }
     },
     {
@@ -1634,9 +1262,7 @@
       "explanation": "Doğru cevap: Factory. Kaynak PDF, sayfa 32.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          32
-        ]
+        "slides": [32]
       }
     },
     {
@@ -1656,9 +1282,7 @@
       "explanation": "Doğru cevap: İlişkili nesne aileleri oluşturmak. Kaynak PDF, sayfa 32.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          32
-        ]
+        "slides": [32]
       }
     },
     {
@@ -1678,9 +1302,7 @@
       "explanation": "Doğru cevap: Ürün ailesi. Kaynak PDF, sayfa 32.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          32
-        ]
+        "slides": [32]
       }
     },
     {
@@ -1700,9 +1322,7 @@
       "explanation": "Doğru cevap: Knight + Sword + Dragon. Kaynak PDF, sayfa 32.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          32
-        ]
+        "slides": [32]
       }
     },
     {
@@ -1722,9 +1342,7 @@
       "explanation": "Doğru cevap: Hayır. Kaynak PDF, sayfa 32.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          32
-        ]
+        "slides": [32]
       }
     },
     {
@@ -1744,9 +1362,7 @@
       "explanation": "Doğru cevap: Builder. Kaynak PDF, sayfa 41.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          41
-        ]
+        "slides": [41]
       }
     },
     {
@@ -1766,9 +1382,7 @@
       "explanation": "Doğru cevap: Factory. Kaynak PDF, sayfa 41.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          41
-        ]
+        "slides": [41]
       }
     },
     {
@@ -1788,9 +1402,7 @@
       "explanation": "Doğru cevap: Nihai nesneyi oluşturup döndürmek. Kaynak PDF, sayfa 41.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          41
-        ]
+        "slides": [41]
       }
     },
     {
@@ -1810,9 +1422,7 @@
       "explanation": "Doğru cevap: Hayır. Kaynak PDF, sayfa 41.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          41
-        ]
+        "slides": [41]
       }
     },
     {
@@ -1832,9 +1442,7 @@
       "explanation": "Doğru cevap: Abstract Factory. Kaynak PDF, sayfa 41.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          41
-        ]
+        "slides": [41]
       }
     },
     {
@@ -1854,9 +1462,7 @@
       "explanation": "Doğru cevap: Prototype. Kaynak PDF, sayfa 51.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          51
-        ]
+        "slides": [51]
       }
     },
     {
@@ -1876,9 +1482,7 @@
       "explanation": "Doğru cevap: İki değişken aynı nesneyi gösterir. Kaynak PDF, sayfa 51.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          51
-        ]
+        "slides": [51]
       }
     },
     {
@@ -1898,9 +1502,7 @@
       "explanation": "Doğru cevap: Dış nesne yeni, iç referanslar ortak olabilir. Kaynak PDF, sayfa 51.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          51
-        ]
+        "slides": [51]
       }
     },
     {
@@ -1920,9 +1522,7 @@
       "explanation": "Doğru cevap: Mevcut nesneyi kopyalayarak üretmek. Kaynak PDF, sayfa 51.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          51
-        ]
+        "slides": [51]
       }
     },
     {
@@ -1942,9 +1542,7 @@
       "explanation": "Doğru cevap: Builder. Kaynak PDF, sayfa 51.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          51
-        ]
+        "slides": [51]
       }
     },
     {
@@ -1964,9 +1562,7 @@
       "explanation": "Doğru cevap: Liste de kopyalanmalı. Kaynak PDF, sayfa 51.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          51
-        ]
+        "slides": [51]
       }
     },
     {
@@ -1986,9 +1582,7 @@
       "explanation": "Doğru cevap: Singleton. Kaynak PDF, sayfa 52.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          52
-        ]
+        "slides": [52]
       }
     },
     {
@@ -2008,9 +1602,7 @@
       "explanation": "Doğru cevap: Singleton. Kaynak PDF, sayfa 52.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          52
-        ]
+        "slides": [52]
       }
     },
     {
@@ -2030,9 +1622,7 @@
       "explanation": "Doğru cevap: Factory. Kaynak PDF, sayfa 52.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          52
-        ]
+        "slides": [52]
       }
     },
     {
@@ -2052,9 +1642,7 @@
       "explanation": "Doğru cevap: Somut nesne oluşturma bağımlılığını azaltmak. Kaynak PDF, sayfa 52.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          52
-        ]
+        "slides": [52]
       }
     },
     {
@@ -2074,9 +1662,7 @@
       "explanation": "Doğru cevap: Abstract Factory. Kaynak PDF, sayfa 52.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          52
-        ]
+        "slides": [52]
       }
     },
     {
@@ -2096,9 +1682,7 @@
       "explanation": "Doğru cevap: Belirli ürün ailesini üreten somut fabrika. Kaynak PDF, sayfa 53.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          53
-        ]
+        "slides": [53]
       }
     },
     {
@@ -2118,9 +1702,7 @@
       "explanation": "Doğru cevap: Builder. Kaynak PDF, sayfa 53.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          53
-        ]
+        "slides": [53]
       }
     },
     {
@@ -2140,9 +1722,7 @@
       "explanation": "Doğru cevap: Nihai ürünü oluşturup döndürmek. Kaynak PDF, sayfa 53.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          53
-        ]
+        "slides": [53]
       }
     },
     {
@@ -2162,9 +1742,7 @@
       "explanation": "Doğru cevap: Prototype. Kaynak PDF, sayfa 53.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          53
-        ]
+        "slides": [53]
       }
     },
     {
@@ -2184,9 +1762,7 @@
       "explanation": "Doğru cevap: İki değişken aynı nesneyi gösterir. Kaynak PDF, sayfa 53.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          53
-        ]
+        "slides": [53]
       }
     },
     {
@@ -2206,9 +1782,7 @@
       "explanation": "Doğru cevap: Singleton. Kaynak PDF, sayfa 54.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          54
-        ]
+        "slides": [54]
       }
     },
     {
@@ -2228,9 +1802,7 @@
       "explanation": "Doğru cevap: Abstract Factory. Kaynak PDF, sayfa 54.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          54
-        ]
+        "slides": [54]
       }
     },
     {
@@ -2250,9 +1822,7 @@
       "explanation": "Doğru cevap: Prototype. Kaynak PDF, sayfa 54.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          54
-        ]
+        "slides": [54]
       }
     },
     {
@@ -2272,9 +1842,7 @@
       "explanation": "Doğru cevap: Builder. Kaynak PDF, sayfa 54.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          54
-        ]
+        "slides": [54]
       }
     },
     {
@@ -2294,9 +1862,7 @@
       "explanation": "Doğru cevap: Factory. Kaynak PDF, sayfa 54.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          54
-        ]
+        "slides": [54]
       }
     },
     {
@@ -2316,9 +1882,7 @@
       "explanation": "Doğru cevap: Yeni dış nesne oluşabilir ama iç referanslar paylaşılabilir. Kaynak PDF, sayfa 55.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          55
-        ]
+        "slides": [55]
       }
     },
     {
@@ -2338,9 +1902,7 @@
       "explanation": "Doğru cevap: Abstract Factory ilişkili ürün aileleri oluşturur. Kaynak PDF, sayfa 55.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          55
-        ]
+        "slides": [55]
       }
     },
     {
@@ -2360,9 +1922,7 @@
       "explanation": "Doğru cevap: Builder aşamalı kurar, Prototype kopyalar. Kaynak PDF, sayfa 55.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          55
-        ]
+        "slides": [55]
       }
     },
     {
@@ -2382,9 +1942,7 @@
       "explanation": "Doğru cevap: Abstract Factory. Kaynak PDF, sayfa 55.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          55
-        ]
+        "slides": [55]
       }
     },
     {
@@ -2404,9 +1962,7 @@
       "explanation": "Doğru cevap: Singleton tek örnek; Factory uygun nesne; Abstract Factory ürün ailesi; Builder aşamalı; Prototype kopya. Kaynak PDF, sayfa 55.",
       "source": {
         "id": "sd-source-creational",
-        "slides": [
-          55
-        ]
+        "slides": [55]
       }
     }
   ]

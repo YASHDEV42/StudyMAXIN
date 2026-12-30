@@ -53,17 +53,22 @@ const resultSchema = z
         ? [50, examSize].includes(items.length)
         : items.every(({ answer }) => answer !== null)),
   );
-const progressSchema = z.strictObject({
-  version: z.literal(1),
-  courseId: stableId,
-  stats: z.record(stableId, statsSchema),
-  bookmarks: z
-    .array(stableId)
-    .refine((ids) => new Set(ids).size === ids.length),
-  results: z.array(resultSchema),
-}).refine(({ courseId, results }) =>
-  results.every(({ mode, items }) => mode !== "exam" || items.length === examSizeFor(courseId)),
-);
+const progressSchema = z
+  .strictObject({
+    version: z.literal(1),
+    courseId: stableId,
+    stats: z.record(stableId, statsSchema),
+    bookmarks: z
+      .array(stableId)
+      .refine((ids) => new Set(ids).size === ids.length),
+    results: z.array(resultSchema),
+  })
+  .refine(({ courseId, results }) =>
+    results.every(
+      ({ mode, items }) =>
+        mode !== "exam" || items.length === examSizeFor(courseId),
+    ),
+  );
 const localSchema = z.strictObject({
   progress: progressSchema,
   active: sessionSchema.nullable(),
@@ -126,7 +131,12 @@ export function readLocal(
     const { active, progress } = parsed.data;
     if (progress.courseId !== courseId)
       return { data: fallback, recovered: true };
-    if (active && (active.items.some(({ id }) => !questions.has(id)) || (active.mode === "exam" && active.items.length !== examSizeFor(courseId)))) {
+    if (
+      active &&
+      (active.items.some(({ id }) => !questions.has(id)) ||
+        (active.mode === "exam" &&
+          active.items.length !== examSizeFor(courseId)))
+    ) {
       return { data: { progress, active: null }, recovered: true };
     }
     return { data: parsed.data, recovered: false };

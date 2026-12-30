@@ -14,7 +14,9 @@ try {
   console.log(
     `Database quiz valid: ${databaseQuiz.questions.length} verified questions in ${databaseQuiz.topics.length} topics.`,
   );
-  console.log(`Software design quiz valid: ${designQuiz.questions.length} practice questions.`);
+  console.log(
+    `Software design quiz valid: ${designQuiz.questions.length} practice questions.`,
+  );
   console.log(
     `Content valid: ${content.courses.length} courses, ${content.topics.length} topics, ${content.sources.length} sources, ${content.glossary.length} glossary entries.`,
   );

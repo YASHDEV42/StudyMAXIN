@@ -64,7 +64,9 @@ export function QuizTrainer({
   const [mode, setMode] = useState<Mode>("topic");
   const [topic, setTopic] = useState(bank.topics[0].id);
   const [size, setSize] = useState(10);
-  const [minutes, setMinutes] = useState(bank.courseId === "software-design" ? 60 : 75);
+  const [minutes, setMinutes] = useState(
+    bank.courseId === "software-design" ? 60 : 75,
+  );
   const [clock, setClock] = useState(0);
   const [notice, setNotice] = useState("");
   const [storageFailed, setStorageFailed] = useState(false);

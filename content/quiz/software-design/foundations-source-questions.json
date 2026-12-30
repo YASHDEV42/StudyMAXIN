@@ -368,13 +368,7 @@
       "page": 38
     },
     "question": "PaymentService doğrudan tek bankanın somut sınıfına bağlı. İlgili ilke?",
-    "choices": [
-      "YAGNI",
-      "DIP",
-      "ISP",
-      "SRP",
-      "OCP"
-    ],
+    "choices": ["YAGNI", "DIP", "ISP", "SRP", "OCP"],
     "correctIndex": 1,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: DIP. PDF sayfa 38."
@@ -388,13 +382,7 @@
       "page": 38
     },
     "question": "IWorker arayüzünde kullanılmayan 15 metot var. İlgili ilke?",
-    "choices": [
-      "DIP",
-      "SRP",
-      "OCP",
-      "YAGNI",
-      "ISP"
-    ],
+    "choices": ["DIP", "SRP", "OCP", "YAGNI", "ISP"],
     "correctIndex": 4,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: ISP. PDF sayfa 38."
@@ -408,13 +396,7 @@
       "page": 38
     },
     "question": "StudentService kayıt, PDF ve SMS yapıyor. İlgili ilke?",
-    "choices": [
-      "OCP",
-      "YAGNI",
-      "SRP",
-      "DIP",
-      "ISP"
-    ],
+    "choices": ["OCP", "YAGNI", "SRP", "DIP", "ISP"],
     "correctIndex": 2,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: SRP. PDF sayfa 38."
@@ -428,13 +410,7 @@
       "page": 38
     },
     "question": "Yeni indirim için switch sürekli değişiyor. İlgili ilke?",
-    "choices": [
-      "OCP",
-      "DIP",
-      "ISP",
-      "SRP",
-      "YAGNI"
-    ],
+    "choices": ["OCP", "DIP", "ISP", "SRP", "YAGNI"],
     "correctIndex": 0,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: OCP. PDF sayfa 38."
@@ -448,13 +424,7 @@
       "page": 38
     },
     "question": "Henüz istenmeyen 10 yıllık özellikler kodlanıyor. İlgili ilke?",
-    "choices": [
-      "ISP",
-      "SRP",
-      "OCP",
-      "YAGNI",
-      "DIP"
-    ],
+    "choices": ["ISP", "SRP", "OCP", "YAGNI", "DIP"],
     "correctIndex": 3,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: YAGNI. PDF sayfa 38."
@@ -468,13 +438,7 @@
       "page": 38
     },
     "question": "Alt sınıf üst türün zorunlu metodunu her zaman reddediyor. İlgili ilke?",
-    "choices": [
-      "OCP",
-      "LSP",
-      "DIP",
-      "ISP",
-      "SRP"
-    ],
+    "choices": ["OCP", "LSP", "DIP", "ISP", "SRP"],
     "correctIndex": 1,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: LSP. PDF sayfa 38."
@@ -488,13 +452,7 @@
       "page": 38
     },
     "question": "Küçük kulüp uygulaması için gereksiz mikroservis mimarisi kuruluyor. İlgili ilke?",
-    "choices": [
-      "DIP",
-      "ISP",
-      "SRP",
-      "OCP",
-      "KISS"
-    ],
+    "choices": ["DIP", "ISP", "SRP", "OCP", "KISS"],
     "correctIndex": 4,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: KISS. PDF sayfa 38."
@@ -508,13 +466,7 @@
       "page": 38
     },
     "question": "Aynı doğrulama kodu beş sınıfta tekrar ediyor. İlgili ilke?",
-    "choices": [
-      "SRP",
-      "OCP",
-      "DRY",
-      "DIP",
-      "ISP"
-    ],
+    "choices": ["SRP", "OCP", "DRY", "DIP", "ISP"],
     "correctIndex": 2,
     "origin": "lecture-question-adapted",
     "explanation": "Doğru cevap: DRY. PDF sayfa 38."
