@@ -8,7 +8,7 @@ SLH-DSA, kafes varsayımından farklı bir hash tabanlı güven varsayımı suna
 
 ## Boyut maliyeti
 
-Kaynağın yaklaşık 128-bit düzey için verdiği örneklerde X25519 açık anahtarı 32 bayt, ML-KEM-768 açık anahtarı 1184 bayttır. Ed25519 açık anahtarı/imzası 32/64 bayt; ML-DSA-65 değerleri 1952/3309 bayttır. Büyük anahtar ve imzalar sertifika zincirlerini, TLS el sıkışmalarını ve ağ paketlerini büyütür. Düşük bant genişlikli veya gömülü sistemlerde geçiş performans ve uyumluluk mühendisliği gerektirir. Boyut değerlerini algoritma-parametre çiftiyle birlikte vermek gerekir.
+Kaynağın verdiği örneklerde (kaynak bunları yaklaşık 128-bit düzey olarak anar; NIST’e göre ML-KEM-768 ve ML-DSA-65 aslında 3. güvenlik kategorisindedir, yani yaklaşık AES-192 düzeyi; 1. kategori ML-KEM-512 ve ML-DSA-44’tür) X25519 açık anahtarı 32 bayt, ML-KEM-768 açık anahtarı 1184 bayttır. Ed25519 açık anahtarı/imzası 32/64 bayt; ML-DSA-65 değerleri 1952/3309 bayttır. Büyük anahtar ve imzalar sertifika zincirlerini, TLS el sıkışmalarını ve ağ paketlerini büyütür. Düşük bant genişlikli veya gömülü sistemlerde geçiş performans ve uyumluluk mühendisliği gerektirir. Boyut değerlerini algoritma-parametre çiftiyle birlikte vermek gerekir.
 
 ## Hibrit anahtar değişimi
 

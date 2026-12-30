@@ -13,4 +13,4 @@
 - JWT doğrulama adımları için [ayrı konuya](topic:jwt-validation) bakın.
 - ID token ve access token farklı kullanım ve audience'a sahiptir.
 - Geçerli imza, token'ın yanlış API veya işlem için kullanılmasını tek başına engellemez.
-- Uzun ömürlü JWT'nin iptali zordur; kısa süre ve oturum/tokен yaşam döngüsü gerekir.
+- Uzun ömürlü JWT'nin iptali zordur; kısa süre ve oturum/token yaşam döngüsü gerekir.

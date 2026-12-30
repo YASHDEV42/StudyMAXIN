@@ -8,14 +8,14 @@ Shift-left, güvenlik değerlendirmesini yaşam döngüsünde daha erken yapmakt
 
 Sistem bileşenlerini, veri akışını ve güven sınırlarını çizip her yerde “ne ters gidebilir?” diye sorun. STRIDE altı soru ailesi sağlar:
 
-| STRIDE                 | Hedef                             | Bölümden örnek                             |
-| ---------------------- | --------------------------------- | ------------------------------------------ |
-| Spoofing               | Kimlik doğrulama                  | Hatalı JWT doğrulaması                     |
-| Tampering              | Bütünlük                          | Mass assignment ile rol alanını değiştirme |
-| Repudiation            | Hesap verebilirlik/izlenebilirlik | Kayıtsız hassas işlem                      |
-| Information disclosure | Gizlilik                          | SSRF veya gereğinden fazla alan döndürme   |
-| Denial of service      | Erişilebilirlik                   | XML entity şişmesi veya pahalı sorgu       |
-| Elevation of privilege | Yetkilendirme                     | BFLA veya kod çalıştırma                   |
+| STRIDE                 | Hedef                            | Bölümden örnek                             |
+| ---------------------- | -------------------------------- | ------------------------------------------ |
+| Spoofing               | Kimlik doğrulama                 | Hatalı JWT doğrulaması                     |
+| Tampering              | Bütünlük                         | Mass assignment ile rol alanını değiştirme |
+| Repudiation            | İnkâr edilemezlik/izlenebilirlik | Kayıtsız hassas işlem                      |
+| Information disclosure | Gizlilik                         | SSRF veya gereğinden fazla alan döndürme   |
+| Denial of service      | Erişilebilirlik                  | XML entity şişmesi veya pahalı sorgu       |
+| Elevation of privilege | Yetkilendirme                    | BFLA veya kod çalıştırma                   |
 
 STRIDE, tehdit aramak için kontrol listesidir; doldurulmuş matris sistemin güvenli olduğunu kanıtlamaz. Her tehdit için önkoşulları, etkisini, mevcut kontrolü ve kalan riski kaydedin. Bir olay birden fazla güvenlik hedefine dokunabilir; tablo mutlak tek etiket zorunlu kılmaz.
 

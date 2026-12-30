@@ -1,8 +1,8 @@
 ## Sınav özeti
 
 - **Kimlik:** Sistemdeki kullanıcı temsili; tek başına kanıt değildir.
-- **Tanımlama:** Kullanıcının hangi hesap olduğunu ileri sürmesi.
-- **Kimlik doğrulama:** İddianın kanıtla sınanması; “Kim?”
+- **Tanımlama:** Kullanıcının hangi hesap olduğunu ileri sürmesi; “Kimsin?”
+- **Kimlik doğrulama:** İddianın kanıtla sınanması; “Gerçekten o musun? Kanıtla.”
 - **Yetkilendirme:** Doğrulanmış öznenin kaynak ve işlemler üzerindeki izni; “Neye izinli?”
 - Akış: tanımlama → kimlik doğrulama → yetkilendirme. Doğru parola, her kaynağa erişim hakkı vermez.
 

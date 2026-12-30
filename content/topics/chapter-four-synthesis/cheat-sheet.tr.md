@@ -6,7 +6,7 @@ Tanımlama (hangi hesap?) → kimlik doğrulama (kanıt) → yetkilendirme (hang
 
 | Konu             | Hatırlanacak kural                                                                                          |
 | ---------------- | ----------------------------------------------------------------------------------------------------------- |
-| Parola entropisi | (H=L\log_2N); rastgelelik varsayılır. 8×36 ≈ 41,4 bit; 16×26 ≈ 75,2 bit.                                    |
+| Parola entropisi | H = L·log₂N; rastgelelik varsayılır. 8·log₂36 ≈ 41,4 bit; 16·log₂26 ≈ 75,2 bit.                             |
 | MFA              | Farklı faktör sınıfları gerekir; parola + güvenlik sorusu MFA değildir.                                     |
 | HOTP/TOTP        | HOTP sayaç, TOTP zaman penceresi kullanır; pencere genişliği kullanılabilirlik ve tekrar riski dengesi.     |
 | Passkey          | Site/origin'e bağlı imza; sıradan kimlik avına direnç. Cihaz/kurtarma/oturum riski sürer.                   |
