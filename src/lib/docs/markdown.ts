@@ -30,7 +30,13 @@ export function remarkHeadingIds() {
     });
   };
 }
-export function conceptTargets(body: string) {
+// Topic pages compute backlinks by scanning every published document, so the
+// static export would otherwise re-parse each body once per page.
+const conceptTargetCache = new Map<string, ReadonlySet<string>>();
+
+export function conceptTargets(body: string): ReadonlySet<string> {
+  const cached = conceptTargetCache.get(body);
+  if (cached) return cached;
   const ids = new Set<string>();
   visit(unified().use(remarkParse).use(remarkGfm).parse(body), (node) => {
     if (
@@ -39,5 +45,6 @@ export function conceptTargets(body: string) {
     )
       ids.add(node.url.slice(6));
   });
+  conceptTargetCache.set(body, ids);
   return ids;
 }
