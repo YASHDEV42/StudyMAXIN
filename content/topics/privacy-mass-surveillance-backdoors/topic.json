@@ -1,0 +1,76 @@
+{
+  "id": "privacy-mass-surveillance-backdoors",
+  "courseId": "information-systems-security",
+  "chapterId": "week-11",
+  "title": {
+    "tr": "Kitlesel Gözetim, Arka Kapı Tartışması ve Güvenlik–Mahremiyet Dengesi",
+    "ar": "المراقبة الجماعية وجدل الأبواب الخلفية والتوازن بين الأمن والخصوصية"
+  },
+  "order": 140,
+  "prerequisites": [],
+  "related": [
+    "privacy-metadata-traffic-analysis",
+    "cryptographic-randomness",
+    "cryptography-history",
+    "security-governance-ethics-law"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "المراقبة الجماعية وجدل الأبواب الخلفية والتوازن بين الأمن والخصوصية",
+      "summary": "درس يشرح تسريبات 2013 ولماذا يستحيل باب خلفي للأخيار فقط ولماذا حجة «ليس لدي ما أخفيه» ضعيفة.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 4,
+              "to": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Kitlesel Gözetim, Arka Kapı Tartışması ve Güvenlik–Mahremiyet Dengesi",
+      "summary": "2013 Snowden ifşalarını, 'yalnızca iyilere açık arka kapı'nın neden imkânsız olduğunu ve 'saklayacak bir şeyim yok' yanılgısını açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 4,
+              "to": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Kitlesel Gözetim, Arka Kapı Tartışması ve Güvenlik–Mahremiyet Dengesi — Sınav Özeti",
+      "summary": "Kitlesel gözetim, Dual_EC_DRBG, arka kapı tartışması ve karşı argümanların sınav özeti.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 4,
+              "to": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

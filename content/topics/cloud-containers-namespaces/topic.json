@@ -1,0 +1,75 @@
+{
+  "id": "cloud-containers-namespaces",
+  "courseId": "information-systems-security",
+  "chapterId": "week-10",
+  "title": {
+    "tr": "Konteynerler: Ad Alanları, cgroups ve İmaj Katmanları",
+    "ar": "الحاويات: مساحات الأسماء وcgroups وطبقات الصور"
+  },
+  "order": 100,
+  "prerequisites": ["sandboxing-isolation"],
+  "related": [
+    "cloud-container-vs-vm-escape",
+    "cloud-container-hardening",
+    "sandboxing-isolation"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الحاويات: مساحات الأسماء وcgroups وطبقات الصور",
+      "summary": "شرح عربي لأصل الحاويات وآلية مساحات الأسماء وcgroups وطبقات الصور وOverlayFS ونتائجها الأمنية.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 30,
+              "to": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Konteynerler: Ad Alanları, cgroups ve İmaj Katmanları",
+      "summary": "Konteynerin chroot'tan Docker'a evrimini, ad alanlarını, cgroup sınırlarını ve katman/OverlayFS yapısının güvenlik sonuçlarını açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 30,
+              "to": 34
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Konteynerler: Ad Alanları, cgroups ve İmaj Katmanları — Sınav Özeti",
+      "summary": "Ad alanı türleri, cgroup bayrakları, katman kalıcılığı ve copy-on-write/whiteout için kısa tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 30,
+              "to": 34
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

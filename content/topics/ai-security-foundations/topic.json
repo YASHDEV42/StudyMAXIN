@@ -1,0 +1,75 @@
+{
+  "id": "ai-security-foundations",
+  "courseId": "information-systems-security",
+  "chapterId": "week-12",
+  "title": {
+    "tr": "Yapay Zekâ ve Güvenlik: İki Yönlü İlişki ve Gradyanın Gücü",
+    "ar": "الذكاء الاصطناعي والأمن: علاقة باتجاهين ولماذا يصبح التدرّج سلاحاً"
+  },
+  "order": 10,
+  "prerequisites": [],
+  "related": [
+    "ai-ml-threat-model",
+    "ai-adversarial-examples",
+    "security-mindset"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الذكاء الاصطناعي والأمن: علاقة باتجاهين ولماذا يصبح التدرّج سلاحاً",
+      "summary": "يشرح العلاقة الثنائية بين الذكاء الاصطناعي والأمن، واختلاف النظام المتعلّم عن البرنامج التقليدي، ولماذا يصبح التدرّج بالنسبة للمدخل أداة هجوم.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 12,
+              "to": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Yapay Zekâ ve Güvenlik: İki Yönlü İlişki ve Gradyanın Gücü",
+      "summary": "YZ ile güvenliğin iki yönlü ilişkisini, öğrenen sistemin farkını ve girdiye göre gradyanın neden saldırı aracı olduğunu açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 12,
+              "to": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Yapay Zekâ ve Güvenlik: İki Yönlü İlişki ve Gradyanın Gücü — Sınav Özeti",
+      "summary": "İki yön, çekişmeli ML tanımı, ML'in üç güvenlik sonucu, üç öğrenme biçimi ve ∇x J fikri.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 12,
+              "to": 17
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "cloud-chapter-ten-worked-exercises",
+  "courseId": "information-systems-security",
+  "chapterId": "week-10",
+  "title": {
+    "tr": "Bulut, Konteyner ve Tedarik Zinciri: Çözümlü Alıştırmalar ve Hafta Özeti",
+    "ar": "تمارين محلولة وخلاصة أسبوع السحابة والحاويات وسلسلة التوريد"
+  },
+  "order": 170,
+  "prerequisites": [
+    "cloud-container-hardening",
+    "cloud-kubernetes-security",
+    "cloud-software-supply-chain"
+  ],
+  "related": [
+    "cloud-shared-responsibility",
+    "cloud-iam-policies",
+    "cloud-networking-metadata",
+    "ssrf-cloud-metadata",
+    "cloud-security-posture"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "تمارين محلولة وخلاصة أسبوع السحابة والحاويات وسلسلة التوريد",
+      "summary": "شرح عربي للتمارين الاثني عشر المحلولة وأسئلة اختبر نفسك مع مفتاح الإجابة وملخص الأسبوع العاشر.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 7,
+              "to": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Bulut, Konteyner ve Tedarik Zinciri: Çözümlü Alıştırmalar ve Hafta Özeti",
+      "summary": "10. haftanın on iki çözümlü alıştırmasını, kendini sına sorularını cevap anahtarıyla ve haftanın özetini içerir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 7,
+              "to": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Bulut, Konteyner ve Tedarik Zinciri: Çözümlü Alıştırmalar ve Hafta Özeti — Sınav Özeti",
+      "summary": "Her alıştırmanın anahtar cevabı ve self-test kilit noktaları için kısa tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 7,
+              "to": 11
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

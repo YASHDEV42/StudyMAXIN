@@ -8,4 +8,6 @@ Mikro-segmentasyon, ağı veya hizmetleri daha küçük güvenlik bölgelerine a
 
 Zero Trust tek başına bir ürün veya mutlak güvenlik garantisi değildir. Kimlik sağlayıcı, uç cihazlar, ağ bölümlendirmesi, politika motoru, kayıt ve müdahale süreçleri birlikte çalışmalıdır. Hatalı cihaz sinyali, ele geçirilmiş hesap veya çalınmış oturum kötü karara yol açabilir. Amaç örtük güveni ve olası ihlalin etki alanını küçültmektir. Sıfır güven ifadesi, hiçbir kanıt veya güven ilişkisinin olmadığı anlamına gelmez; güven her istekte doğrulanan koşullara bağlanır.
 
+**Ek açıklama (kaynak dışı):** NIST SP 800-207 bu bileşenleri şöyle adlandırır: **Policy Engine (PE)** erişim kararını verir, **Policy Administrator (PA)** bu kararı uygulatmak için oturumu açar veya kapatır; PE ve PA birlikte **PDP (Policy Decision Point, politika karar noktası)** oluşturur. **PEP (Policy Enforcement Point, politika uygulama noktası)** kaynağın önünde durur, isteği PDP'ye iletir ve verilen kararı uygular.
+
 _Öğretim örneği:_ Ofis ağındaki yönetilmeyen cihazın hassas veritabanına erişimi reddedilir; yönetilen cihazdaki doğrulanmış kullanıcıya da yalnızca görevinde gereken sorgu izni verilir.

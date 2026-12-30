@@ -8,6 +8,8 @@
 
 Zero Trust برنامج هندسي، مو منتج firewall واحد ولا وعد بإلغاء كل الثقة. يحتاج سجلات وهوية وأجهزة مُدارة وسياسات واضحة، وضوابط استرداد واستجابة. إذا إشارات الجهاز خاطئة أو IdP مخترق أو الجلسة مسروقة، ممكن القرار يفشل. الهدف تقليل الثقة الضمنية، تقليل الحركة الجانبية، وحصر أثر الاختراق؛ مش ضمان انعدام الاختراق.
 
+**توضيح خارج المصدر:** معيار NIST SP 800-207 بيسمّي المكوّنات هيك: **Policy Engine (PE)** هو اللي بياخد قرار الوصول، و**Policy Administrator (PA)** بيفتح أو بيسكّر الجلسة لينفّذ القرار؛ الاتنين مع بعض بيشكّلوا **PDP (Policy Decision Point / politika karar noktası)**. أما **PEP (Policy Enforcement Point / politika uygulama noktası)** فبيقعد قدّام المورد، بيمرّر الطلب للـPDP وبيطبّق القرار.
+
 _مثال تعليمي:_ طلب موظف لقاعدة بيانات حساسة من جهاز غير مُدار يُرفض أو يتطلب تحققاً إضافياً، حتى لو الطلب جاء من شبكة المكتب. الطلب من جهاز مُدار وحساب قوي يظل مقيداً بالصلاحية المطلوبة فقط.
 
 **مصطلحات English → Türkçe:** `Zero Trust` (Sıfır güven), `perimeter security` (Çevre güvenliği), `lateral movement` (Yatay hareket), `micro-segmentation` (Mikro-segmentasyon), `device posture` (Cihaz güvenlik durumu), `context-aware access` (Bağlama duyarlı erişim).

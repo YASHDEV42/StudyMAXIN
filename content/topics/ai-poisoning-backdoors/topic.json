@@ -1,0 +1,71 @@
+{
+  "id": "ai-poisoning-backdoors",
+  "courseId": "information-systems-security",
+  "chapterId": "week-12",
+  "title": {
+    "tr": "Eğitim Aşaması Saldırıları: Veri Zehirleme ve Arka Kapılar",
+    "ar": "هجمات مرحلة التدريب: تسميم البيانات والأبواب الخلفية"
+  },
+  "order": 50,
+  "prerequisites": ["ai-ml-threat-model"],
+  "related": ["dependency-supply-chain-log4shell", "ai-privacy-attacks"],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "هجمات مرحلة التدريب: تسميم البيانات والأبواب الخلفية",
+      "summary": "يشرح تسميم البيانات وقلب التسميات والأبواب الخلفية بأسلوب BadNets وNeural Cleanse وخطر النماذج الجاهزة والأخطاء الشائعة.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 26,
+              "to": 29
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Eğitim Aşaması Saldırıları: Veri Zehirleme ve Arka Kapılar",
+      "summary": "Veri zehirlemeyi, etiket ters çevirmeyi, BadNets arka kapılarını, Neural Cleanse'ı, hazır model riskini ve yaygın hataları açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 26,
+              "to": 29
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Eğitim Aşaması Saldırıları: Veri Zehirleme ve Arka Kapılar — Sınav Özeti",
+      "summary": "Zehirleme türleri, label flipping, BadNets mekanizması, savunmalar ve dört yaygın hata.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 26,
+              "to": 29
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

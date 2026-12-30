@@ -1,0 +1,75 @@
+{
+  "id": "cloud-service-models",
+  "courseId": "information-systems-security",
+  "chapterId": "week-10",
+  "title": {
+    "tr": "Bulut Bilişime Giriş: Tarihçe, Hizmet ve Dağıtım Modelleri",
+    "ar": "مدخل إلى الحوسبة السحابية: التاريخ ونماذج الخدمة والنشر"
+  },
+  "order": 10,
+  "prerequisites": [],
+  "related": [
+    "cloud-shared-responsibility",
+    "sandboxing-isolation",
+    "os-virtualization-distribution"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "مدخل إلى الحوسبة السحابية: التاريخ ونماذج الخدمة والنشر",
+      "summary": "درس يشرح تعريف الحوسبة السحابية وخصائصها وتاريخها ونماذج IaaS وPaaS وSaaS ونماذج النشر وآثارها الأمنية.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 13,
+              "to": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Bulut Bilişime Giriş: Tarihçe, Hizmet ve Dağıtım Modelleri",
+      "summary": "Bulut bilişimin tanımını, özelliklerini, tarihçesini, IaaS/PaaS/SaaS modellerini ve dağıtım modellerinin güvenlik sonuçlarını açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 13,
+              "to": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Bulut Bilişime Giriş: Tarihçe, Hizmet ve Dağıtım Modelleri — Sınav Özeti",
+      "summary": "Bulut tanımı, özellikler, tarihçe, hizmet ve dağıtım modelleri için hızlı tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 13,
+              "to": 16
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

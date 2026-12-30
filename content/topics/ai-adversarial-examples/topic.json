@@ -1,0 +1,71 @@
+{
+  "id": "ai-adversarial-examples",
+  "courseId": "information-systems-security",
+  "chapterId": "week-12",
+  "title": {
+    "tr": "Çekişmeli Örnekler: FGSM, PGD ve Fiziksel Saldırılar",
+    "ar": "الأمثلة العدائية: FGSM وPGD والهجمات الفيزيائية"
+  },
+  "order": 30,
+  "prerequisites": ["ai-security-foundations"],
+  "related": ["ai-ml-threat-model", "ai-adversarial-defenses"],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الأمثلة العدائية: FGSM وPGD والهجمات الفيزيائية",
+      "summary": "يشرح هندسة الأمثلة العدائية واشتقاق FGSM بمثال عددي، وPGD، والهجوم الموجَّه، والهجمات في العالم الفيزيائي.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 19,
+              "to": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Çekişmeli Örnekler: FGSM, PGD ve Fiziksel Saldırılar",
+      "summary": "Çekişmeli örneklerin geometrisini, FGSM'in türetimini ve sayısal örneğini, PGD'yi, hedefli saldırıyı ve fiziksel dünya saldırılarını açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 19,
+              "to": 24
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Çekişmeli Örnekler: FGSM, PGD ve Fiziksel Saldırılar — Sınav Özeti",
+      "summary": "FGSM formülü ve türetimi, sayısal örnek, PGD üstünlükleri, hedefli formül ve önemli yazarlar/yıllar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 19,
+              "to": 24
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

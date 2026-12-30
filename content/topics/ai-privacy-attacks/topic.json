@@ -1,0 +1,76 @@
+{
+  "id": "ai-privacy-attacks",
+  "courseId": "information-systems-security",
+  "chapterId": "week-12",
+  "title": {
+    "tr": "Gizliliği Hedef Alan Saldırılar: Model Çalma, Tersine Çevirme ve Üyelik Çıkarımı",
+    "ar": "هجمات الخصوصية: سرقة النموذج وعكسه واستنتاج العضوية"
+  },
+  "order": 60,
+  "prerequisites": ["ai-ml-threat-model"],
+  "related": [
+    "ai-adversarial-examples",
+    "ai-poisoning-backdoors",
+    "ai-adversarial-defenses",
+    "privacy-differential-privacy-homomorphic"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "هجمات الخصوصية: سرقة النموذج وعكسه واستنتاج العضوية",
+      "summary": "يشرح سرقة النموذج وعكسه واستنتاج العضوية بالنماذج الظلّية، ودفاع الخصوصية التفاضلية وDP-SGD، والجدول الجامع للهجمات.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 29,
+              "to": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Gizliliği Hedef Alan Saldırılar: Model Çalma, Tersine Çevirme ve Üyelik Çıkarımı",
+      "summary": "Model çalmayı, model tersine çevirmeyi, gölge modellerle üyelik çıkarımını, diferansiyel gizlilik ve DP-SGD savunmasını ve saldırı özet tablosunu öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 29,
+              "to": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Gizliliği Hedef Alan Saldırılar: Model Çalma, Tersine Çevirme ve Üyelik Çıkarımı — Sınav Özeti",
+      "summary": "Saldırı mekanizmaları, savunmalar, DP tanımı, DP-SGD adımları ve özet tablo.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 29,
+              "to": 32
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

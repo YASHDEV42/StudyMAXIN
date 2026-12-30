@@ -1,0 +1,75 @@
+{
+  "id": "privacy-tor-onion-routing",
+  "courseId": "information-systems-security",
+  "chapterId": "week-11",
+  "title": {
+    "tr": "Tor ve Soğan Yönlendirme: Devre, Parmak İzi ve Sınırlar",
+    "ar": "شبكة Tor والتوجيه البصلي: الدائرة وبصمة المتصفح والحدود"
+  },
+  "order": 110,
+  "prerequisites": ["diffie-hellman-key-exchange"],
+  "related": [
+    "privacy-metadata-traffic-analysis",
+    "vpn-ipsec-wireguard",
+    "tls-13"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "شبكة Tor والتوجيه البصلي: الدائرة وبصمة المتصفح والحدود",
+      "summary": "درس يشرح التوجيه البصلي والتشفير الطبقي وبناء الدائرة التلسكوبي وبصمة المتصفح والفرق بين Tor وVPN.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 35,
+              "to": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Tor ve Soğan Yönlendirme: Devre, Parmak İzi ve Sınırlar",
+      "summary": "Soğan yönlendirme, katmanlı şifreleme, teleskopik devre kurulumu, tarayıcı parmak izi, onion servisleri, Tor–VPN farkı ve trafik korelasyonunu öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 35,
+              "to": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Tor ve Soğan Yönlendirme: Devre, Parmak İzi ve Sınırlar — Sınav Özeti",
+      "summary": "Tor düğümlerinin neyi bilip bilmediği, çıkış düğümü riski, parmak izi ve Tor–VPN karşılaştırmasının özeti.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 35,
+              "to": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

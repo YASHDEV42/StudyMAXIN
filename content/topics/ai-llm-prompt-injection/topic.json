@@ -1,0 +1,76 @@
+{
+  "id": "ai-llm-prompt-injection",
+  "courseId": "information-systems-security",
+  "chapterId": "week-12",
+  "title": {
+    "tr": "İstem Enjeksiyonu: Doğrudan Biçim, Jailbreak ve Dolaylı Enjeksiyon",
+    "ar": "حقن التعليمات (Prompt Injection): الشكل المباشر وكسر القيود والحقن غير المباشر"
+  },
+  "order": 110,
+  "prerequisites": [],
+  "related": [
+    "ai-owasp-llm-top10",
+    "ai-llm-layered-defenses-output-agency",
+    "ai-rag-agent-security",
+    "sql-injection"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "حقن التعليمات (Prompt Injection): الشكل المباشر وكسر القيود والحقن غير المباشر",
+      "summary": "يشرح حقن التعليمات المباشر وتقنيات jailbreak والحقن غير المباشر عبر المحتوى الخارجي ولماذا يتضاعف خطره مع الوكلاء.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 33,
+              "to": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "İstem Enjeksiyonu: Doğrudan Biçim, Jailbreak ve Dolaylı Enjeksiyon",
+      "summary": "Doğrudan istem enjeksiyonunu, jailbreak kalıplarını ve dış içeriğe gizlenen dolaylı enjeksiyonu açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 33,
+              "to": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "İstem Enjeksiyonu: Doğrudan Biçim, Jailbreak ve Dolaylı Enjeksiyon — Sınav Özeti",
+      "summary": "SQLi–istem enjeksiyonu koşutluğu, jailbreak kalıpları, dolaylı enjeksiyon akışı.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 33,
+              "to": 35
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

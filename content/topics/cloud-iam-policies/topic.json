@@ -1,0 +1,75 @@
+{
+  "id": "cloud-iam-policies",
+  "courseId": "information-systems-security",
+  "chapterId": "week-10",
+  "title": {
+    "tr": "Bulut IAM: Kimlik, Rol, Politika ve Politika Okuma",
+    "ar": "IAM السحابي: الهوية والدور والسياسة وقراءة السياسات"
+  },
+  "order": 30,
+  "prerequisites": [],
+  "related": [
+    "cloud-iam-credentials-least-privilege",
+    "access-control-models",
+    "cloud-shared-responsibility"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "IAM السحابي: الهوية والدور والسياسة وقراءة السياسات",
+      "summary": "درس يشرح مفاهيم IAM السحابي وتشريح السياسة وقاعدة الرفض أولاً وقراءة سياسة حقيقية سطراً سطراً ومقارنة سياسة غير آمنة بأخرى آمنة.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 18,
+              "to": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Bulut IAM: Kimlik, Rol, Politika ve Politika Okuma",
+      "summary": "Bulut IAM kavramlarını, politika anatomisini, 'ret önce gelir' kuralını, gerçek bir politikanın satır satır okunmasını ve güvensiz/güvenli politika farkını açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 18,
+              "to": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Bulut IAM: Kimlik, Rol, Politika ve Politika Okuma — Sınav Özeti",
+      "summary": "Politika öğeleri, değerlendirme sırası, ARN ayrıntıları ve joker izin tehlikesi için hızlı tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 18,
+              "to": 22
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

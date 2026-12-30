@@ -4,11 +4,11 @@ Kafes tabanlı yöntemlerin önemli sezgilerinden biri Learning With Errors (LWE
 
 NIST’in 2024’te yayımladığı standartlar farklı görevler içindir: FIPS 203 **ML-KEM**, açık iletişim kanalında ortak sır kuran anahtar kapsülleme mekanizmasıdır; FIPS 204 **ML-DSA** dijital imza üretir/doğrular; FIPS 205 **SLH-DSA** stateless hash tabanlı imzadır. ML-KEM, CRYSTALS-Kyber; ML-DSA, CRYSTALS-Dilithium; SLH-DSA ise SPHINCS+ tasarımlarından türemiştir. KEM veri şifrelemenin kendisi değildir; ortak sırrı kurar, ardından simetrik algoritma veri trafiğini korur. Standart ayrıntıları için [NIST’in duyurusu](https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved/) ve [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final), [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final), [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final) incelenebilir.
 
-SLH-DSA, kafes varsayımından farklı bir hash tabanlı güven varsayımı sunar. Merkle ağacı sezgisinde tek kullanımlık imza anahtarları hash bağlantılarıyla ortak köke bağlanır. Stateless tasarım önce kullanılan yaprak durumunu saklama zorunluluğunu azaltır; imzalar daha büyük olabilir.
+SLH-DSA, kafes varsayımından farklı bir hash tabanlı güven varsayımı sunar. Merkle ağacı sezgisinde tek kullanımlık imza anahtarları hash bağlantılarıyla ortak köke bağlanır. Stateless tasarım önce kullanılan yaprak durumunu saklama zorunluluğunu ortadan kaldırır (durum tutan XMSS/LMS imzalarından farkı budur); imzalar daha büyük olabilir.
 
 ## Boyut maliyeti
 
-Kaynağın yaklaşık 128-bit düzey için verdiği örneklerde X25519 açık anahtarı 32 bayt, ML-KEM-768 açık anahtarı 1184 bayttır. Ed25519 açık anahtarı/imzası 32/64 bayt; ML-DSA-65 değerleri 1952/3309 bayttır. Büyük anahtar ve imzalar sertifika zincirlerini, TLS el sıkışmalarını ve ağ paketlerini büyütür. Düşük bant genişlikli veya gömülü sistemlerde geçiş performans ve uyumluluk mühendisliği gerektirir. Boyut değerlerini algoritma-parametre çiftiyle birlikte vermek gerekir.
+Kaynağın verdiği örneklerde (kaynak bunları yaklaşık 128-bit düzey olarak anar; NIST’e göre ML-KEM-768 ve ML-DSA-65 aslında 3. güvenlik kategorisindedir, yani yaklaşık AES-192 düzeyi; 1. kategori ML-KEM-512 ve ML-DSA-44’tür) X25519 açık anahtarı 32 bayt, ML-KEM-768 açık anahtarı 1184 bayttır. Ed25519 açık anahtarı/imzası 32/64 bayt; ML-DSA-65 değerleri 1952/3309 bayttır. Büyük anahtar ve imzalar sertifika zincirlerini, TLS el sıkışmalarını ve ağ paketlerini büyütür. Düşük bant genişlikli veya gömülü sistemlerde geçiş performans ve uyumluluk mühendisliği gerektirir. Boyut değerlerini algoritma-parametre çiftiyle birlikte vermek gerekir.
 
 ## Hibrit anahtar değişimi
 

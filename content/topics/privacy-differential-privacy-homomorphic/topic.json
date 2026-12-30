@@ -1,0 +1,98 @@
+{
+  "id": "privacy-differential-privacy-homomorphic",
+  "courseId": "information-systems-security",
+  "chapterId": "week-11",
+  "title": {
+    "tr": "Gizlilik Artırıcı Teknolojiler I: Diferansiyel Gizlilik ve Homomorfik Şifreleme",
+    "ar": "تقنيات تعزيز الخصوصية (1): الخصوصية التفاضلية والتشفير المتماثل الشكل"
+  },
+  "order": 120,
+  "prerequisites": ["rsa-cryptosystem"],
+  "related": ["privacy-zero-knowledge-mpc", "privacy-gdpr-kvkk-principles"],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "تقنيات تعزيز الخصوصية (1): الخصوصية التفاضلية والتشفير المتماثل الشكل",
+      "summary": "درس يشرح الخصوصية التفاضلية (ε وآلية Laplace) والتشفير المتماثل الشكل مع مثال RSA.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 40,
+              "to": 42
+            }
+          ]
+        },
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 3,
+              "to": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Gizlilik Artırıcı Teknolojiler I: Diferansiyel Gizlilik ve Homomorfik Şifreleme",
+      "summary": "Diferansiyel gizliliği (ε, duyarlılık, Laplace mekanizması) ve homomorfik şifrelemeyi (RSA çarpımsal örneği, Paillier, FHE) öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 40,
+              "to": 42
+            }
+          ]
+        },
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 3,
+              "to": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Gizlilik Artırıcı Teknolojiler I: Diferansiyel Gizlilik ve Homomorfik Şifreleme — Sınav Özeti",
+      "summary": "ε, b = Δf/ε formülü, gizlilik bütçesi ve homomorfik şifreleme türlerinin özeti.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 40,
+              "to": 42
+            }
+          ]
+        },
+        {
+          "sourceId": "teori-1-490-529",
+          "pages": [
+            {
+              "from": 3,
+              "to": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

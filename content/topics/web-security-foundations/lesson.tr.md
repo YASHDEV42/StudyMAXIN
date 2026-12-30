@@ -8,6 +8,14 @@ Bir HTTP isteği metot, yol ve sürüm satırıyla başlar; başlıklar gelir; b
 
 `GET` güvenli kabul edilir: sunucudaki durumu değiştirmemelidir. `POST`, `PUT`, `DELETE` gibi metotlar durum değiştirebilir. Güvenli olma ile idempotent olma aynı değildir; PUT yinelendiğinde aynı son durumu üretebilir ama salt okunur değildir. Para transferini GET ile gerçekleştirmek sözleşmeyi bozar; tarayıcı bağlantı, resim veya ön yükleme nedeniyle isteği kullanıcı fark etmeden gönderebilir. Durum değiştiren her işlem uygun metot, sunucu tarafı yetki denetimi ve gerekiyorsa CSRF savunması ister.
 
+**Ek açıklama (kaynak dışı):** Güvenli (safe) metotların hepsi (`GET`, `HEAD`, `OPTIONS`; ayrıca nadiren kullanılan `TRACE`) aynı zamanda idempotenttir, çünkü sunucu durumunu hiç değiştirmezler. Tersi doğru değildir: `PUT` ve `DELETE` idempotenttir (aynı isteği tekrar göndermek aynı son durumu bırakır) ama güvenli değildir, çünkü durumu değiştirirler. `POST` ne güvenli ne idempotenttir; iki kez gönderilen form iki kayıt veya iki ödeme oluşturabilir.
+
+| Metot                    | Güvenli (safe) | İdempotent |
+| ------------------------ | -------------- | ---------- |
+| `GET`, `HEAD`, `OPTIONS` | Evet           | Evet       |
+| `PUT`, `DELETE`          | Hayır          | Evet       |
+| `POST`                   | Hayır          | Hayır      |
+
 ### Oturumlar ve taşıma güvenliği
 
 HTTP durumsuzdur. Oturum için sunucu çoğunlukla rastgele bir tanımlayıcıyı cookie ile tarayıcıya verir; uygulama bağlamı sunucuda tutar. Tanımlayıcıyı ele geçirmek kullanıcıyı taklit etmeye yarayabilir. `HttpOnly` betiklerin cookie’yi okumasını, `Secure` HTTP üzerinden gönderilmesini sınırlar; `SameSite` çapraz site bağlamında gönderimi azaltır. Bunlar tek başına oturum güvenliği sağlamaz; giriş sonrası kimliği yenilemek ve her istekte yetkiyi denetlemek gerekir.

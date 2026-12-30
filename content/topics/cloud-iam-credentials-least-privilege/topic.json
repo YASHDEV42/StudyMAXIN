@@ -1,0 +1,77 @@
+{
+  "id": "cloud-iam-credentials-least-privilege",
+  "courseId": "information-systems-security",
+  "chapterId": "week-10",
+  "title": {
+    "tr": "Geçici Kimlik Bilgileri, Federasyon ve Aşırı İzin Yayılması",
+    "ar": "بيانات الاعتماد المؤقتة والاتحاد وتضخم الصلاحيات"
+  },
+  "order": 40,
+  "prerequisites": [],
+  "related": [
+    "cloud-iam-policies",
+    "secrets-management-rotation",
+    "sso-kerberos-federation",
+    "privilege-escalation",
+    "dependency-supply-chain-log4shell"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "بيانات الاعتماد المؤقتة والاتحاد وتضخم الصلاحيات",
+      "summary": "درس يشرح تقمّص الأدوار وبيانات الاعتماد المؤقتة والمفاتيح المسرّبة واتحاد الهوية وتضخم الصلاحيات وأخطاء IAM الشائعة مع مثال محلول.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 22,
+              "to": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Geçici Kimlik Bilgileri, Federasyon ve Aşırı İzin Yayılması",
+      "summary": "Rol üstlenmeyi, geçici kimlik bilgilerini, sızan anahtarları, kimlik federasyonunu, aşırı izin yayılmasını ve yaygın IAM hatalarını işlenmiş örnekle açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 22,
+              "to": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Geçici Kimlik Bilgileri, Federasyon ve Aşırı İzin Yayılması — Sınav Özeti",
+      "summary": "Güven politikası, sızan anahtar tepkisi, federasyon, privilege sprawl ve IAM hataları için hızlı tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 22,
+              "to": 25
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

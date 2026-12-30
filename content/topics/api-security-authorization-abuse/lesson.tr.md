@@ -4,6 +4,19 @@ Web arayüzü kullanıcıya yalnızca bazı düğmeleri gösterebilir; API ise d
 
 Kaynak, API risklerini nesne düzeyi yetkilendirme (BOLA), bozuk kimlik doğrulama, nesne özelliklerinin yetkilendirilmesi, sınırsız kaynak tüketimi, işlev düzeyi yetkilendirme (BFLA), hassas iş akışlarının kötüye kullanılması, SSRF, güvenlik yanlış yapılandırması, envanter eksikliği ve güvensiz API tüketimi olarak sıralar. Burada listeyi kaynağın sınıflandırması olarak ele alıyorum; sürümü güncel bir sıralama iddiası değildir.
 
+**Ek açıklama (kaynak dışı):** Bu on başlık, sırasıyla OWASP API Security Top 10’un 2023 sürümüdür:
+
+- **API1:2023** Broken Object Level Authorization (BOLA)
+- **API2:2023** Broken Authentication
+- **API3:2023** Broken Object Property Level Authorization (BOPLA)
+- **API4:2023** Unrestricted Resource Consumption
+- **API5:2023** Broken Function Level Authorization (BFLA)
+- **API6:2023** Unrestricted Access to Sensitive Business Flows
+- **API7:2023** Server Side Request Forgery (SSRF)
+- **API8:2023** Security Misconfiguration
+- **API9:2023** Improper Inventory Management
+- **API10:2023** Unsafe Consumption of APIs
+
 ## Kimlik doğrulama ve yetkilendirme
 
 Kimlik doğrulama “Kimsin?”, yetkilendirme “Bu işlem ve nesne için iznin var mı?” sorusunu yanıtlar. BOLA/IDOR’da geçerli token doğrulanır ama kullanıcının istenen hesaba veya kayda erişme hakkı denetlenmez. İstemci nesne kimliğini değiştirebilir; kök neden sunucu tarafındaki nesne yetkisinin eksikliğidir. UUID kullanmak sıralı tahmini zorlaştırır fakat gerçek yetkilendirme kontrolünün yerini tutmaz.
@@ -14,11 +27,19 @@ BFLA’da sorun nesne değil işlevdir: sıradan rol, yöneticiye özgü silme v
 
 Aşırı veri açığa çıkarma, API’nin tüm nesneyi döndürüp gereksiz alanları arayüzün gizlemesine güvenmesidir. Alan yanıtla birlikte istemciye ulaştığı için hassas veri zaten açılmıştır. Her endpoint için yalnızca gerekli alanları açıkça seçin. Mass assignment bunun tersidir: istemcinin gönderdiği tüm JSON alanlarını veritabanı nesnesine otomatik eşlemek. İstemci `role` veya `balance` gibi yönetememesi gereken alanları ekleyebilir. Yazılabilir alanlar için allowlist kullanın ve istek şemasını saklanan nesneden ayırın.
 
+**Ek açıklama (kaynak dışı):** 2019 sürümünde ayrı başlıklar olan Excessive Data Exposure (API3:2019, aşırı veri açığa çıkarma) ve Mass Assignment (API6:2019), 2023 sürümünde **API3:2023 Broken Object Property Level Authorization (BOPLA)** altında birleştirildi. Ortak kusur, kullanıcının nesnenin hangi _özelliklerini_ okuyup yazabileceğinin denetlenmemesidir.
+
 ## JWT doğrulama: istemci algoritmayı seçmez
 
 JWT, noktalarla ayrılan header, payload ve signature parçalarından oluşur. Base64URL kodlaması şifreleme değildir; imzalı payload okunabilir. Gizli bilgiyi token’a koymayın. İmza, uygun anahtarla doğrulandığında bütünlüğü sağlar; token’ın yetkili olduğu her şeyi tek başına belirlemez.
 
 Sunucu, doğrulama algoritmasını gelen `alg` başlığına bırakamaz. Beklenen algoritma ve anahtar güvenilir sunucu politikasında sabitlenmeli, `none` ve izin verilmeyen algoritmalar reddedilmelidir. Algoritma karışıklığı, uygulamanın anahtarı/algoritmayı yanlış yorumladığı belirli yapılandırmalarda ortaya çıkar; her kütüphane ve sürümün aynı davranacağı genellenmemelidir. İmzayı, süreyi (`exp`), issuer (`iss`), audience (`aud`) ve uygulamanın istediği zorunlu claim’leri kontrol edin. İmza geçerli olsa bile yanlış audience’a veya süresi dolmuş token’a izin verilmemelidir. Ayrıntı için [JWT doğrulama](topic:jwt-validation) konusuna bakın.
+
+**Ek açıklama (kaynak dışı):** Klasik algoritma karışıklığı (RS256 → HS256): sunucu RS256 ile imzalanmış token bekler ve doğrulamada RSA açık anahtarını kullanır. Saldırgan başlığı `"alg": "HS256"` yapar ve token’ı, herkesin erişebildiği bu açık anahtarı HMAC sırrı olarak kullanarak imzalar. Doğrulama kodu `alg` değerine güvenip aynı anahtar baytlarını HMAC sırrı olarak kullanırsa sahte token geçerli sayılır. Düzeltme, izin verilen algoritmaları sunucuda sabitlemek ve anahtar türünü algoritmaya bağlamaktır (PyJWT örneği; `HS256` veya `none` içeren token reddedilir):
+
+```python
+claims = jwt.decode(token, public_key, algorithms=["RS256"], audience="api")  # yalnızca RS256
+```
 
 ## Kimlik bilgisi saldırıları ve hız sınırlama
 

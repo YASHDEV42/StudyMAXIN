@@ -1,0 +1,74 @@
+{
+  "id": "grc-governance-risk-frameworks",
+  "courseId": "information-systems-security",
+  "chapterId": "week-14",
+  "title": {
+    "tr": "Yönetişim, Risk Dili ve Güvenlik Çerçeveleri",
+    "ar": "الحوكمة ولغة المخاطر وأطر الأمن"
+  },
+  "order": 10,
+  "prerequisites": ["risk-management"],
+  "related": [
+    "security-governance-ethics-law",
+    "grc-compliance-bcdr-supply-chain"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الحوكمة ولغة المخاطر وأطر الأمن",
+      "summary": "ملخص قصير للحوكمة وGRC وحسابات المخاطر واستراتيجيات المعالجة والمعايير الأمنية.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 62,
+              "to": 80
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Yönetişim, Risk Dili ve Güvenlik Çerçeveleri",
+      "summary": "Yönetişim, GRC, nicel/nitel risk, işleme stratejileri ve başlıca çerçevelerin kısa özeti.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 62,
+              "to": 80
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Yönetişim, Risk Dili ve Güvenlik Çerçeveleri — Sınav Özeti",
+      "summary": "RACI, SLE/ALE/ROSI formülleri, risk stratejileri ve ISO/NIST/SOC 2/PCI-DSS'e dair kısa tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 62,
+              "to": 80
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

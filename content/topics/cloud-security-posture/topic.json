@@ -1,0 +1,75 @@
+{
+  "id": "cloud-security-posture",
+  "courseId": "information-systems-security",
+  "chapterId": "week-10",
+  "title": {
+    "tr": "Bulut Güvenlik Duruşu: CSPM, CWPP, Denetim Günlükleri ve SASE",
+    "ar": "الوضع الأمني السحابي: CSPM وCWPP وسجلات التدقيق وSASE"
+  },
+  "order": 160,
+  "prerequisites": [],
+  "related": [
+    "zero-trust-architecture",
+    "cloud-shared-responsibility",
+    "cloud-serverless-iac"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الوضع الأمني السحابي: CSPM وCWPP وسجلات التدقيق وSASE",
+      "summary": "شرح عربي لأدوات CSPM وCWPP وCNAPP وقيمة سجلات التدقيق في الكشف والتحليل الجنائي ومفهوم SASE مع انعدام الثقة.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 4,
+              "to": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Bulut Güvenlik Duruşu: CSPM, CWPP, Denetim Günlükleri ve SASE",
+      "summary": "Bulut duruşunun sürekli denetimini (CSPM, CWPP, CNAPP), denetim günlüklerinin tespit ve adli analizdeki rolünü ve SASE'yi açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 4,
+              "to": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Bulut Güvenlik Duruşu: CSPM, CWPP, Denetim Günlükleri ve SASE — Sınav Özeti",
+      "summary": "CSPM/CWPP/CNAPP ayrımı, günlükleme uygulamaları ve SASE tanımı için kısa tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 4,
+              "to": 7
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

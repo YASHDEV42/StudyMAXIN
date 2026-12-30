@@ -42,7 +42,7 @@ Birbirinden ayrı kullanıcı ve bileşenlerin paylaştığı mekanizma ve kayna
 
 ### 8. Psikolojik kabul edilebilirlik — Psychological acceptability
 
-Güvenlik düzeni, kullanıcının işini makul ölçüde zorlaştırmalıdır. Aşırı karmaşık parola kuralları ve çok sık ekran kilidi, çalışanları parolayı kâğıda yazmaya veya kuralı aşmaya itebilir. Kâğıt üzerinde katı görünen mekanizma, günlük kullanımda daha zayıf koruma üretebilir. Güvenli yolu kullanmak anlaşılır ve kolay olmalıdır; rahat kullanılan [çok faktörlü kimlik doğrulama](glossary:multi-factor-authentication) bu düşünceye örnektir.
+Güvenlik düzeni, kullanıcının işini gereğinden fazla zorlaştırmamalıdır; güvenli yol kolay kullanılabilir olmalıdır. Aşırı karmaşık parola kuralları ve çok sık ekran kilidi, çalışanları parolayı kâğıda yazmaya veya kuralı aşmaya itebilir. Kâğıt üzerinde katı görünen mekanizma, günlük kullanımda daha zayıf koruma üretebilir. Güvenli yolu kullanmak anlaşılır ve kolay olmalıdır; rahat kullanılan [çok faktörlü kimlik doğrulama](glossary:multi-factor-authentication) bu düşünceye örnektir.
 
 ## Tamamlayıcı yaklaşım: derinlemesine savunma
 

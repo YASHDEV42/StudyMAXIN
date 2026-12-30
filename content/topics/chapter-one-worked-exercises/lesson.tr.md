@@ -10,6 +10,8 @@ Bu alıştırmalar yalnızca terim hatırlamayı değil, doğru modeli seçip ge
 
 Fidye yazılımı hasta kayıtlarını şifreleyip sağlık çalışanlarının erişimini engelliyorsa **erişilebilirlik — Availability** kesin olarak etkilenmiştir. Saldırgan gerçekten bir kopya sızdırdıysa **gizlilik — Confidentiality** de ihlal edilir. Yalnızca şifreleme olması **bütünlüğün — Integrity** mutlaka bozulduğunu göstermez: veri değiştirilmemiş ve temiz yedekten kurtarılabiliyorsa bütünlük ihlali zorunlu değildir. Kayıtlar değiştirilmiş veya yok edilmişse bütünlük de etkilenir. Bir olay birden fazla hedefi vurabilir; gerçekleşen etkiyi tehditle karıştırmayın.
 
+**Ek açıklama (kaynak dışı):** Pek çok öğretim üyesi, dosyaların şifreli metinle üzerine yazılmasını da yetkisiz değişiklik, yani bütünlük ihlali sayar; sınavda erişilebilirliği kesin olarak yazın, bütünlük görüşünü ise gerekçesiyle açıklayın.
+
 ### 2. Gizli şifreleme algoritması ve Kerckhoffs
 
 “Algoritmamız gizli, dolayısıyla güvenli” iddiası güvenlik kanıtı değildir. **Kerckhoffs ilkesi**, şifrelemenin güvenliğinin algoritmanın gizli kalmasına değil, anahtarın gizliliğine dayanmasını söyler. Tasarım tersine mühendislik, sızıntı veya çalışan ayrılığıyla açığa çıkabilir. Uzman incelemesinden geçmeyen kapalı algoritmada fark edilmemiş hatalar da kalabilir. Ciddi şifreleme tasarımlarının açıkça incelenmesi bu nedenle değerlidir; yalnızca gizlilik dayanıklılık göstermez.
@@ -120,7 +122,7 @@ Bir kullanılabilir dal savunmasız kalırsa, saldırgan diğer dallardaki pahal
 ## Kaynağın hafta özeti
 
 - Güvenlik, uyarlanabilen bir düşmana ve sistemin yapmaması gerekenlere karşı düşünme biçimidir; tarihi saldırı-savunma rekabetini gösterir.
-- CIA hedefleri (gizlilik, bütünlük, erişilebilirlik) arasında denge kurulur; AAA (kimlik doğrulama, yetkilendirme, hesap verebilirlik) bunları tamamlar.
+- CIA hedefleri (gizlilik, bütünlük, erişilebilirlik) arasında denge kurulur; AAA (kimlik doğrulama, yetkilendirme, kayıt tutma/Accounting; hesap verebilirliği destekler) bunları tamamlar.
 - Tehdit modelleme “neyi, kimden, nasıl koruyoruz?” diye sorar: STRIDE sınıflandırır; DREAD önceliklendirir; ağaçlar yolları; PASTA daha geniş süreci düzenler.
 - Nicel riskte `SLE=AV×EF`, `ALE=SLE×ARO`; kontrol getirisi ROSI ile değerlendirilir. Risk azaltılır, aktarılır, kabul edilir veya önlenir; sıfır risk hedef değildir.
 - Saltzer–Schroeder ilkeleri ve derinlemesine savunma tasarıma rehber olur; tehdit aktörü profilleri ve Kill Chain saldırı bakışını tamamlar.

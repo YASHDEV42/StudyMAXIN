@@ -1,0 +1,76 @@
+{
+  "id": "cloud-networking-metadata",
+  "courseId": "information-systems-security",
+  "chapterId": "week-10",
+  "title": {
+    "tr": "Bulut Ağı: VPC, Güvenlik Grupları, NACL ve Metadata Servisi",
+    "ar": "شبكة السحابة: VPC ومجموعات الأمان وNACL وخدمة metadata"
+  },
+  "order": 50,
+  "prerequisites": [],
+  "related": [
+    "ssrf-cloud-metadata",
+    "firewalls-segmentation",
+    "cloud-iam-policies",
+    "cloud-iam-credentials-least-privilege"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "شبكة السحابة: VPC ومجموعات الأمان وNACL وخدمة metadata",
+      "summary": "درس يشرح VPC والشبكات الفرعية ومجموعات الأمان وNetwork ACL وخدمة metadata وسلسلة SSRF وIMDSv2 وحادثة Capital One.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 25,
+              "to": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Bulut Ağı: VPC, Güvenlik Grupları, NACL ve Metadata Servisi",
+      "summary": "VPC ve alt ağları, güvenlik grupları ile ağ ACL'lerini, metadata servisini, SSRF zincirini, IMDSv2'yi ve Capital One olayını açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 25,
+              "to": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Bulut Ağı: VPC, Güvenlik Grupları, NACL ve Metadata Servisi — Sınav Özeti",
+      "summary": "VPC, SG/NACL farkı, metadata saldırı zinciri, IMDSv2 ve Capital One dersleri için hızlı tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-398-447",
+          "pages": [
+            {
+              "from": 25,
+              "to": 28
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,9 +1,22 @@
-## Süreci ele geçirilmiş varsayarak sınırla
+## ماذا يضمن الـ sandbox وماذا لا يضمن؟
 
-Sandbox, sürecin dosya, ağ, sistem çağrısı ve kaynaklara erişimini sınırlandırır. Bu, uygulama hatasını ortadan kaldırmaz; saldırganın ele geçirdikten sonra yapabileceklerini daraltır. seccomp Linux’ta sistem çağrılarını filtreleyebilir. Filtre belirli çağrıları reddeder veya süreç sonlandırır; çağrı argümanlarını da sınırlama olanağı vardır, fakat politika doğru kurulmalıdır. Bir görüntü çözücüye `execve` ya da ağ bağlantısı gerekmiyorsa bu çağrıları kapatmak saldırı sonrası hareketi azaltır. seccomp tek başına dosya izinleri ya da ağ politikasının yerine geçmez.
+يضيّق sandbox ما تستطيع العملية الوصول إليه من استدعاءات النظام والملفات وموارد الشبكة واستهلاك الموارد. وهو لا يصلح العيب الموجود في العملية؛ بل يفترض أنها قد تُخترق ويحدّ من الضرر بعد الاختراق. أداة seccomp في Linux مرشّح لاستدعاءات النظام؛ يستطيع المرشح أن يرفض استدعاءات معينة أو ينهي العملية، ويمكنه أيضاً تقييد وسائط الاستدعاء، لكن يجب بناء السياسة بشكل صحيح. فمثلاً المحلل الذي يعالج إدخال ملف فقط، كمفكك الصور، قد لا يحتاج إلى استدعاءات تشغيل برنامج جديد (`execve`) أو إنشاء اتصال شبكي؛ وإغلاقها يقلل حركة المهاجم بعد الهجوم. ويجب بناء قائمة السماح في السياسة وفق الاحتياجات الفعلية للتطبيق؛ وseccomp وحده ليس ضبطاً للوصول إلى الملفات، ولا يحل محل أذونات الملفات أو سياسة الشبكة.
 
-Linux namespaces görünür sistem kaynaklarını süreç grupları için ayırır: PID, mount, network, user gibi ad alanları. cgroups ise CPU, bellek ve süreç sayısı gibi kaynak tüketimini gruplar/denetler; namespace ile aynı şey değildir. Konteynerler bu çekirdek özelliklerini kullanır, dolayısıyla çekirdeği ana makineyle paylaşırlar. VM donanım sanallaştırmasıyla ayrı konuk çekirdek çalıştırabilir; fakat hipervizör ve yönetim düzlemi yine güven varsayımıdır. “Konteyner her zaman güvensiz, VM her zaman güvenli” gibi mutlak sonuç doğru değildir.
+تفصل namespaces (ad alanları) ما تراه العمليات من PID وmount وnetwork وuser. أما cgroups فتجمع الموارد مثل المعالج والذاكرة وعدد العمليات وتحدّها؛ وللاثنين وظيفتان مختلفتان، فليسا الشيء نفسه. تستفيد الحاويات containers من ميزات النواة هذه، ولذلك تتشارك نواة النظام المضيف. أما الآلة الافتراضية VM فتوفر عادةً، عبر المحاكاة الافتراضية للعتاد، نواة مستقلة لنظام التشغيل الضيف؛ ومع ذلك يبقى المشرف hypervisor ومستوى الإدارة مكوّنات موثوقاً بها، أي افتراض ثقة. ويتغير الفرق الأمني بحسب الإعداد ونموذج التهديد؛ فالأحكام المطلقة مثل «الحاوية غير آمنة دائماً والآلة الافتراضية آمنة دائماً» غير صحيحة.
 
-SELinux ve AppArmor zorunlu erişim denetimi (MAC) politikalarıyla süreçlerin erişebileceği nesneleri kısıtlar. SELinux etiket/rol temelli daha kapsamlı politika; AppArmor çoğunlukla program profiline bağlı yol tabanlı yaklaşım sunar. İkisi de politika kapsamı, mod ve doğru yapılandırmayla etkilidir. Uygun araçları birleştirmek mümkündür: namespace görünümü, cgroup kaynak sınırı, seccomp çağrı sınırı ve MAC dosya erişim sınırı.
+يربط SELinux وAppArmor ما تستطيع العملية الوصول إليه من كائنات بسياسة عبر التحكم الإلزامي بالوصول MAC (zorunlu erişim denetimi). يقدم SELinux سياسة أشمل قائمة على التسميات labels والأدوار، بينما يتبع AppArmor في الغالب نهجاً قائماً على المسارات ومرتبطاً بملف تعريف profile لكل برنامج. ورغم اختلاف التطبيق، فالهدف المشترك هو إضافة طبقة سياسة فوق أذونات المستخدم الكلاسيكية، وكلاهما فعّال بحسب نطاق السياسة والنمط والإعداد الصحيح. ويمكن أن ينشأ عزل قوي من الجمع بين: حدّ استدعاءات النظام عبر seccomp، وعزل الرؤية عبر namespace، وحدّ الموارد عبر cgroup، وسياسة الوصول عبر MAC، ومبدأ أقل امتياز.
 
-Derinlemesine izolasyonda tehdit modeli önemlidir: çekirdek açığı, ayrıcalıklı konteyner, paylaşılan kernel modülü, yanlış mount veya aşırı capability kaçış yoluna dönüşebilir. Konteyner görüntülerini güncellemek, rootless çalıştırmak, gereksiz capability’leri düşürmek, host socket’lerini bağlamamak ve loglamak önemlidir. Önceki bölümdeki ayrıcalık düşürme fikri burada uygulama mimarisine dönüşür.
+في الحاويات قد تُضعف العزلَ أمورٌ مثل `CAP_SYS_ADMIN` غير الضرورية، أو ربط أدلة المضيف ربطاً واسعاً (mount)، أو مشاركة مقابس الإدارة sockets؛ وكذلك الحاوية ذات الامتياز privileged container أو وحدة نواة مشتركة قد تصبح طريقاً للهروب. وبسبب مشاركة النواة قد تؤثر ثغرة في النواة أيضاً على العزل. ويقلل الخطرَ: الإعداد rootless، والصورة الصغيرة المحدّثة، ومجموعة capabilities ضيقة، والنواة المحدّثة، والمراقبة والتسجيل. وهذا يطبق فكرة تقليل الصلاحيات من قسم تصعيد الامتياز على حدود العمليات وبنية التطبيق.
+
+لمعرفة طرق زيادة الصلاحية اقرأ هذا الموضوع مع [تصعيد الامتياز](topic:privilege-escalation).
+
+## مصطلحات تركية أساسية
+
+| المصطلح بالإنجليزية            | المقابل التركي            |
+| ------------------------------ | ------------------------- |
+| sandbox                        | (Sandbox)                 |
+| system call filter (seccomp)   | (Sistem çağrısı filtresi) |
+| namespace                      | (Ad alanı)                |
+| mandatory access control (MAC) | (Zorunlu erişim denetimi) |
+| container                      | (Konteyner)               |
+| hypervisor                     | (Hipervizör)              |

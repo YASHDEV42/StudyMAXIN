@@ -8,4 +8,6 @@ Port taraması ayakta hostları, dinleyen portları ve bu portların arkasındak
 
 `-sn` yalnızca host keşfi yapar; `-sU` UDP portlarını sınar; `-sV` açık servisin sürümünü tahmin eder; `-O` yığın davranışından işletim sistemi çıkarımı yapar; `-p-` tüm 65.535 TCP portunu tarar. Sürüm bilgisi CVE araştırmasını hedefler, ancak banner eşleşmesi tek başına sistemin savunmasız olduğunu kanıtlamaz: dağıtım yamaları sürüm metnini değiştirmeden açığı kapatabilir; ağ koşulları da ölçümü etkiler.
 
+**Ek açıklama (kaynak dışı):** `-sS` ham paket (raw socket) gönderdiği için root/yönetici yetkisi ister; yetkisiz kullanıcıda varsayılan tarama `-sT` olur, çünkü `-sT` işletim sisteminin normal `connect()` çağrısıyla tam el sıkışma yapar. `-sU`'da kapalı UDP portu genellikle ICMP port unreachable (tip 3, kod 3) ile yanıt verir; hiç yanıt gelmemesi `open|filtered` olarak raporlanır, çünkü açık port da filtrelenmiş port da sessiz kalabilir. Bu belirsizlik nedeniyle Nmap yeniden dener ve birçok sistem ICMP hata mesajlarını hız sınırına tabi tuttuğundan UDP taraması yavaştır.
+
 Tarama sadece sahibinin olduğun ya da açık izin aldığın sistemlerde yapılmalıdır. Bu, teknik bir ayrıntı değil, test kapsamının ve yetkilendirmenin parçasıdır.

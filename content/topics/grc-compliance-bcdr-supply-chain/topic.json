@@ -1,0 +1,75 @@
+{
+  "id": "grc-compliance-bcdr-supply-chain",
+  "courseId": "information-systems-security",
+  "chapterId": "week-14",
+  "title": {
+    "tr": "Uyum, Politika, İş Sürekliliği ve Tedarik Zinciri",
+    "ar": "الامتثال والسياسات واستمرارية الأعمال وسلسلة التوريد"
+  },
+  "order": 20,
+  "prerequisites": ["grc-governance-risk-frameworks"],
+  "related": [
+    "security-governance-ethics-law",
+    "dependency-supply-chain-log4shell",
+    "ops-incident-response-forensics-cti"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الامتثال والسياسات واستمرارية الأعمال وسلسلة التوريد",
+      "summary": "ملخص قصير لـ KVKK وGDPR والإبلاغ عن الخرق والسياسات واستمرارية الأعمال وسلسلة التوريد والمقاييس.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 80,
+              "to": 92
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Uyum, Politika, İş Sürekliliği ve Tedarik Zinciri",
+      "summary": "KVKK/GDPR, ihlal bildirimi, politika hiyerarşisi, BC/DR, tedarik zinciri, sigorta ve metriklerin kısa özeti.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 80,
+              "to": 92
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Uyum, Politika, İş Sürekliliği ve Tedarik Zinciri — Sınav Özeti",
+      "summary": "72 saat kuralı, RTO/RPO, 3-2-1 ve KPI/KRI ayrımına dair kısa tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 80,
+              "to": 92
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

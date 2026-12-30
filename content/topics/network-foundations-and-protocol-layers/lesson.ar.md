@@ -22,11 +22,12 @@ TCP ينشئ اتصالاً ذا حالة ويعيد الإرسال ويحافظ
 
 ## مصطلحات تركية أساسية
 
-| المصطلح بالإنجليزية  | المقابل التركي      |
-| -------------------- | ------------------- |
-| encapsulation        | (Kapsülleme)        |
-| network layer        | (İnternet katmanı)  |
-| transport layer      | (Taşıma katmanı)    |
-| network access layer | (Ağ erişim katmanı) |
-| sequence number      | (Sıra numarası)     |
-| header checksum      | (Başlık sağlaması)  |
+| المصطلح بالإنجليزية     | المقابل التركي      |
+| ----------------------- | ------------------- |
+| encapsulation           | (Kapsülleme)        |
+| network layer (OSI)     | (Ağ katmanı)        |
+| internet layer (TCP/IP) | (İnternet katmanı)  |
+| transport layer         | (Taşıma katmanı)    |
+| network access layer    | (Ağ erişim katmanı) |
+| sequence number         | (Sıra numarası)     |
+| header checksum         | (Başlık sağlaması)  |

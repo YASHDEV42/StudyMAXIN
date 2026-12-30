@@ -18,7 +18,7 @@ Kaynak bunu sel ve çatlak bent benzetmesiyle ayırır. **Ek benzetme:** Binaya 
 
 [Risk](glossary:risk), kaynağın giriş modelinde **tehdidin gerçekleşme olasılığı × olası etki** olarak sunulur. Olasılık “ne kadar mümkün?”, etki “olursa ne kadar zarar?” sorusudur. Aynı zafiyet, farklı sistemlerde farklı sonuçlar yaratabilir; bu yüzden açık sayısını saymak tek başına risk ölçmez.
 
-**Ek açıklama:** Bu çarpım, nasıl düşündüğümüzü özetler. Olasılık ve etki “düşük/orta/yüksek” gibi sınıflarsa ortaya kendiliğinden parasal bir kayıp hesabı çıkmaz. Kesin bir sayı için zaman aralığı, birimler ve varsayımlar gerekir. Bu kısa bölümün amacı ayrıntılı nicel risk hesabını tamamlamak değildir; kaynak onu 1.6’da ele alır ve o bölüm henüz yayımlanmış ders kapsamımızda değildir.
+**Ek açıklama:** Bu çarpım, nasıl düşündüğümüzü özetler. Olasılık ve etki “düşük/orta/yüksek” gibi sınıflarsa ortaya kendiliğinden parasal bir kayıp hesabı çıkmaz. Kesin bir sayı için zaman aralığı, birimler ve varsayımlar gerekir. Bu kısa bölümün amacı ayrıntılı nicel risk hesabını tamamlamak değildir; kaynak onu 1.6’da ele alır; SLE/ARO/ALE gibi nicel hesaplar [risk yönetimi](topic:risk-management) konusunda işlenir.
 
 Önlem seçerken de hangi halkayı değiştirdiğimizi söylemeliyiz: zafiyeti gidermek, saldırının ulaşmasını zorlaştırmak veya olursa etkisini azaltmak farklı yaklaşımlardır. Bir önlem riski azaltabilir; bunu “artık hiçbir risk yok” diye okumamak gerekir.
 

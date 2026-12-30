@@ -42,7 +42,9 @@ export const sessionSchema = z
     ({ mode, position, items, deadline }) =>
       position < items.length &&
       new Set(items.map(({ id }) => id)).size === items.length &&
-      (mode === "exam" ? [50, examSize].includes(items.length) : deadline === null),
+      (mode === "exam"
+        ? [50, examSize].includes(items.length)
+        : deadline === null),
   );
 export type Session = z.infer<typeof sessionSchema>;
 

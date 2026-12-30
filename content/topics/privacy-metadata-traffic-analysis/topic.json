@@ -1,0 +1,75 @@
+{
+  "id": "privacy-metadata-traffic-analysis",
+  "courseId": "information-systems-security",
+  "chapterId": "week-11",
+  "title": {
+    "tr": "Metadata, Trafik Analizi ve Sealed Sender",
+    "ar": "البيانات الوصفية (Metadata) وتحليل حركة المرور"
+  },
+  "order": 100,
+  "prerequisites": [],
+  "related": [
+    "pgp-and-web-of-trust",
+    "privacy-tor-onion-routing",
+    "privacy-mass-surveillance-backdoors"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "البيانات الوصفية (Metadata) وتحليل حركة المرور",
+      "summary": "درس يشرح لماذا قد تكون البيانات الوصفية خطيرة بقدر المحتوى وكيف تحاول sealed sender تقليلها.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 34,
+              "to": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Metadata, Trafik Analizi ve Sealed Sender",
+      "summary": "Metadata'nın neden içerik kadar tehlikeli olduğunu, trafik analizini ve sealed sender gibi azaltma yollarını açıklar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 34,
+              "to": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Metadata, Trafik Analizi ve Sealed Sender — Sınav Özeti",
+      "summary": "Metadata, trafik analizi ve sealed sender için sınavda sorulabilecek ana noktalar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            {
+              "from": 34,
+              "to": 35
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

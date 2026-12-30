@@ -1,1 +1,3 @@
 Saldırı ayırımı: SQLi = sorgu yorumlayıcısı; XSS = kurban origin’inde kod; CSRF = otomatik oturumla istek; IDOR = nesne yetkisi eksik. Her vaka için önkoşul, saldırgan kontrolü, ihlal edilen sınır, etki ve kök neden düzeltmesini yaz. SQL parametreleştirme; XSS bağlama kodlama; CSRF token; IDOR sunucu tarafında her istekte yetki kontrolü. HTTPS veya filtre tek başına bunların yerine geçmez. Güvenli ≠ idempotent; SOP/CORS da farklı kavramlardır.
+
+- **Ek (kaynak dışı):** “Güvenli ≠ idempotent” kavramların farklı olduğunu söyler: her güvenli metot (`GET`, `HEAD`, `OPTIONS`) idempotenttir; `PUT`/`DELETE` idempotent ama güvenli değildir; `POST` ikisi de değildir.

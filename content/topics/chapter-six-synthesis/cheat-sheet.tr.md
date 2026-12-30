@@ -5,6 +5,7 @@
 - **Bağımlılık/Log4Shell:** transitif paket envanteri; SBOM ve SCA ile bul; uygun desteklenen yamayı doğrula. Tarihsel sürüm tablosu güncel tavsiye değildir.
 - **BOLA:** başka nesne; **BFLA:** başka işlev. Authentication ≠ authorization. Her istekte sunucu tarafı kontrol.
 - **Aşırı veri:** giden alanları allowlist et. **Mass assignment:** gelen yazılabilir alanları allowlist et.
+- **Ek (kaynak dışı):** OWASP API Top 10 2023’te bu ikisi API3:2023 BOPLA (Broken Object Property Level Authorization) altında birleşti.
 - **JWT:** `header.payload.signature`, payload okunabilir. Algoritma/anahtarı sunucu sabitler; imza, `exp`, `iss`, `aud` ve gerekli claim’leri kontrol eder.
 - **Token bucket:** kapasite `b` burst; hız `r` ortalama. Örnekte `b=5`, `r=1/60` token/s; yaklaşık 65 deneme ilk dolu kova + bir saat yenileme ile.
 - **REST:** çok endpoint, yetkiyi her birinde denetle. **GraphQL:** derinlik/kost sınırı + alan bazlı yetki.

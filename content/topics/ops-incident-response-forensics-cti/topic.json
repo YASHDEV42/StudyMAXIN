@@ -1,0 +1,75 @@
+{
+  "id": "ops-incident-response-forensics-cti",
+  "courseId": "information-systems-security",
+  "chapterId": "week-13",
+  "title": {
+    "tr": "Olay Müdahalesi, Adli Bilişim ve Tehdit İstihbaratı",
+    "ar": "الاستجابة للحوادث والتحليل الجنائي واستخبارات التهديد"
+  },
+  "order": 30,
+  "prerequisites": ["ops-soc-siem-detection-hunting"],
+  "related": [
+    "coordinated-vulnerability-disclosure",
+    "threat-actors",
+    "ops-pentest-killchain-teams"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "الاستجابة للحوادث والتحليل الجنائي واستخبارات التهديد",
+      "summary": "ملخص قصير لدورة الاستجابة للحوادث والتحليل الجنائي واستخبارات التهديد ودروس التمارين.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 45,
+              "to": 61
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Olay Müdahalesi, Adli Bilişim ve Tehdit İstihbaratı",
+      "summary": "Olay müdahalesi döngüsü, adli bilişim ilkeleri, CTI modelleri ve alıştırmalardan çıkan derslerin kısa özeti.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 45,
+              "to": 61
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Olay Müdahalesi, Adli Bilişim ve Tehdit İstihbaratı — Sınav Özeti",
+      "summary": "IR aşamaları, uçuculuk sırası, gözetim zinciri ve Acı Piramidine dair kısa tekrar.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-530-632",
+          "pages": [
+            {
+              "from": 45,
+              "to": 61
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

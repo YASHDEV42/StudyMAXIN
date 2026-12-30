@@ -3,7 +3,7 @@
 Study documentation and exam practice for university courses in Arabic and Turkish.
 The static foundation from [Issue #1](https://github.com/YASHDEV42/StudyMAXIN/issues/1) now supports the documentation experience from [Issue #2](https://github.com/YASHDEV42/StudyMAXIN/issues/2). Landing/entry presentation remains independently owned by Issue #3.
 
-**Information Systems Security coverage is incremental:** 14 discovered chapters, one hundred published topics covering Chapters 1–8 (sections 1.1–1.13, 2.1–2.11, 3.1–3.17, 4.1–4.11, 5.1–5.12, 6.1–6.11, 7.1–7.13, and 8.1–8.11), 300 documents (Arabic lessons, Turkish lessons, Turkish cheat sheets), and 356 glossary entries. Chapters 1–8 have reviewed first-pass coverage; this is not full textbook coverage. See the exact [source inventory and coverage](docs/source-coverage.md).
+**Information Systems Security coverage:** 14 discovered chapters and 161 published topics. Chapters 1–8 have reviewed first-pass coverage; chapters 9–12 were added on 2026-12-30 from the same split PDFs (sections 9.1–9.12, 10.1–10.13, 11.1–11.10, 12.1–12.14), and chapters 13–14 are short summaries (three topics each). Each topic has an Arabic lesson, a Turkish lesson and a Turkish cheat sheet; additions beyond the source are labelled. The chapter 9–14 units are not yet recorded in the [source inventory and coverage](docs/source-coverage.md) ledger.
 
 The documentation also covers Operating Systems weeks 1–5 and Software Design topics including UML diagrams, SOLID, and structural patterns. See the [Operating Systems source review](docs/os-week-05-source-review.md) for the latest week.
 

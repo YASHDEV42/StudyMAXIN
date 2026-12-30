@@ -1,0 +1,71 @@
+{
+  "id": "privacy-signal-x3dh",
+  "courseId": "information-systems-security",
+  "chapterId": "week-11",
+  "title": {
+    "tr": "Signal Protokolü ve X3DH: Çevrimdışı Biriyle Anahtar Anlaşması",
+    "ar": "بروتوكول Signal وX3DH: الاتفاق على مفتاح مع شخص غير متصل"
+  },
+  "order": 40,
+  "prerequisites": ["privacy-crypto-building-blocks"],
+  "related": [
+    "privacy-signal-double-ratchet",
+    "diffie-hellman-key-exchange",
+    "elliptic-curve-cryptography",
+    "digital-signatures",
+    "privacy-transport-vs-e2ee"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "بروتوكول Signal وX3DH: الاتفاق على مفتاح مع شخص غير متصل",
+      "summary": "يشرح تاريخ Signal وحزمة المفاتيح (IK وSPK وOPK) وحسابات DH الأربعة في X3DH وأهمية التحقق من التوقيع، مع التمرين 3.3 وتصحيح دقيق لحله.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            { "from": 21, "to": 24 },
+            { "from": 28, "to": 28 }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Signal Protokolü ve X3DH: Çevrimdışı Biriyle Anahtar Anlaşması",
+      "summary": "Signal'ın tarihçesini, anahtar demetini (IK, SPK, OPK), X3DH'nin dört DH hesabını ve imza doğrulamasının neden atlanamayacağını Alıştırma 3.3 ile öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            { "from": 21, "to": 24 },
+            { "from": 28, "to": 28 }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Signal Protokolü ve X3DH: Çevrimdışı Biriyle Anahtar Anlaşması — Sınav Özeti",
+      "summary": "Anahtar türleri, dört DH tablosu, SK formülü ve üç kritik güvenlik ayrıntısı.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [
+            { "from": 21, "to": 24 },
+            { "from": 28, "to": 28 }
+          ]
+        }
+      ]
+    }
+  ]
+}

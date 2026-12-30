@@ -1,0 +1,63 @@
+{
+  "id": "privacy-crypto-building-blocks",
+  "courseId": "information-systems-security",
+  "chapterId": "week-11",
+  "title": {
+    "tr": "Kriptografik Yapı Taşları: Hibrit Şifreleme, HKDF ve İleri Gizlilik",
+    "ar": "لبنات التشفير: التشفير الهجين وHKDF والسرية الأمامية"
+  },
+  "order": 30,
+  "prerequisites": ["diffie-hellman-key-exchange"],
+  "related": [
+    "privacy-transport-vs-e2ee",
+    "privacy-signal-x3dh",
+    "privacy-signal-double-ratchet",
+    "key-management-lifecycle",
+    "quantum-threat-and-pqc",
+    "tls-13"
+  ],
+  "documents": [
+    {
+      "kind": "lesson",
+      "locale": "ar",
+      "title": "لبنات التشفير: التشفير الهجين وHKDF والسرية الأمامية",
+      "summary": "يشرح تقسيم العمل بين التشفير المتماثل وغير المتماثل، ومرحلتي HKDF، وتبادل المفاتيح المؤقت والسرية الأمامية، ولماذا لا يكفي التشفير بلا مصادقة.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [{ "from": 18, "to": 21 }]
+        }
+      ]
+    },
+    {
+      "kind": "lesson",
+      "locale": "tr",
+      "title": "Kriptografik Yapı Taşları: Hibrit Şifreleme, HKDF ve İleri Gizlilik",
+      "summary": "Hibrit şifrelemeyi, HKDF'nin extract/expand aşamalarını, geçici DH ile ileri gizliliği ve kimlik doğrulamanın şifreleme kadar zorunlu olduğunu öğretir.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [{ "from": 18, "to": 21 }]
+        }
+      ]
+    },
+    {
+      "kind": "cheat-sheet",
+      "locale": "tr",
+      "title": "Kriptografik Yapı Taşları: Hibrit Şifreleme, HKDF ve İleri Gizlilik — Sınav Özeti",
+      "summary": "Hibrit akış, HKDF aşamaları, ileri gizlilik ve MITM'e karşı kimlik doğrulama özetleri.",
+      "status": "published",
+      "provenance": "source-based",
+      "sources": [
+        {
+          "sourceId": "teori-1-448-489",
+          "pages": [{ "from": 18, "to": 21 }]
+        }
+      ]
+    }
+  ]
+}
