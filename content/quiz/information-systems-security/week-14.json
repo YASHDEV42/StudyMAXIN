@@ -1,0 +1,166 @@
+[
+  {
+    "id": "bsg-w14-q01",
+    "courseId": "information-systems-security",
+    "topicId": "week-14",
+    "difficulty": "basic",
+    "question": "RACI matrisinde her satırda tam olarak bir tane bulunması gereken rol hangisidir?",
+    "choices": [
+      "Responsible (yapan)",
+      "Consulted (danışılan)",
+      "Informed (bilgilendirilen)",
+      "Auditor (denetleyen)",
+      "Accountable (hesap veren)"
+    ],
+    "correctIndex": 4,
+    "explanation": "RACI'de her satırda tam bir A olmalıdır; iki A krizde sorumluluğu belirsizleştirir. R işi yapanı, C danışılanı, I bilgilendirileni gösterir.",
+    "source": {
+      "id": "bsg-w14-teori-1-530-632",
+      "slides": [
+        62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79,
+        80
+      ]
+    }
+  },
+  {
+    "id": "bsg-w14-q02",
+    "courseId": "information-systems-security",
+    "topicId": "week-14",
+    "difficulty": "advanced",
+    "question": "Varlık değeri (AV) 2.000.000 TL, maruz kalma faktörü (EF) 0,4 ve yıllık gerçekleşme oranı (ARO) 0,5 ise yıllık beklenen kayıp (ALE) kaçtır?",
+    "choices": [
+      "800.000 TL/yıl",
+      "1.000.000 TL/yıl",
+      "400.000 TL/yıl",
+      "200.000 TL/yıl",
+      "4.000.000 TL/yıl"
+    ],
+    "correctIndex": 2,
+    "explanation": "SLE = AV × EF = 2.000.000 × 0,4 = 800.000 TL; ALE = SLE × ARO = 800.000 × 0,5 = 400.000 TL/yıl. 800.000 TL SLE'dir, ALE değil.",
+    "source": {
+      "id": "bsg-w14-teori-1-530-632",
+      "slides": [
+        62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79,
+        80
+      ]
+    },
+    "clarificationAr": "SLE = قيمة الأصل × نسبة التعرض، ثم ALE = SLE × عدد مرات الحدوث السنوي."
+  },
+  {
+    "id": "bsg-w14-q03",
+    "courseId": "information-systems-security",
+    "topicId": "week-14",
+    "difficulty": "intermediate",
+    "question": "Bir şirket, kart verisi sızıntısı riskine karşı kart verisini hiç saklamamaya karar veriyor. Bu hangi risk işleme stratejisidir?",
+    "choices": ["Kaçınma", "Aktarma", "Azaltma", "Kabul etme", "Erteleme"],
+    "correctIndex": 0,
+    "explanation": "Kaçınmada faaliyet bırakılır ve risk kaynağı tümüyle kalkar; kitabın örneği kart verisini hiç saklamamaktır. Aktarmada (sigorta, dış kaynak) faaliyet sürer ve risk yok olmaz.",
+    "source": {
+      "id": "bsg-w14-teori-1-530-632",
+      "slides": [
+        62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79,
+        80
+      ]
+    }
+  },
+  {
+    "id": "bsg-w14-q04",
+    "courseId": "information-systems-security",
+    "topicId": "week-14",
+    "difficulty": "basic",
+    "question": "İş sürekliliği planlamasında RPO neyi ifade eder?",
+    "choices": [
+      "Kabul edilebilir en uzun kesinti süresini",
+      "Yedeklerin tutulduğu uzak alanın türünü",
+      "Bir felaketin yılda kaç kez beklendiğini",
+      "Kabul edilebilir en büyük veri kaybını, yani iki yedek arasındaki boşluğu",
+      "Kurtarma sırasını belirleyen iş etki analizini"
+    ],
+    "correctIndex": 3,
+    "explanation": "RPO geriye bakar: kabul edilebilir en büyük veri kaybıdır. Kabul edilebilir en uzun kesinti süresi RTO'dur; kurtarma sırasını ise BIA belirler.",
+    "source": {
+      "id": "bsg-w14-teori-1-530-632",
+      "slides": [80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92]
+    }
+  },
+  {
+    "id": "bsg-w14-q05",
+    "courseId": "information-systems-security",
+    "topicId": "week-14",
+    "difficulty": "advanced",
+    "question": "Bir ihlal Cuma günü gerçekleşmiş, ancak şirket tarafından Pazartesi 09:00'da fark edilmiştir. GDPR'a göre denetim otoritesine bildirim için son an hangisidir?",
+    "choices": [
+      "İhlalin gerçekleştiği andan 72 saat sonra",
+      "Perşembe 09:00",
+      "Çarşamba 09:00",
+      "Salı 09:00",
+      "Cuma 09:00"
+    ],
+    "correctIndex": 1,
+    "explanation": "GDPR'da 72 saatlik sayaç ihlalin olduğu andan değil, fark edildiği andan başlar: Pazartesi 09:00 + 72 saat = Perşembe 09:00.",
+    "source": {
+      "id": "bsg-w14-teori-1-530-632",
+      "slides": [80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92]
+    }
+  },
+  {
+    "id": "bsg-w14-q06",
+    "courseId": "information-systems-security",
+    "topicId": "week-14",
+    "difficulty": "intermediate",
+    "question": "Yedekleme türleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+    "choices": [
+      "Tam yedek en hızlı alınır, geri yüklemesi ise en yavaştır",
+      "Diferansiyel yedek son artımlı yedekten beri değişenleri içerir",
+      "Artımlı yedek en hızlı alınır, geri yüklemesi ise en yavaştır",
+      "RAID, ayrı bir yedek kopyasının yerini tutar",
+      "Aynı sistemdeki snapshot tek başına 3-2-1 kuralını karşılar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Artımlı yedek son yedekten beri değişenleri alır; hızlıdır ama geri yükleme tüm zinciri ister. Tam yedek bunun tersidir, diferansiyel son tam yedekten beri değişenleri içerir; RAID yedek değildir.",
+    "source": {
+      "id": "bsg-w14-teori-1-530-632",
+      "slides": [80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92]
+    }
+  },
+  {
+    "id": "bsg-w14-q07",
+    "courseId": "information-systems-security",
+    "topicId": "week-14",
+    "difficulty": "basic",
+    "question": "NIST'in 2024'te yayımladığı post-kuantum standartlarından ML-KEM (FIPS 203) hangi amaçla kullanılır?",
+    "choices": [
+      "Anahtar değişimi (RSA/ECDH yerine)",
+      "Dijital imza (RSA/ECDSA yerine)",
+      "Hash tabanlı imza",
+      "Simetrik veri şifreleme",
+      "Parola özetleme"
+    ],
+    "correctIndex": 0,
+    "explanation": "ML-KEM anahtar değişimi içindir; ML-DSA (FIPS 204) imza, SLH-DSA (FIPS 205) hash tabanlı imzadır.",
+    "source": {
+      "id": "bsg-w14-teori-1-530-632",
+      "slides": [92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103]
+    }
+  },
+  {
+    "id": "bsg-w14-q08",
+    "courseId": "information-systems-security",
+    "topicId": "week-14",
+    "difficulty": "intermediate",
+    "question": "Bir kurum post-kuantum geçişini önceliklendiriyor. Aşağıdaki verilerden hangisi için geçiş en acildir?",
+    "choices": [
+      "Ertesi gün kamuya açıklanacak basın bülteni",
+      "Herkese açık web sitesinin statik içeriği",
+      "Bir hafta sonra yayımlanacak kampanya duyurusu",
+      "Zaten yayımlanmış yıllık faaliyet raporu",
+      "30 yıl gizli kalması gereken hasta kayıtları"
+    ],
+    "correctIndex": 4,
+    "explanation": "'Şimdi topla, sonra çöz' tehdidi nedeniyle PQC aciliyeti verinin gizli kalma süresiyle orantılıdır; uzun süre gizli kalacak hasta kayıtları en acil olandır.",
+    "source": {
+      "id": "bsg-w14-teori-1-530-632",
+      "slides": [92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103]
+    }
+  }
+]

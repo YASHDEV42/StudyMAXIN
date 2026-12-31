@@ -534,3 +534,32 @@ test("five-choice textbook questions use the fifth answer without changing four-
     4,
   );
 });
+
+test("information systems security bank covers all fourteen weeks", async () => {
+  const security = await loadQuizBank(
+    undefined,
+    undefined,
+    "information-systems-security",
+  );
+  assert.equal(security.topics.length, 14);
+  assert.equal(security.questions.length, 326);
+  assert.equal(new Set(security.questions.map((q) => q.id)).size, 326);
+  for (const topic of security.topics) {
+    const count = security.questions.filter(
+      (q) => q.topicId === topic.id,
+    ).length;
+    assert.ok(count >= (topic.id >= "week-13" ? 8 : 20), topic.id);
+  }
+  assert.ok(security.questions.every((q) => q.choices.length === 5));
+  assert.ok(
+    security.questions.every((q) =>
+      security.referencesByQuestion[q.id]?.[0]?.includes(
+        "/docs/courses/information-systems-security/topics/",
+      ),
+    ),
+  );
+  assert.equal(
+    createSession(security.questions, "exam", 60, null)?.items.length,
+    60,
+  );
+});

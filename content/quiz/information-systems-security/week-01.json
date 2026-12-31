@@ -1,0 +1,593 @@
+[
+  {
+    "id": "bsg-w01-q01",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "intermediate",
+    "question": "Kaynağa göre Log4Shell (CVE-2021-44228) vakasının temel güvenlik dersi hangisidir?",
+    "choices": [
+      "Güvenilmeyen veriye gereksiz bir yorumlanma yeteneği verilmesi",
+      "Günlük tutmanın kendi başına kritik bir güvenlik açığı olması",
+      "Parametreli günlük çağrısının lookup’ı her zaman engellemesi",
+      "Saldırının yalnızca şifrelenmemiş HTTP trafiğinde mümkün olması",
+      "Kullanıcı adlarının veritabanında düz metin saklanması"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sorun günlük tutmak değil, kayda alınan güvenilmeyen metnin kütüphanede `${...}` ifadesi olarak yorumlanıp JNDI/LDAP çözümlemesine yol açmasıdır. `{}` ile parametreli çağrı, eski Log4j’nin sonradan yaptığı mesaj aramasını kendiliğinden engellemiyordu.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [13, 14, 15, 16]
+    }
+  },
+  {
+    "id": "bsg-w01-q02",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "advanced",
+    "question": "JDK 8u191 ile `com.sun.jndi.ldap.object.trustURLCodebase` değerinin varsayılan olarak `false` olması hakkında hangisi doğrudur?",
+    "choices": [
+      "Log4Shell’in tüm istismar yollarını her ortamda kalıcı olarak kapatır",
+      "Log4j içindeki mesaj arama özelliğini tamamen kaldırır",
+      "Yalnızca kontrolsüz özyinelemeye bağlı DoS açığını giderir",
+      "JNDI çözümlemesinin LDAP yerine HTTP ile yapılmasını zorunlu kılar",
+      "Uzak sınıf yüklemeyi sınırlar; gadget zinciri gibi yollar yine kalabilir"
+    ],
+    "correctIndex": 4,
+    "explanation": "Bu ayar yalnızca LDAP üzerinden uzak sınıf indirme yolunu sınırlar; classpath’teki sınıflarla gadget/serileştirme zincirleri bazı ortamlarda risk oluşturabilir. Ders: tek yolun kapanması tüm zafiyetin giderilmesi değildir.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [13, 14, 15, 16]
+    },
+    "clarificationAr": "تحديث JDK يغلق مسار تحميل الكلاس عن بُعد فقط، ولا يعني أن الثغرة أُغلقت بكل مساراتها."
+  },
+  {
+    "id": "bsg-w01-q03",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "basic",
+    "question": "“Öğrenci başka bir öğrencinin notunu değiştirememeli” ifadesi hangi tür gereksinimdir?",
+    "choices": [
+      "Negatif gereksinim",
+      "Pozitif gereksinim",
+      "İşlevsel test senaryosu",
+      "Erişilebilirlik gereksinimi",
+      "Performans gereksinimi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Negatif gereksinim sistemin yapmaması gereken davranışı tanımlar; pozitif gereksinim ise sistemin ne yapması gerektiğini söyler.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [16, 17, 18]
+    }
+  },
+  {
+    "id": "bsg-w01-q04",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "advanced",
+    "question": "Güvenlik testlerinin kanıt değeri hakkında kaynağa göre hangisi doğrudur?",
+    "choices": [
+      "Tüm testler geçtiyse sistemin tamamen güvenli olduğu sonucuna varılabilir",
+      "Başarılı bir meşru işlem, yasak işlemlerin engellendiğini de kanıtlar",
+      "“%99/%1” benzetmesi ölçülmüş bir saldırı başarı olasılığını ifade eder",
+      "Bir kusur iddiayı çürütebilir; kusur bulunmaması ise yokluğunu ispatlamaz",
+      "Güvenlik testleri yalnızca beklenen girdilerde doğru çıktıyı araştırır"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bir kusurlu örnek güvenlik iddiasını çürütmeye yeter, ama sınırlı testlerde kusur bulunmaması denenmemiş durumlarda da yokluğunu kanıtlamaz. Test kapsamı ve varsayımlar açıkça söylenmelidir.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [16, 17, 18]
+    }
+  },
+  {
+    "id": "bsg-w01-q05",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "intermediate",
+    "question": "Kaynağa göre 1988 Morris solucanının hizmetleri aksatmasındaki öğretici mekanizma hangisidir?",
+    "choices": [
+      "Bulaştığı makinelerdeki kullanıcı dosyalarını sistematik olarak silmesi",
+      "Bulaşmış makinelere belli olasılıkla yeniden kopyalanıp kaynakları tüketmesi",
+      "Dosyaları şifreleyip çözme anahtarı karşılığında fidye istemesi",
+      "USB bellekler aracılığıyla internete bağlı olmayan ağlara sızması",
+      "Yalnızca tek bir tampon taşması açığını kullanarak yayılması"
+    ],
+    "correctIndex": 1,
+    "explanation": "“Zaten bulaşmış” yanıtının taklit edilebileceği düşünülerek yeniden bulaşmaya izin verildi; aynı makinede biriken kopyalar kaynakları tüketti. Morris ayrıca birden çok giriş yolu (e-posta hata ayıklama, ağ hizmeti taşması, zayıf parola) kullandı.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [18, 19, 20, 21]
+    }
+  },
+  {
+    "id": "bsg-w01-q06",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "basic",
+    "question": "Herkese açık yayımlanan bir yazılım güncellemesinin yolda değiştirilmemesi öncelikle hangi güvenlik hedefiyle ilgilidir?",
+    "choices": [
+      "Bütünlük",
+      "Gizlilik",
+      "Erişilebilirlik",
+      "Yetkilendirme",
+      "Anonimlik"
+    ],
+    "correctIndex": 0,
+    "explanation": "Herkese açık bir dosyanın gizli olması gerekmez ama doğru (değiştirilmemiş) olması gerekir; bu bütünlük hedefidir.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [21, 22, 23, 24, 25]
+    }
+  },
+  {
+    "id": "bsg-w01-q07",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "intermediate",
+    "question": "365 günlük yıl ve tüm sürenin hesaba katıldığı varsayımıyla %99,9 erişilebilirlik yaklaşık ne kadar yıllık kesintiye karşılık gelir?",
+    "choices": [
+      "Yaklaşık 5,26 dakika",
+      "Yaklaşık 52,6 dakika",
+      "Yaklaşık 8,76 saat",
+      "Yaklaşık 26 saat",
+      "Yaklaşık 87,6 saat"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kesinti = 525 600 dakika × (1 − 0,999) = 525,6 dakika ≈ 8,76 saat. 5,26 dakika %99,999 için geçerlidir.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [21, 22, 23, 24, 25]
+    }
+  },
+  {
+    "id": "bsg-w01-q08",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "basic",
+    "question": "Aşağıdakilerden hangisi çok faktörlü kimlik doğrulamaya (MFA) örnektir?",
+    "choices": [
+      "Parola ve PIN",
+      "İki farklı parola",
+      "Parola ve güvenlik sorusu",
+      "Parola ve donanım anahtarı",
+      "PIN ve ikinci bir PIN"
+    ],
+    "correctIndex": 3,
+    "explanation": "MFA en az iki farklı faktör sınıfını birleştirir: parola (bildiğin) + donanım anahtarı (sahip olduğun). Parola ile PIN aynı sınıftan iki bilgidir.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [25, 26]
+    }
+  },
+  {
+    "id": "bsg-w01-q09",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "advanced",
+    "question": "HMAC ve dijital imza ile ilgili hangisi doğrudur?",
+    "choices": [
+      "Geçerli bir dijital imza, imzalanan yazılımın zararsız olduğunu da garanti eder",
+      "HMAC, özel anahtarla üretilip açık anahtarla doğrulanan bir imzadır",
+      "HMAC, ortak anahtarlı iki taraftan hangisinin ürettiğini üçüncü kişiye kanıtlamaz",
+      "Özel anahtar çalınmış olsa bile imza kişinin bilinçli onayını kanıtlar",
+      "Dosyanın hash değeri tek başına göndericinin kimliğini doğrular"
+    ],
+    "correctIndex": 2,
+    "explanation": "HMAC paylaşılan anahtara dayandığı için anahtarı bilen her taraf etiket üretebilir. İmza ise özel anahtarla üretilir; ancak imzalı içerik zararlı olabilir ve çalınmış anahtar bilinçli onayı kanıtlamaz.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [25, 26]
+    },
+    "clarificationAr": "HMAC يعتمد على مفتاح مشترك، فلا يميّز أمام طرف ثالث أيّ الطرفين أنشأ الرسالة."
+  },
+  {
+    "id": "bsg-w01-q10",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "basic",
+    "question": "Binaya girmek isteyen kişi, kilidi bozuk pencere ve o pencereyi açmak için kullanılan somut yöntem sırasıyla hangi kavramlara karşılık gelir?",
+    "choices": [
+      "Zafiyet – tehdit – risk",
+      "Sömürü – zafiyet – tehdit aktörü",
+      "Tehdit aktörü – zafiyet – sömürü",
+      "Tehdit aktörü – risk – saldırı yüzeyi",
+      "Varlık – zafiyet – IOC"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tehdit zarar verebilecek aktör/olay, zafiyet kullanılabilecek zayıflık, sömürü ise o zayıflığı kullanan somut teknik veya koddur.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [26, 27]
+    }
+  },
+  {
+    "id": "bsg-w01-q11",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "intermediate",
+    "question": "Temel güvenlik kavramlarıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "choices": [
+      "Saldırı yüzeyi temas noktalarının bütünü, vektör ise belirli bir yoldur",
+      "Bir IOC eşleşmemesi, sistemin temiz olduğunu kanıtlamaz",
+      "Nitel “yüksek × yüksek” değerlendirmesi kendiliğinden parasal kayıp değildir",
+      "Bilinen bir exploit bulunmaması, zafiyetin güvenli olduğunu gösterir",
+      "Sıfırıncı gün açığında hazır IOC olmasa da davranıştan tespit mümkün olabilir"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kaynak açıkça belirtir: bilinen exploit olmaması bir zafiyeti güvenli yapmaz. Diğer ifadeler kaynaktaki kritik ayrımlarla uyumludur.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [26, 27]
+    }
+  },
+  {
+    "id": "bsg-w01-q12",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "basic",
+    "question": "Kaynağın eşlemesine göre STRIDE’daki “R” (Repudiation) kategorisi hangi güvenlik hedefinin olumsuzudur?",
+    "choices": [
+      "Bütünlük",
+      "Kimlik doğrulama",
+      "Yetkilendirme",
+      "Erişilebilirlik",
+      "İnkâr edilemezlik"
+    ],
+    "correctIndex": 4,
+    "explanation": "Repudiation, bir eylemin inkâr edilmesi ve bunu çürütecek kanıtın bulunmamasıdır; hedefi inkâr edilemezliktir. Bütünlük Tampering, kimlik doğrulama Spoofing ile eşlenir.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [27, 28, 29]
+    }
+  },
+  {
+    "id": "bsg-w01-q13",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "intermediate",
+    "question": "Bir saldırgan, e-ticaret sitesine giden istekteki fiyat alanını değiştirerek ürünü daha ucuza almaya çalışıyor. Bu durum STRIDE’da öncelikle hangi kategoriye girer?",
+    "choices": [
+      "Spoofing",
+      "Repudiation",
+      "Information disclosure",
+      "Tampering",
+      "Elevation of privilege"
+    ],
+    "correctIndex": 3,
+    "explanation": "Aktarım hâlindeki verinin izinsiz değiştirilmesi Tampering’dir; kaynak fiyat alanını değiştirmeyi örnek verir. Azaltım sunucu tarafı doğrulamadır; fiyatı tarayıcıda gizlemek yetmez.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [27, 28, 29]
+    }
+  },
+  {
+    "id": "bsg-w01-q14",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "advanced",
+    "question": "Kaynağın STRIDE-per-element tablosuna göre bir veri akışı (data flow) için hangi tehdit kategorileri sorulur?",
+    "choices": ["S, R", "S, T, R, I, D, E", "T, R, I, D", "S, T, E", "T, I, D"],
+    "correctIndex": 4,
+    "explanation": "Bir kanal kurcalanabilir (T), dinlenebilir (I) veya kesilebilir (D); kanalın kendisi kimlik taklidi ya da yetki yükseltme yapan bir aktör değildir. S, R dış varlık; T, R, I, D veri deposu içindir.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [27, 28, 29]
+    },
+    "clarificationAr": "تدفق البيانات (القناة) يُسأل عنه فقط: العبث، كشف المعلومات، وحجب الخدمة."
+  },
+  {
+    "id": "bsg-w01-q15",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "advanced",
+    "question": "DREAD puanları A: 9/7/6/5/6 ve B: 5/8/7/9/8 (Damage/Reproducibility/Exploitability/Affected users/Discoverability) olarak verilmiştir. Damage iki kat ağırlıklandırılırsa sonuç ne olur?",
+    "choices": [
+      "A = 42, B = 42; iki tehdit eşitlenir",
+      "A = 42, B = 37; A tehdidi öne geçer",
+      "A = 51, B = 47; A tehdidi öne geçer",
+      "A = 33, B = 37; B tehdidi önde kalır",
+      "A = 38, B = 47; B tehdidi önde kalır"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ham toplamlar A = 33, B = 37’dir; Damage iki kat sayılınca A = 33 + 9 = 42, B = 37 + 5 = 42 olur. A’nın öne geçmesi ancak üç kat ağırlıkta (51’e 47) gerçekleşir.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [30, 31]
+    }
+  },
+  {
+    "id": "bsg-w01-q16",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "basic",
+    "question": "PASTA (Process for Attack Simulation and Threat Analysis) metodolojisinin ilk aşaması hangisidir?",
+    "choices": [
+      "İş hedeflerini tanımlamak",
+      "Uygulamayı DFD ile ayrıştırmak",
+      "Saldırıyı saldırı ağaçlarıyla modellemek",
+      "Zafiyetleri CVE’lerle eşleştirmek",
+      "Risk ve iş etkisini değerlendirmek"
+    ],
+    "correctIndex": 0,
+    "explanation": "PASTA iş hedefleri ve yükümlülüklerle başlar; güvenlik hedefi böylece iş değerine bağlanır. Risk/iş etkisi değerlendirmesi yedinci ve son aşamadır.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [30, 31]
+    }
+  },
+  {
+    "id": "bsg-w01-q17",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "intermediate",
+    "question": "Bir saldırı ağacında kök VEYA düğümüdür. Dallar: parola dalı VE (100 + 400), oturum dalı 700, kurtarma dalı VE (300 + 50). Kaba maliyet modelinde kökün maliyeti nedir?",
+    "choices": ["350", "500", "700", "50", "1550"],
+    "correctIndex": 0,
+    "explanation": "VE düğümünde maliyetler toplanır (500 ve 350), VEYA düğümünde en ucuz alt yol seçilir: min(500, 700, 350) = 350. En ucuz yol kurtarma akışıdır.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [32, 33, 34]
+    }
+  },
+  {
+    "id": "bsg-w01-q18",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "advanced",
+    "question": "Not portalı saldırı–savunma ağacına göre, öğretim üyesi hesabına MFA eklemek aşağıdaki sorunlardan hangisini tek başına düzeltmez?",
+    "choices": [
+      "Çalınan bir parolayla doğrudan oturum açılabilmesini",
+      "Yalnızca parolaya dayanan hesap ele geçirme yolunu",
+      "Oltalamayla elde edilen parolanın girişe tek başına yetmesini",
+      "Tek faktörlü girişte parola tahmininin yeterli olmasını",
+      "Başka bir kayda işlem yapılmasına izin veren IDOR açığını"
+    ],
+    "correctIndex": 4,
+    "explanation": "MFA hesap ele geçirme yolunu zorlaştırır; sunucunun doğru giriş yapmış kullanıcıya yanlış kayıt üzerinde izin vermesi ise nesne düzeyinde yetki (RBAC + sunucu tarafı kontrol) sorunudur.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [32, 33, 34]
+    }
+  },
+  {
+    "id": "bsg-w01-q19",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "intermediate",
+    "question": "Bir sunucu için AV = 200.000 TL, EF = 0,20 ve ARO = 3’tür. Yıllık beklenen kayıp (ALE) nedir?",
+    "choices": [
+      "40.000 TL",
+      "60.000 TL",
+      "120.000 TL",
+      "600.000 TL",
+      "66.667 TL"
+    ],
+    "correctIndex": 2,
+    "explanation": "SLE = AV × EF = 40.000 TL; ALE = SLE × ARO = 40.000 × 3 = 120.000 TL. 40.000 TL tek olayın kaybıdır (SLE).",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [34, 35, 36, 37, 38]
+    }
+  },
+  {
+    "id": "bsg-w01-q20",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "basic",
+    "question": "Kullanılmayan eski kimlik fotokopilerini silip bu veriyi saklama işlevini tamamen kaldırmak hangi risk işleme stratejisidir?",
+    "choices": [
+      "Azaltma (mitigate)",
+      "Aktarma (transfer)",
+      "Kabul (accept)",
+      "Artık riski sıfırlama",
+      "Kaçınma (avoid)"
+    ],
+    "correctIndex": 4,
+    "explanation": "Riski doğuran faaliyeti bırakmak kaçınmadır. Şifreleme gibi bir kontrol azaltma olurdu ama gereksiz veriyi tutmaya devam ederdi.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [34, 35, 36, 37, 38]
+    }
+  },
+  {
+    "id": "bsg-w01-q21",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "basic",
+    "question": "Bir web uygulamasının veritabanına `root` veya `sa` gibi tam yetkili bir hesapla bağlanması hangi tasarım ilkesini ihlal eder?",
+    "choices": [
+      "Açık tasarım",
+      "En az ortak mekanizma",
+      "Mekanizma ekonomisi",
+      "En az yetki",
+      "Psikolojik kabul edilebilirlik"
+    ],
+    "correctIndex": 3,
+    "explanation": "Her bileşen görevi için gereken en düşük yetkiyle çalışmalıdır; aksi hâlde küçük bir SQL enjeksiyonu tüm veritabanını okuma/silme imkânına dönüşebilir.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [38, 39, 40]
+    }
+  },
+  {
+    "id": "bsg-w01-q22",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "intermediate",
+    "question": "Bir uygulama belgeye ilk erişimde izin kontrolü yapıp sonucu saklıyor; erişimi iptal edilen eski bir çalışan açık oturumundan belgeyi okumaya devam ediyor. Hangi ilke ihlal edilmiştir?",
+    "choices": [
+      "Yetkilerin ayrılığı",
+      "Tam aracılık (complete mediation)",
+      "Açık tasarım",
+      "Mekanizma ekonomisi",
+      "Psikolojik kabul edilebilirlik"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tam aracılık, her erişim isteğinin yetki denetiminden geçmesini ister; ilk izin sonsuza dek geçerli sayılmaz. Kaynak bu ilkeyi sıfır güvenin köklerinden biri olarak gösterir.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [38, 39, 40]
+    }
+  },
+  {
+    "id": "bsg-w01-q23",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "intermediate",
+    "question": "Güvenlik tasarım ilkeleri hakkında aşağıdakilerden hangisi yanlıştır?",
+    "choices": [
+      "Açık tasarıma göre güvenlik tasarımın değil anahtarın gizliliğine dayanır",
+      "Derinlemesine savunma, Saltzer ve Schroeder’in sekiz klasik ilkesinden biridir",
+      "Güvenli varsayılan, açıkça izin verilmedikçe erişimin reddedilmesidir",
+      "En az ortak mekanizma, kullanıcılar arası paylaşılan kaynakları azaltır",
+      "Psikolojik kabul edilebilirlik, güvenli yolun kolay kullanılmasını ister"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kaynak açıkça uyarır: derinlemesine savunma sekiz klasik ilkeden biri değil, onları tamamlayan katmanlı bir yaklaşımdır.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [38, 39, 40]
+    }
+  },
+  {
+    "id": "bsg-w01-q24",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "basic",
+    "question": "Meşru bir çalışanın kimlik bilgileri çalınmış ve dışarıdaki bir saldırgan tarafından kullanılıyor. Bu hangi iç tehdit türüdür?",
+    "choices": [
+      "Dikkatsiz iç aktör",
+      "Ele geçirilmiş iç aktör",
+      "Kötü niyetli iç aktör",
+      "Hacktivist",
+      "Script kiddie"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ele geçirilmiş iç aktörde sistem içeriden bir hesap görür ama işlemi yapan kişi dışarıdadır. Dikkatsiz iç aktörün zarar verme niyeti yoktur; kötü niyetli olan bilerek zarar verir.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [41, 42]
+    }
+  },
+  {
+    "id": "bsg-w01-q25",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "intermediate",
+    "question": "APT (Advanced Persistent Threat) kısaltmasındaki “Persistent” bileşeni neyi ifade eder?",
+    "choices": [
+      "Özel araç geliştirme veya sıfırıncı gün kullanma becerisini",
+      "Arkasında örgütlü ve iyi kaynaklı bir yapı bulunmasını",
+      "Yalnızca maddi kazanç amacıyla hareket etmeyi",
+      "Hazır araçlarla zayıf korunan sistemleri hedeflemeyi",
+      "Hedefe uzun süre odaklanıp tek denemeden vazgeçmemeyi"
+    ],
+    "correctIndex": 4,
+    "explanation": "Persistent ısrarı anlatır; ileri beceri “Advanced”, örgütlü/kaynaklı yapı ise “Threat” bileşenine karşılık gelir. SolarWinds’te aylarca fark edilmeden kalma bu ısrarı örnekler.",
+    "source": {
+      "id": "bsg-w01-teori-1-1-42",
+      "slides": [41, 42]
+    }
+  },
+  {
+    "id": "bsg-w01-q26",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "basic",
+    "question": "Cyber Kill Chain modelinde saldırganın ele geçirdiği sistem için uzaktan yönetim kanalı kurduğu aşama hangisidir?",
+    "choices": [
+      "Kurulum (Installation)",
+      "Komuta ve kontrol (C2)",
+      "Teslim (Delivery)",
+      "Sömürü (Exploitation)",
+      "Hedefe yönelik eylemler"
+    ],
+    "correctIndex": 1,
+    "explanation": "C2 aşamasında uzaktan yönetim kanalı kurulur; olağandışı giden trafiğin tespiti bu kanalı kesebilir. Kurulum ise arka kapı gibi kalıcılık oluşturmaktır.",
+    "source": {
+      "id": "bsg-w01-teori-1-43-89",
+      "slides": [1, 2]
+    }
+  },
+  {
+    "id": "bsg-w01-q27",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "intermediate",
+    "question": "Bir hesabı ele geçirmenin değeri V = 1000, başarı olasılığı p = 0,5 ve saldırganın maliyeti Ca = 100 ise ROA nedir ve ne anlama gelir?",
+    "choices": [
+      "0,2; saldırı ekonomik açıdan kârsızdır",
+      "400; ROA beklenen net kazanca eşittir",
+      "5; beklenen getiri maliyeti aşar",
+      "0,5; ROA başarı olasılığına eşittir",
+      "50; saldırı imkânsız hâle gelmiştir"
+    ],
+    "correctIndex": 2,
+    "explanation": "ROA = (p × V) / Ca = (0,5 × 1000) / 100 = 5 > 1. 400 değeri ROA değil, beklenen net kazançtır (p × V − Ca).",
+    "source": {
+      "id": "bsg-w01-teori-1-43-89",
+      "slides": [2, 3, 4, 5]
+    }
+  },
+  {
+    "id": "bsg-w01-q28",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "basic",
+    "question": "Saldırgan, şirketin otoparkına “maaş bordroları” etiketli virüslü bir USB bellek bırakıyor. Bu hangi sosyal mühendislik türüdür?",
+    "choices": [
+      "Bahane uydurma (pretexting)",
+      "Yemleme (baiting)",
+      "Karşılıklılık (quid pro quo)",
+      "Balina avı (whaling)",
+      "SMS oltalaması (smishing)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Yemleme merak veya açgözlülükten yararlanır; kaynak tam olarak bu USB örneğini verir. Pretexting ise güven kazanmak için inandırıcı senaryo kurmaktır.",
+    "source": {
+      "id": "bsg-w01-teori-1-43-89",
+      "slides": [2, 3, 4, 5]
+    }
+  },
+  {
+    "id": "bsg-w01-q29",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "basic",
+    "question": "2024’te yayımlanan NIST CSF 2.0’da önceki beş işleve eklenen işlev hangisidir?",
+    "choices": [
+      "Identify (Tanımla)",
+      "Respond (Müdahale)",
+      "Govern (Yönetişim)",
+      "Recover (Kurtar)",
+      "Audit (Denetim)"
+    ],
+    "correctIndex": 2,
+    "explanation": "CSF 2.0 altı işlevden oluşur: Govern, Identify, Protect, Detect, Respond, Recover; yeni eklenen Govern’dir. Resmî NIST açıklamasına göre işlevler doğrusal değil eşzamanlıdır.",
+    "source": {
+      "id": "bsg-w01-teori-1-43-89",
+      "slides": [6, 7]
+    }
+  },
+  {
+    "id": "bsg-w01-q30",
+    "courseId": "information-systems-security",
+    "topicId": "week-01",
+    "difficulty": "intermediate",
+    "question": "Fidye yazılımı hastanedeki hasta kayıtlarını şifreleyip sağlık çalışanlarının erişimini engelliyor; veri sızdırıldığına dair bir bulgu yok. Kaynağa göre hangi hedefin etkilendiği kesindir?",
+    "choices": [
+      "Gizlilik",
+      "İnkâr edilemezlik",
+      "Hesap verebilirlik",
+      "Erişilebilirlik",
+      "Kimlik doğrulama"
+    ],
+    "correctIndex": 3,
+    "explanation": "Yetkili kullanıcının veriye ulaşamaması erişilebilirliği kesin olarak etkiler. Gizlilik ancak veri gerçekten sızdırıldıysa ihlal edilir; bütünlük ise değişim/kurtarma durumuna bağlıdır.",
+    "source": {
+      "id": "bsg-w01-teori-1-43-89",
+      "slides": [7, 8, 9, 10, 11]
+    }
+  }
+]

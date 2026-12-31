@@ -1,0 +1,566 @@
+[
+  {
+    "id": "bsg-w10-q01",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "basic",
+    "question": "Hangi bulut hizmet modelinde işletim sisteminin seçimi ve yamalanması müşterinin sorumluluğundadır?",
+    "choices": [
+      "FaaS (Hizmet olarak fonksiyon)",
+      "SaaS (Yazılım Hizmeti)",
+      "PaaS (Platform Hizmeti)",
+      "Yönetilen veritabanı hizmeti",
+      "IaaS (Altyapı Hizmeti)"
+    ],
+    "correctIndex": 4,
+    "explanation": "IaaS'te sağlayıcı sanal makine, ağ ve diski verir; işletim sistemi, yaması, uygulama ve veri müşteride kalır. PaaS'te (ör. yönetilen veritabanı) ve sunucusuz modelde İS bakımı sağlayıcıdadır.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [13, 14, 15, 16]
+    }
+  },
+  {
+    "id": "bsg-w10-q02",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "intermediate",
+    "question": "Çok bulut (multi-cloud) yaklaşımının güvenlik açısından sonucu hangisinde doğru verilmiştir?",
+    "choices": [
+      "Bağımlılığı azaltır, ama farklı kimlik modelleri yanlış yapılandırma riskini artırır",
+      "Sağlayıcılar birbirini denetlediği için yanlış yapılandırma olasılığını sıfırlar",
+      "Kurum içi ile bulut arasındaki bağlantı noktalarını tümüyle ortadan kaldırır",
+      "Tüm sağlayıcılar aynı kimlik modelini kullandığı için ekibin bilişsel yükünü azaltır",
+      "Bulut teknolojisini tek bir kuruma ayırarak katı düzenleme gereksinimlerini karşılar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Her sağlayıcının ayrı kimlik modeli, terminolojisi ve tuzakları vardır; bu da bilişsel yükü ve yanlış yapılandırma riskini artırır. Tek kuruma ayrılmış bulut özel buluttur.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [13, 14, 15, 16]
+    }
+  },
+  {
+    "id": "bsg-w10-q03",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "basic",
+    "question": "Paylaşılan sorumluluk modelinde IaaS, PaaS ve SaaS'ın hepsinde müşteride kalan katman hangisidir?",
+    "choices": [
+      "Veri ile kimlik ve erişim yönetimi",
+      "İşletim sistemi ve yamaları",
+      "Fiziksel veri merkezi güvenliği",
+      "Çalışma zamanı (runtime)",
+      "Sanallaştırma katmanı"
+    ],
+    "correctIndex": 0,
+    "explanation": "Müşterinin payı IaaS'ten SaaS'e azalır ama hiçbir modelde sıfıra inmez: veri ve erişim (kimlik) her modelde müşteridedir. Fiziksel katman ve sanallaştırma ise her modelde sağlayıcıdadır.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [16, 17, 18]
+    }
+  },
+  {
+    "id": "bsg-w10-q04",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "intermediate",
+    "question": "Paylaşılan sorumluluk modeliyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "choices": [
+      "Fiziksel veri merkezi güvenliği her modelde sağlayıcıdadır",
+      "Altyapının dayanıklı olması müşterinin yedek alma zorunluluğunu kaldırmaz",
+      "PaaS'te ağ yapılandırması iki tarafın ortak alanıdır",
+      "SaaS modelinde müşterinin güvenlik sorumluluğu tamamen sıfıra iner",
+      "IaaS'te işletim sistemini yamalamak müşterinin işidir"
+    ],
+    "correctIndex": 3,
+    "explanation": "SaaS'te bile veri, kullanıcı hesapları ve erişim ayarları müşteride kalır; müşteri payı asla sıfır olmaz.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [16, 17, 18]
+    }
+  },
+  {
+    "id": "bsg-w10-q05",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "intermediate",
+    "question": "Bir kimliğe bir politikada `s3:DeleteObject` için açık Allow, başka bir politikada aynı eylem için açık Deny verilmiştir. Silme isteğinin sonucu ne olur?",
+    "choices": [
+      "Politikalar çeliştiği için istek yönetici onayına düşer",
+      "İzin verilir; ret yalnızca hiç izin yoksa devreye girer",
+      "Reddedilir; açık ret her zaman izni ezer",
+      "İzin verilir; açık izin retten önce değerlendirilir",
+      "Hangi politika daha yeni yazıldıysa o uygulanır"
+    ],
+    "correctIndex": 2,
+    "explanation": "Değerlendirmede önce açık retler aranır; biri varsa istek anında reddedilir. Hiç açık izin yoksa sonuç yine örtük rettir.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [18, 19, 20, 21, 22]
+    }
+  },
+  {
+    "id": "bsg-w10-q06",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "advanced",
+    "question": "AWS tarzı bir politikada `s3:ListBucket` ve `s3:GetObject` eylemlerinin Resource eşlemesiyle ilgili hangisi doğrudur?",
+    "choices": [
+      "`ListBucket` nesnelere (`arn:aws:s3:::kova/*`), `GetObject` ise kovanın kendisine (`arn:aws:s3:::kova`) uygulanır",
+      "İki eylem de yalnızca `arn:aws:s3:::kova/*` biçimindeki nesne ARN'sine uygulanabilir",
+      "`ListBucket` kovanın kendisine (`arn:aws:s3:::kova`), `GetObject` içindeki nesnelere (`arn:aws:s3:::kova/*`) uygulanır",
+      "`ListBucket` Condition öğesine, `GetObject` ise Principal öğesine yazılmalıdır",
+      "İki eylem de yalnızca `\"Resource\": \"*\"` yazıldığında çalışabilir"
+    ],
+    "correctIndex": 2,
+    "explanation": "Listeleme kovanın kendisi üzerinde, nesne okuma ise '/*' ile biten nesne ARN'si üzerinde tanımlanır; ikisini karıştırmak sık yapılan bir hatadır.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [18, 19, 20, 21, 22]
+    },
+    "clarificationAr": "ListBucket على الحاوية نفسها (بدون /*)، وGetObject على الكائنات داخلها (مع /*)."
+  },
+  {
+    "id": "bsg-w10-q07",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "basic",
+    "question": "Bir bulut rolünün güven politikası (trust policy) hangi soruyu yanıtlar?",
+    "choices": [
+      "Rol hangi kaynaklara erişebilir?",
+      "Rol hangi IP aralığından kullanılabilir?",
+      "Role hangi şifreleme anahtarı atanır?",
+      "Rolün anahtarı ne sıklıkla döndürülür?",
+      "Rolü kim üstlenebilir?"
+    ],
+    "correctIndex": 4,
+    "explanation": "Rolün iki yüzü vardır: izin politikası 'rol neye erişebilir?', güven politikası 'rolü kim üstlenebilir?' sorusunu yanıtlar (ör. yalnızca ec2.amazonaws.com hizmeti).",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [22, 23, 24, 25]
+    }
+  },
+  {
+    "id": "bsg-w10-q08",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "basic",
+    "question": "Bir geliştirici, erişim anahtarını içeren yapılandırma dosyasını genel bir depoya gönderdiğini fark ediyor. Kaynağa göre doğru tepki hangisidir?",
+    "choices": [
+      "Anahtarın süresinin kendiliğinden dolmasını beklemek",
+      "Commit'i silip kimsenin görmediğini varsaymak",
+      "Anahtarı sızmış kabul edip derhal iptal etmek ve döndürmek",
+      "Depoyu gizliye çekip anahtarı kullanmaya devam etmek",
+      "Anahtarın izinlerini okumaya indirip kullanmayı sürdürmek"
+    ],
+    "correctIndex": 2,
+    "explanation": "Genel depoları sürekli tarayan botlar sızıntıyı saniyeler-dakikalar içinde bulur; 'kimse görmemiştir' varsayımı ölümcüldür. Daha iyisi kalıcı anahtar yerine rol üstlenmeyle geçici kimlik bilgisi kullanmaktır.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [22, 23, 24, 25]
+    }
+  },
+  {
+    "id": "bsg-w10-q09",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "intermediate",
+    "question": "Bulutta güvenlik grubu (security group) ile ağ ACL'si (Network ACL) karşılaştırmasında hangisi doğrudur?",
+    "choices": [
+      "İkisi de alt ağ düzeyinde ve stateful'dur; yalnızca adları farklıdır",
+      "Güvenlik grubu kaynak düzeyinde ve stateful, ağ ACL'si alt ağ düzeyinde ve stateless'tır",
+      "Güvenlik grubu alt ağ düzeyinde ve stateless, ağ ACL'si kaynak düzeyinde ve stateful'dur",
+      "Ağ ACL'si tanımlandığında kaynaktaki güvenlik grubu devre dışı kalır",
+      "Güvenlik grubu yalnız giden, ağ ACL'si ise yalnız gelen trafiği denetler"
+    ],
+    "correctIndex": 1,
+    "explanation": "Güvenlik grubu kaynağı saran zırhtır ve stateful olduğu için izin verilen bağlantının dönüş trafiğine otomatik izin verir; ağ ACL'si alt ağı saran stateless duvardır. İkisi katmanlı birlikte kullanılır.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [25, 26, 27, 28]
+    }
+  },
+  {
+    "id": "bsg-w10-q10",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "advanced",
+    "question": "Metadata servisinin IMDSv2 sürümü tipik SSRF saldırılarına karşı neden koruma sağlar?",
+    "choices": [
+      "Metadata servisine yalnızca makinenin dışından gelen isteklerle erişime izin verir",
+      "Metadata servisini 169.254.169.254 yerine internete açık genel bir IP adresine taşır",
+      "Oturum jetonu yalnızca PUT ile alınır, tipik SSRF ise yalnız basit GET attırabilir",
+      "Makineye atanmış rolün izinlerini otomatik olarak en az yetki düzeyine indirir",
+      "Rolün geçici kimlik bilgilerini uzun ömürlü kalıcı erişim anahtarlarıyla değiştirir"
+    ],
+    "correctIndex": 2,
+    "explanation": "IMDSv2'de önce PUT /latest/api/token ile oturum jetonu alınır, sonra istek bu başlıkla yapılır; GET tabanlı basit SSRF jeton alamadığı için kimlik bilgisini okuyamaz.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [25, 26, 27, 28]
+    },
+    "clarificationAr": "IMDSv2 يتطلب طلب PUT للحصول على توكن، وثغرة SSRF العادية لا تستطيع إلا GET، فلا تصل إلى بيانات الاعتماد."
+  },
+  {
+    "id": "bsg-w10-q11",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "intermediate",
+    "question": "Zarf şifrelemede KEK döndürüldüğünde (rotation) petabaytlarca verinin yeniden şifrelenmesi neden gerekmez?",
+    "choices": [
+      "Yalnızca küçük DEK'lerin yeni KEK ile yeniden sarılması yeterlidir",
+      "DEK'ler veriyle birlikte düz metin saklandığından döndürmeden etkilenmez",
+      "KMS eski KEK'i diske düz metin olarak yazıp saklamaya devam eder",
+      "Döndürme yalnızca aktarılırken şifrelemeyi (TLS) etkiler",
+      "Veri zaten doğrudan KEK ile şifrelendiği için değişmeden kalır"
+    ],
+    "correctIndex": 0,
+    "explanation": "Veri DEK ile şifrelenir, KEK yalnızca DEK'leri şifreler; KEK değişince küçük DEK'leri yeniden sarmak yeter. KEK asla düz metin olarak diske yazılmaz ve KMS'den çıplak çıkmaz.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [28, 29, 30]
+    }
+  },
+  {
+    "id": "bsg-w10-q12",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "advanced",
+    "question": "Dinlenirken şifrelenmiş bir veritabanına, ele geçirilen fazla yetkili bir uygulama kimliğiyle erişiliyor. Hangisi doğrudur?",
+    "choices": [
+      "Hizmetler arası bağlantılarda TLS etkin olduğu için saldırgan veriyi okuyamaz",
+      "Veri düz metin okunur; şifreleme çalınan diske karşı korur, çalınan kimliğe değil",
+      "Saldırgan yalnızca şifreli veri görür, çünkü KEK KMS'den hiçbir zaman çıkmaz",
+      "Her parça ayrı DEK ile şifrelendiği için saldırgan hiçbir parçayı okuyamaz",
+      "BYOK kullanılıyorsa ele geçirilen kimliğin erişimi otomatik olarak engellenir"
+    ],
+    "correctIndex": 1,
+    "explanation": "Uygulama meşru yoldan eriştiğinde veri ona zaten çözülmüş sunulur; şifre çözme yetkisi o kimliğe verilmiştir. Bu yüzden şifreleme IAM/en az yetki ve günlüklemeyle katmanlı kullanılmalıdır.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [28, 29, 30]
+    }
+  },
+  {
+    "id": "bsg-w10-q13",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "basic",
+    "question": "Linux konteynerlerinde ad alanları (namespaces) ile cgroups arasındaki iş bölümü hangisidir?",
+    "choices": [
+      "İkisi de yalnızca dosya sistemi bağlama noktalarını yalıtır",
+      "Ad alanları imaj katmanlarını, cgroups ağ portlarını yönetir",
+      "Ad alanları ayrı çekirdek başlatır, cgroups çekirdeği kopyalar",
+      "Ad alanları görünürlüğü yalıtır, cgroups kaynak tüketimini sınırlar",
+      "Ad alanları kaynak tüketimini sınırlar, cgroups görünürlüğü yalıtır"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ad alanı 'ne görebilirim?', cgroup 'ne kadar tüketebilirim?' sorusunu yanıtlar (CPU, bellek, disk G/Ç, PID tavanı). İkisi de aynı çekirdek üzerinde çalışır.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [30, 31, 32, 33, 34]
+    }
+  },
+  {
+    "id": "bsg-w10-q14",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "intermediate",
+    "question": "Kullanıcı ad alanının (user namespace) doğru yapılandırılmasının güvenlik kazancı nedir?",
+    "choices": [
+      "Konteynerin kendi ana bilgisayar adını değiştirmesi tümüyle yasaklanır",
+      "İçerideki root, ana sistemde yetkisiz bir UID'ye eşlenir; kaçış hasarı sınırlanır",
+      "Konteynerin kullanabileceği bellek ve CPU miktarına sabit bir tavan konur",
+      "Konteynerin tüm süreçleri ana sistemde PID 1 olarak görünmeye başlar",
+      "Konteyner kendi ayrı çekirdeğini çalıştırarak ana sistemden tamamen ayrılır"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kullanıcı ad alanında konteynerdeki UID 0, ana sistemde ör. UID 100000 gibi sıradan bir kullanıcıya eşlenir; saldırgan içeride root olsa da dışarıda yetkisizdir. Kaynak tavanı cgroups'un, ana bilgisayar adı yalıtımı UTS ad alanının işidir.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [30, 31, 32, 33, 34]
+    }
+  },
+  {
+    "id": "bsg-w10-q15",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "basic",
+    "question": "Konteyner ile sanal makine (VM) arasındaki temel yalıtım farkı hangisidir?",
+    "choices": [
+      "Konteynerler dakikalar içinde, VM'ler milisaniyeler içinde başlar",
+      "İkisi de hipervizör üzerinde ayrı birer tam çekirdek çalıştırır",
+      "Konteynerler ana sistemin tek çekirdeğini paylaşır, VM'ler kendi çekirdeğini çalıştırır",
+      "Konteynerler gigabaytlarca, VM'ler megabaytlarca yer kaplar",
+      "VM'ler ana sistemin çekirdeğini paylaşır, konteynerler kendi çekirdeğini çalıştırır"
+    ],
+    "correctIndex": 2,
+    "explanation": "VM'den kaçmak için misafir İS ve sanallaştırma katmanı olmak üzere iki sınır aşılmalıdır; konteynerde paylaşılan çekirdekteki tek bir açık kaçış için yeterli olabilir.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [34, 35, 36]
+    }
+  },
+  {
+    "id": "bsg-w10-q16",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "intermediate",
+    "question": "Aşağıdakilerden hangisi, çekirdek açığına bile gerek kalmadan konteyner kaçışını mümkün kılabilen bir yanlış yapılandırmadır?",
+    "choices": [
+      "Konteynere seccomp profili uygulamak",
+      "Konteynerin kök dosya sistemini salt-okunur yapmak",
+      "Konteyneri `--cap-drop ALL` ile çalıştırmak",
+      "Konteyneri root olmayan bir kullanıcıyla çalıştırmak",
+      "Konteyneri Docker soketi bağlanmış biçimde çalıştırmak"
+    ],
+    "correctIndex": 4,
+    "explanation": "Ayrıcalıklı modda çalışan ya da Docker soketini veya ana sistemin kök dosya sistemini bağlamış konteyner zaten yarı açık bir kapıdır. Diğer seçenekler kaçış riskini azaltan sertleştirme önlemleridir.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [34, 35, 36]
+    }
+  },
+  {
+    "id": "bsg-w10-q17",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "intermediate",
+    "question": "Sertleştirilmiş bir `docker run` komutundaki bayraklarla ilgili aşağıdakilerden hangisi yanlıştır?",
+    "choices": [
+      "`--cap-drop ALL` tüm çekirdek yeteneklerini bırakır",
+      "`--read-only` konteynerin tüm ağ bağlantılarını keser",
+      "`--pids-limit 128` süreç bombasına (fork bomb) karşı korur",
+      "`--security-opt no-new-privileges` sürecin çalışırken yetki kazanmasını engeller",
+      "`--user 10001:10001` konteyneri root olmayan kullanıcıyla çalıştırır"
+    ],
+    "correctIndex": 1,
+    "explanation": "`--read-only` kök dosya sistemini salt-okunur yapar ve kalıcı dosya bırakmayı zorlaştırır; ağ bağlantısıyla ilgili değildir.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [36, 37, 38, 39, 40]
+    }
+  },
+  {
+    "id": "bsg-w10-q18",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "advanced",
+    "question": "Bir Dockerfile'da önce `RUN echo \"API_KEY=sk-canli-1234\" > /app/.env`, ardından `RUN rm /app/.env` yazılıyor ve geliştirici anahtarın imajda olmadığını söylüyor. Hangisi doğrudur?",
+    "choices": [
+      "Silme yalnızca bir whiteout işaretidir; sır önceki katmanda kalır ve geri çıkarılabilir",
+      "`rm` komutu dosyayı imajın önceki katmanları dahil tümünden kalıcı olarak siler",
+      "Sır yalnızca konteyner çalışırken geçici yazılabilir katmanda bulunur",
+      "İnşa sonunda katmanlar otomatik birleştirildiği için sır imajdan tümüyle yok olur",
+      "Sır yalnızca imaj cosign ile imzalanmamışsa eski katmanlarda görünür kalır"
+    ],
+    "correctIndex": 0,
+    "explanation": "Katmanlar kalıcı ve değişmezdir: silme ayrı bir üst katmanda whiteout olarak kaydedilir, sırrı yazan katman imajda durur. Doğrusu sırrı imaja hiç sokmayıp çalışma zamanında bir sır yönetim sisteminden vermektir.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [36, 37, 38, 39, 40]
+    },
+    "clarificationAr": "الحذف في طبقة لاحقة يضع علامة whiteout فقط، والسرّ يبقى في الطبقة السابقة ويمكن استخراجه."
+  },
+  {
+    "id": "bsg-w10-q19",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "basic",
+    "question": "Kubernetes'in yerleşik Secret nesnesindeki veri varsayılan olarak nasıl tutulur?",
+    "choices": [
+      "Yalnızca bellekte tutulur, etcd'ye hiç yazılmaz",
+      "AES-256 ile şifrelenerek tutulur",
+      "Geri çevrilemeyen bir hash olarak tutulur",
+      "Yalnızca base64 ile kodlanır; bu bir şifreleme değildir",
+      "KMS'deki KEK ile zarf şifrelemeye tabi tutulur"
+    ],
+    "correctIndex": 3,
+    "explanation": "Base64 herkesin anında geri çevirebileceği bir gösterimdir; nesneyi veya etcd'yi gören sırrı okur. Çözüm etcd'yi diskte şifrelemek, erişimi RBAC ile kısıtlamak ve mümkünse harici bir sır kasası kullanmaktır.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [40, 41, 42, 43, 44, 45]
+    }
+  },
+  {
+    "id": "bsg-w10-q20",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "basic",
+    "question": "Kubernetes RBAC'te `Role` ile `ClusterRole` arasındaki fark hangisidir?",
+    "choices": [
+      "Role yalnız yazma, ClusterRole yalnız okuma fiilleri içerebilir",
+      "Role izinleri tanımlar, ClusterRole izinleri bir özneye bağlar",
+      "Role yalnızca kullanıcılara, ClusterRole yalnızca Pod'lara atanır",
+      "Role tüm kümede, ClusterRole ise tek bir ad alanında geçerlidir",
+      "Role tek bir ad alanında, ClusterRole ise tüm kümede geçerlidir"
+    ],
+    "correctIndex": 4,
+    "explanation": "Role ad alanı kapsamlıdır, ClusterRole küme kapsamlıdır. Rolü özneye bağlayan nesneler ise RoleBinding ve ClusterRoleBinding'dir.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [40, 41, 42, 43, 44, 45]
+    }
+  },
+  {
+    "id": "bsg-w10-q21",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "basic",
+    "question": "Sunucusuz (FaaS) modelde aşağıdakilerden hangisi müşterinin sorumluluğunda kalır?",
+    "choices": [
+      "Fonksiyonun yük arttığında otomatik olarak ölçeklenmesi",
+      "Altta çalışan sanallaştırma katmanının güvenliği",
+      "İşletim sisteminin ve çalışma zamanının güncel yamaları",
+      "Fonksiyonun çalıştığı fiziksel sunucuların bakımı",
+      "Fonksiyonun kodu, ona atanan izinler ve onu tetikleyen girdi"
+    ],
+    "correctIndex": 4,
+    "explanation": "Sunucusuz modelde ölçekleme, yama ve İS bakımı sağlayıcıdadır; ama kimlik (izinler), girdi ve bağımlılık sorumluluğu müşteride kalır.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [46, 47, 48]
+    }
+  },
+  {
+    "id": "bsg-w10-q22",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "intermediate",
+    "question": "Bir Terraform dosyasındaki `acl = \"public-read\"` satırının CI/CD'de `trivy config` ile yakalanmasının temel değeri nedir?",
+    "choices": [
+      "Kova oluşturulduktan sonra CSPM'in dakikalar içinde uyarı üretmesi sağlanır",
+      "Hata, gerçek kaynak oluşmadan henüz bir metin satırıyken ucuza düzeltilir",
+      "Kovanın erişim günlükleri değiştirilemez bir depoya aktarılır",
+      "Kovaya yalnızca imzası doğrulanmış istemcilerin erişmesine izin verilir",
+      "Kova çalışma zamanında KMS anahtarıyla otomatik olarak şifrelenir"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bu, sola kaydırmanın (shift left) örneğidir: hata ne kadar erken yakalanırsa düzeltmesi o kadar ucuzdur. Tarayıcı sıfırdan farklı çıkış koduyla dağıtımı durdurur ve gerçek kaynak hiç oluşmaz.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [46, 47, 48]
+    }
+  },
+  {
+    "id": "bsg-w10-q23",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "basic",
+    "question": "Kurumun iç paket adıyla aynı adda bir paket genel depoya yükleniyor ve yapı sistemi yanlışlıkla bu genel (zararlı) sürümü çekiyor. Bu saldırının adı nedir?",
+    "choices": [
+      "Bağımlılık karışıklığı (dependency confusion)",
+      "Sunucu taraflı istek sahteciliği (SSRF)",
+      "Yazım hatası kapma (typosquatting)",
+      "Trusting Trust (zehirli derleyici)",
+      "Bakımcı hesabının ele geçirilmesi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dependency confusion, iç paket adının genel depoda taklit edilmesine dayanır. Typosquatting ise popüler pakete bir harf farkla benzeyen zararlı paket yayımlamaktır.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [48, 49, 50]
+    }
+  },
+  {
+    "id": "bsg-w10-q24",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "intermediate",
+    "question": "SolarWinds (2020) olayında zararlı güncelleme şirketin kendi geçerli sertifikasıyla imzalıydı. Bu olayın imzayla ilgili dersi hangisidir?",
+    "choices": [
+      "Kod imzalama tümüyle gereksiz bir adımdır ve tedarik zincirinden çıkarılmalıdır",
+      "Saldırı yalnızca genel depoya yüklenen bir typosquatting paketiyle gerçekleşmişti",
+      "İmza eserin kimden geldiğini ve değişmediğini kanıtlar, içeriğinin güvenli olduğunu değil",
+      "SBOM tek başına zararlı kodun yapı sürecine girmesini kesin olarak engellerdi",
+      "Sertifikanın süresi dolmuş olduğu için imza aslında baştan beri geçersizdi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sorun imzanın geçersizliği değil, imzalanan şeyin yapı sürecinde zaten zehirlenmiş olmasıydı; imza gerekli ama yeterli değildir. Yapı bütünlüğünü SLSA güvenceye alır.",
+    "source": {
+      "id": "bsg-w10-teori-1-398-447",
+      "slides": [48, 49, 50]
+    }
+  },
+  {
+    "id": "bsg-w10-q25",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "basic",
+    "question": "CSPM ile CWPP arasındaki odak farkı hangisidir?",
+    "choices": [
+      "CSPM yapılandırmanın doğruluğunu denetler, CWPP çalışan iş yüklerini çalışma zamanında korur",
+      "İkisi de yalnızca konteyner imajı taramasıyla bilinen CVE'leri raporlar",
+      "CSPM çalışan iş yüklerini çalışma zamanında korur, CWPP yapılandırmanın doğruluğunu denetler",
+      "CSPM yalnızca ağ trafiğini, CWPP ise yalnızca bulutun denetim günlüklerini inceler",
+      "CSPM erişimi kullanıcının konumuna, CWPP ise kimlik ve cihaz bağlamına göre verir"
+    ],
+    "correctIndex": 0,
+    "explanation": "CSPM 'ortam doğru mu kurulmuş?' (açık kova, aşırı izin), CWPP 'çalışan iş yükleri güvende mi?' (beklenmedik süreç, açık sömürüsü) sorusunu yanıtlar; CNAPP ikisini kimlik analiziyle tek çatıda birleştirir.",
+    "source": {
+      "id": "bsg-w10-teori-1-448-489",
+      "slides": [4, 5, 6, 7]
+    }
+  },
+  {
+    "id": "bsg-w10-q26",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "intermediate",
+    "question": "Bulutta denetim günlükleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "choices": [
+      "Olay sonrasında saldırganın adımlarını geriye dönük kurmak için kullanılırlar",
+      "Günlükler saldırganın silemeyeceği yazılabilir-ama-silinemez bir depoda tutulmalıdır",
+      "Günlüklemenin aniden kapatılması otomatik uyarı üretmesi gereken bir belirtidir",
+      "Bulut hizmetleri denetim günlüklerini her zaman varsayılan olarak açık ve süresiz saklar",
+      "Eylemler merkezî yönetim düzleminden geçtiği için ilke olarak eksiksiz kaydedilebilir"
+    ],
+    "correctIndex": 3,
+    "explanation": "Birçok bulut hizmeti denetim günlüklerini varsayılan olarak kapalı veya kısa süreli tutar; müşteri açıp korumazsa olay anında hiçbir iz kalmaz.",
+    "source": {
+      "id": "bsg-w10-teori-1-448-489",
+      "slides": [4, 5, 6, 7]
+    }
+  },
+  {
+    "id": "bsg-w10-q27",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "advanced",
+    "question": "Bir web uygulamasında SSRF açığı var ve uygulamanın çalıştığı sanal makineye `storage:*` yetkili bir rol atanmış. Saldırı zincirini birbirinden bağımsız üç katmanda kıran savunma üçlüsü hangisidir?",
+    "choices": [
+      "SSH portunu kapatmak, alt ağa ağ ACL'si eklemek ve VPC'yi alt ağlara bölmek",
+      "SSRF'yi uygulamada engellemek, IMDSv2'yi zorunlu kılmak, role en az yetki vermek",
+      "Diski şifrelemek, hizmetler arası TLS'i zorunlu kılmak ve BYOK modeline geçmek",
+      "İmajı Trivy ile taramak, cosign ile imzalamak ve imaj için SBOM üretmek",
+      "Kök hesaba MFA eklemek, erişim anahtarlarını döndürmek ve CSPM kurmak"
+    ],
+    "correctIndex": 1,
+    "explanation": "Zincir: SSRF → 169.254.169.254 metadata → rolün geçici kimlik bilgileri → `storage:*` ile tüm depolama. Uygulamada SSRF önleme, jetonlu IMDSv2 ve rolü tek kovaya yazmaya indirmek ayrı katmanlarda zinciri kırar.",
+    "source": {
+      "id": "bsg-w10-teori-1-448-489",
+      "slides": [7, 8, 9, 10, 11]
+    }
+  },
+  {
+    "id": "bsg-w10-q28",
+    "courseId": "information-systems-security",
+    "topicId": "week-10",
+    "difficulty": "advanced",
+    "question": "Bir ekip imajlarını cosign ile imzalıyor, ancak yapıyı bir geliştiricinin dizüstünde elle derliyor ve köken (provenance) üretmiyor. SLSA tanımına göre ekip hangi düzeydedir?",
+    "choices": [
+      "L3; imzalanmış her eser kurcalamaya dirençli kabul edilir",
+      "L1; cosign imzası tek başına bir köken belgesinin yerine geçer",
+      "L2; cosign imzası, barındırılan bir platformun kökeni sayılır",
+      "L0; köken üretilmediği için henüz hiçbir yapı güvencesi yok",
+      "L3; geliştiricinin dizüstü bilgisayarı izole bir yapı ortamı sayılır"
+    ],
+    "correctIndex": 3,
+    "explanation": "L1'in şartı köken üretmektir; köken yoksa ekip L0'dadır. İmza 'kimden geldi'yi söyler, 'nasıl ve hangi izole süreçle üretildi'yi söylemez; çözüm barındırılan, güçlendirilmiş platformda sahtelenemez köken üretmektir.",
+    "source": {
+      "id": "bsg-w10-teori-1-448-489",
+      "slides": [7, 8, 9, 10, 11]
+    },
+    "clarificationAr": "التوقيع لا يساوي provenance؛ بدون إنتاج أصل البناء يبقى الفريق في المستوى L0."
+  }
+]

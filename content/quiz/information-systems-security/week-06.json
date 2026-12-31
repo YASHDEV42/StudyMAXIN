@@ -1,0 +1,493 @@
+[
+  {
+    "id": "bsg-w06-q01",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "basic",
+    "question": "SSRF (Server-Side Request Forgery) açığını en iyi tanımlayan ifade hangisidir?",
+    "choices": [
+      "Kurbanın tarayıcısının, otomatik eklenen cookie ile hedefe istek göndermesi",
+      "Saldırgan betiğinin kurbanın tarayıcısında güvenilir site içeriği gibi çalışması",
+      "XML belgesindeki varlıkların iç içe büyüyerek bellek tüketmesi",
+      "Kullanıcının denetlediği bir URL nedeniyle sunucunun kendi ağ konumundan istek göndermesi",
+      "Sunucu yanıtlarında HSTS ve CSP başlıklarının bulunmaması"
+    ],
+    "correctIndex": 3,
+    "explanation": "SSRF'te güvenilmeyen URL sunucunun daha ayrıcalıklı ağ konumunda kullanılır; böylece localhost, iç servisler veya bulut metadata hizmetine erişilebilir. Tarayıcının cookie eklemesiyle istek attırmak CSRF'tir.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [14, 15, 16, 17, 18, 19, 20, 21]
+    }
+  },
+  {
+    "id": "bsg-w06-q02",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "intermediate",
+    "question": "Uygulama, kullanıcı URL'sindeki alan adını çözüp IP'nin genel bir adres olduğunu doğruluyor; ardından HTTP istemcisi bağlanırken adı yeniden çözüyor. Saldırgan ikinci çözümlemede adın iç bir IP'ye çözülmesini sağlıyor. Bu hangi tekniktir?",
+    "choices": [
+      "Dependency confusion",
+      "DNS rebinding",
+      "Typosquatting",
+      "Algoritma karışıklığı",
+      "Billion laughs"
+    ],
+    "correctIndex": 1,
+    "explanation": "DNS rebinding, denetim anındaki DNS sonucu ile gerçek bağlantıdaki sonucun farklı olmasından (TOCTOU) yararlanır. Savunma, bağlantıyı doğrulanan IP'ye sabitlemek ve TLS hostname doğrulamasını korumaktır.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [14, 15, 16, 17, 18, 19, 20, 21]
+    },
+    "clarificationAr": "يتم فحص الـ IP مرة، ثم يُعاد حلّ الاسم عند الاتصال فيصير عنواناً داخلياً؛ هذه فجوة بين وقت الفحص ووقت الاستخدام (TOCTOU)."
+  },
+  {
+    "id": "bsg-w06-q03",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "advanced",
+    "question": "AWS IMDSv2 ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "choices": [
+      "Metadata hizmetini internete açarak erişimi merkezi denetime alır",
+      "Uygulamadaki SSRF açığını kapattığı için egress kısıtına gerek bırakmaz",
+      "Token'ı basit bir GET isteğiyle vererek metadata erişimini hızlandırır",
+      "Rol izinlerini otomatik daraltarak çalınan kimliğin etkisini sıfırlar",
+      "Token için PUT ve sonraki istekte özel başlık ister; SSRF kök nedenini düzeltmez"
+    ],
+    "correctIndex": 4,
+    "explanation": "IMDSv2 önce PUT ile kısa ömürlü token, sonra özel başlık ister; bu, basit GET SSRF'sinin metadata'ya erişimini engelleyebilir. Ancak SSRF'yi ve diğer iç hedeflere erişimi çözmez; en az yetki ve egress kısıtı da gerekir.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [14, 15, 16, 17, 18, 19, 20, 21]
+    }
+  },
+  {
+    "id": "bsg-w06-q04",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "basic",
+    "question": "XXE açığına karşı temel önlem hangisidir?",
+    "choices": [
+      "XML parser'ında DTD ve dış varlık çözümlemesini kapatmak",
+      "XML belgelerini ayrıştırmadan önce şifrelemek",
+      "XML yerine `pickle` ile serileştirilmiş veri kullanmak",
+      "Parser'ın varsayılan ayarlarını değiştirmeden kullanmak",
+      "Yanıtlara Content-Security-Policy başlığı eklemek"
+    ],
+    "correctIndex": 0,
+    "explanation": "XXE, parser'ın DTD ve dış varlıkları güvenilmeyen belge için işlemesinden doğar; bunları ve ağ erişimini kapatmak temel önlemdir. Eski kütüphanelerin varsayılanları güvenli kabul edilmemelidir.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [22, 23, 24, 25, 26, 27]
+    }
+  },
+  {
+    "id": "bsg-w06-q05",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "intermediate",
+    "question": "Kullanıcı, profil adı alanına basit bir matematik ifadesi yazıyor ve sayfada ifadenin kendisi yerine hesaplanmış sonucu görüyor. Bu bulgu en çok neye işaret eder ve kod nerede yürür?",
+    "choices": [
+      "Stored XSS; ifade kurbanın tarayıcısında yürür",
+      "DOM tabanlı XSS; ifade istemci JavaScript'inde yürür",
+      "SSTI; ifade sunucuda, şablon oluşturma sırasında yürür",
+      "XXE; ifade XML parser'ının dış varlık çözümleyicisinde yürür",
+      "Güvensiz serileştirme; ifade nesne kurulumu sırasında yürür"
+    ],
+    "correctIndex": 2,
+    "explanation": "Matematik ifadesinin sonucunun görünmesi, kullanıcı metninin şablon kaynağına karışıp ifade olarak yorumlandığını gösterebilir; SSTI sunucuda yürür. XSS ise genellikle tarayıcıda çalışır, bu yüzden düzeltme yeri farklıdır.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [22, 23, 24, 25, 26, 27]
+    }
+  },
+  {
+    "id": "bsg-w06-q06",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "advanced",
+    "question": "Python'da güvenilmeyen bir çerez `pickle` ile işleniyor. Saldırganın `__reduce__` ile belirlediği çağrılabilir nesne hangi anda çalışır?",
+    "choices": [
+      "Veri `pickle.loads` ile serileştirmeden çıkarılırken",
+      "Nesne bellekte `pickle.dumps` ile bayta dönüştürülürken",
+      "Çerez tarayıcıdan sunucuya gönderilirken",
+      "Uygulama nesnenin bir metodunu ilk kez açıkça çağırdığında",
+      "Çerezin içeriği JSON şemasıyla doğrulanırken"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tehlike unpickling anındadır: `pickle.loads` çağrısı `__reduce__` ile belirlenen çağrılabiliri (ör. `os.system`) argümanlarıyla o anda çalıştırır. Bu yüzden güvenilmeyen girdi zengin nesne serileştiricileriyle çözülmemelidir.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [22, 23, 24, 25, 26, 27]
+    }
+  },
+  {
+    "id": "bsg-w06-q07",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "basic",
+    "question": "Bir şirketin iç paketinin adıyla genel (kamu) depoda bir paket yayımlanıyor ve paket yöneticisi iç depo yerine bu paketi indiriyor. Bu hangi tedarik zinciri riskidir?",
+    "choices": [
+      "Typosquatting",
+      "DNS rebinding",
+      "Dependency confusion",
+      "Mass assignment",
+      "Zombie API"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dependency confusion, iç paket adının kamu deposundan çözülmesiyle oluşur. Typosquatting ise bilinen pakete benzeyen yazımla sahte paket sunmaktır; savunma güvenilir depo/ad alanını sabitlemek ve lockfile kullanmaktır.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [28, 29, 30, 31]
+    }
+  },
+  {
+    "id": "bsg-w06-q08",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "intermediate",
+    "question": "Log4Shell (CVE-2021-44228) hakkında aşağıdakilerden hangisi doğrudur?",
+    "choices": [
+      "Etkilenen bir sistemde loglanan her mesaj otomatik olarak kod çalıştırır",
+      "Log girdilerinde 'jndi' sözcüğünü engellemek kök nedeni çözer",
+      "İlk yayımlanan yama sonraki tüm koşulları da kapatmıştır",
+      "Yalnızca projeye doğrudan eklenmiş Log4j kopyalarını etkiler",
+      "Sömürülebilirlik Log4j sürümüne, yapılandırmaya ve çalışma ortamına bağlıdır"
+    ],
+    "correctIndex": 4,
+    "explanation": "Zincir; loglanan saldırgan metni, Log4j lookup davranışı ve JNDI erişimine dayanır ve koşullara bağlıdır. Kara liste kırılgandır, ilk yamayı takip CVE'leri izlemiştir ve Log4j geçişli bağımlılık olarak da bulunabilir.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [28, 29, 30, 31]
+    }
+  },
+  {
+    "id": "bsg-w06-q09",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "advanced",
+    "question": "Ders kaynağının yan yana incelediği olaylar ile mekanizmaları arasındaki eşleştirmelerden hangisi doğrudur?",
+    "choices": [
+      "Heartbleed — günlükleme kütüphanesindeki ifade çözümleme yolu",
+      "SolarWinds — güncelleme zincirinin ele geçirilmesi",
+      "Log4Shell — bir kütüphanedeki bellek sınırı denetimi kusuru",
+      "MOVEit — iç paket adının kamu deposundan çözülmesi",
+      "SolarWinds — XML parser'ında dış varlıkların etkin olması"
+    ],
+    "correctIndex": 1,
+    "explanation": "Heartbleed bir sınır denetimi kusuru, SolarWinds güncelleme zincirinin ele geçirilmesi, Log4Shell yaygın bileşendeki yorumlama yolu, MOVEit ise yaygın üründeki açığın etkisidir. Bu örnekler tek bir mekanizmaya indirgenmemelidir.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [28, 29, 30, 31]
+    }
+  },
+  {
+    "id": "bsg-w06-q10",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "basic",
+    "question": "Sıradan kullanıcı rolündeki bir istemci, yalnızca yöneticiye özgü olması gereken 'rol verme' endpoint'ini doğrudan çağırabiliyor. Bu hangi API riskidir?",
+    "choices": [
+      "BOLA (nesne düzeyi yetkilendirme kusuru)",
+      "Aşırı veri açığa çıkarma",
+      "Sınırsız kaynak tüketimi",
+      "BFLA (işlev düzeyi yetkilendirme kusuru)",
+      "Güvensiz API tüketimi"
+    ],
+    "correctIndex": 3,
+    "explanation": "BFLA'da sorun işlevdir: yetkisiz rol, yönetici işlevini çağırır. BOLA'da ise kullanıcı aynı işlevi başka bir kullanıcının nesnesinde uygular.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [32, 33, 34, 35, 36, 37, 38, 39, 40]
+    }
+  },
+  {
+    "id": "bsg-w06-q11",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "intermediate",
+    "question": "Profil güncelleme endpoint'i istek gövdesindeki tüm JSON alanlarını doğrudan veritabanı nesnesine eşliyor; kullanıcı isteğe `\"role\": \"admin\"` ekleyerek rolünü değiştiriyor. Açık ve önerilen savunma hangisidir?",
+    "choices": [
+      "Aşırı veri açığa çıkarma; yanıt alanlarını arayüzde gizlemek",
+      "BOLA; nesne kimliklerini UUID ile değiştirmek",
+      "SSTI; kullanıcı girdisini sabit şablona değer olarak vermek",
+      "Mass assignment; endpoint'i GraphQL'e taşımak",
+      "Mass assignment; yazılabilir alanlar için allowlist kullanmak"
+    ],
+    "correctIndex": 4,
+    "explanation": "İstemcinin gönderdiği tüm alanları otomatik eşlemek mass assignment'tır; yazılabilir alanlar allowlist ile seçilmeli ve istek şeması saklanan nesneden ayrılmalıdır. 2023 listesinde bu risk API3 BOPLA altında toplanır.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [32, 33, 34, 35, 36, 37, 38, 39, 40]
+    }
+  },
+  {
+    "id": "bsg-w06-q12",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "basic",
+    "question": "JWT ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "choices": [
+      "Payload imzalandığı için içine gizli bilgi koymak güvenlidir",
+      "Doğrulama algoritması token'daki `alg` başlığına göre seçilmelidir",
+      "İmza geçerliyse `exp` ve `aud` kontrolüne gerek kalmaz",
+      "Base64URL kodlaması şifreleme değildir; imzalı payload okunabilir",
+      "Token yalnızca header ve signature olmak üzere iki parçadır"
+    ],
+    "correctIndex": 3,
+    "explanation": "JWT `header.payload.signature` biçimindedir ve Base64URL yalnızca kodlamadır; gizli bilgi token'a konmamalıdır. Algoritma sunucuda sabitlenmeli, imzanın yanında `exp`, `iss`, `aud` da denetlenmelidir.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [32, 33, 34, 35, 36, 37, 38, 39, 40]
+    }
+  },
+  {
+    "id": "bsg-w06-q13",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "advanced",
+    "question": "RS256 bekleyen bir API'de saldırgan token başlığını `\"alg\": \"HS256\"` yapıyor ve token'ı herkese açık RSA anahtarını HMAC sırrı olarak kullanarak imzalıyor; token kabul ediliyor. Doğru düzeltme hangisidir?",
+    "choices": [
+      "İzinli algoritmayı sunucuda sabitlemek (ör. `algorithms=[\"RS256\"]`)",
+      "RSA açık anahtarını gizleyip yalnızca istemcilere dağıtmak",
+      "Token'ın payload kısmını ayrıca AES ile şifrelemek",
+      "Gelen `alg` değerine göre anahtar türünü otomatik seçmek",
+      "Token ömrünü kısaltıp `exp` claim'ini zorunlu kılmak"
+    ],
+    "correctIndex": 0,
+    "explanation": "Algoritma karışıklığı, doğrulama kodunun gelen `alg` değerine güvenip aynı anahtar baytlarını HMAC sırrı olarak kullanmasından doğar. Çözüm izinli algoritmaları sunucuda sabitlemek ve anahtar türünü algoritmaya bağlamaktır; kısa ömür sahte token'ın kabulünü engellemez.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [32, 33, 34, 35, 36, 37, 38, 39, 40]
+    },
+    "clarificationAr": "الخادم يجب ألا يثق بقيمة alg القادمة في التوكن؛ هو من يحدد الخوارزمية المسموحة مسبقاً."
+  },
+  {
+    "id": "bsg-w06-q14",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "basic",
+    "question": "Eski ve bakımı bırakılmış, ancak hâlâ erişilebilen bir `/v1` API sürümü, yeni sürümdeki kontroller olmadan aynı veriyi sunuyor. Bu tür endpoint'e ne ad verilir?",
+    "choices": [
+      "Shadow API",
+      "Typosquatting paketi",
+      "Zombie API",
+      "Gadget zinciri",
+      "Kör SSRF"
+    ],
+    "correctIndex": 2,
+    "explanation": "Zombie API eski ve bakımı bırakılmış ama hâlâ erişilen sürümdür; shadow API ise belgelenmemiş veya güvenlik ekibinin bilmediği endpoint'tir. Savunma; sahip, sürüm ve yetki bilgisi içeren envanter ve planlı kaldırmadır.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [32, 33, 34, 35, 36, 37, 38, 39, 40]
+    }
+  },
+  {
+    "id": "bsg-w06-q15",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "basic",
+    "question": "Bir geliştirici bulut API anahtarını yanlışlıkla Git deposuna commit ediyor ve bir sonraki commit'te siliyor. İlk yapılması gereken nedir?",
+    "choices": [
+      "Dosyayı `.gitignore` listesine ekleyip işi bitmiş saymak",
+      "Anahtarı ifşa olmuş kabul edip iptal etmek veya döndürmek",
+      "Deponun özel olduğunu doğrulayıp anahtarı kullanmaya devam etmek",
+      "Yalnızca Git geçmişini temizleyip anahtarı aynen korumak",
+      "Anahtarı daha uzun bir değerle değiştirip yine kodda saklamak"
+    ],
+    "correctIndex": 1,
+    "explanation": "Silmek eski commit'leri, klonları ve build kayıtlarını temizlemez; sır depoya girdiyse ifşa olmuş varsayılır ve önce iptal edilir/döndürülür. Geçmişi temizlemek daha önce alınmış kopyaları geri çağıramaz.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [41, 42, 43]
+    }
+  },
+  {
+    "id": "bsg-w06-q16",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "intermediate",
+    "question": "Hizmet kesintisi yaşamadan bir veritabanı credential'ını döndürmek için doğru sıra hangisidir?",
+    "choices": [
+      "Eskisini iptal et → yeni credential üret → tüketicileri geçir",
+      "Yeni credential üret → tüketicileri geçir ve doğrula → eskisini iptal et",
+      "Tüketicileri geçir → eskisini iptal et → yeni credential üret",
+      "Yeni credential üret → eskisini iptal et → tüketicileri geçir",
+      "Eskisini iptal et → tüketicileri geçir → yeni credential üret"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kesintisiz geçişte önce yeni credential üretilir, tüketiciler güncellenip doğrulanır, sonra eskisi iptal edilir. Sızıntı şüphesinde ise planlı dönem beklenmeden döndürülür.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [41, 42, 43]
+    }
+  },
+  {
+    "id": "bsg-w06-q17",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "basic",
+    "question": "Bir sayfanın başka bir origin tarafından frame içine alınmasını sınırlayıp clickjacking riskini azaltan başlık hangisidir?",
+    "choices": [
+      "X-Frame-Options (veya CSP `frame-ancestors`)",
+      "Strict-Transport-Security",
+      "X-Content-Type-Options: nosniff",
+      "Referrer-Policy",
+      "Set-Cookie"
+    ],
+    "correctIndex": 0,
+    "explanation": "X-Frame-Options/`frame-ancestors` frame içinde gösterimi sınırlar. HSTS HTTPS kullanımını, nosniff MIME tahminini, Referrer-Policy ise referer bilgisini sınırlar.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [44, 45]
+    }
+  },
+  {
+    "id": "bsg-w06-q18",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "intermediate",
+    "question": "HSTS ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "choices": [
+      "Yanlış veya geçersiz TLS sertifikasını otomatik olarak düzeltir",
+      "İlk düz HTTP ziyaretini hiçbir ek koşul olmadan korur",
+      "Script kaynaklarını sınırlayarak XSS etkisini azaltır",
+      "Tarayıcı politikayı öğrendikten sonra HTTP'ye düşürülme riskini azaltır",
+      "CSRF saldırılarına karşı isteğin niyetini doğrular"
+    ],
+    "correctIndex": 3,
+    "explanation": "HSTS, tarayıcı politikayı öğrendikten sonra HTTPS kullanımını zorlar; ilk ziyaretin korunması preload gibi ek koşullara bağlı olabilir ve sertifika sorununu düzeltmez. Kaynak sınırlamak CSP'nin işidir.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [44, 45]
+    }
+  },
+  {
+    "id": "bsg-w06-q19",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "basic",
+    "question": "Uygulamayı çalıştırmadan kaynak kodu inceleyerek riskli kalıpları arayan test yaklaşımı hangisidir?",
+    "choices": ["DAST", "IAST", "SCA", "SBOM", "SAST"],
+    "correctIndex": 4,
+    "explanation": "SAST kodu çalıştırmadan analiz eder. DAST çalışan uygulamayı dışarıdan, IAST uygulama içi sensörle çalışma anında test eder; SCA bağımlılıklardaki bilinen CVE'leri arar.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [46, 47]
+    }
+  },
+  {
+    "id": "bsg-w06-q20",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "intermediate",
+    "question": "Test sırasında uygulamanın içine yerleştirilen bir sensörle, girdinin çalışma anında kod içinde nereye aktığını izleyen araç türü hangisidir?",
+    "choices": ["SAST", "DAST", "IAST", "SCA", "Secret scanning"],
+    "correctIndex": 2,
+    "explanation": "IAST uygulama içindeki sensörle çalışma anındaki veri yolunu izler ve çalıştırılan senaryolarla sınırlıdır. DAST ise kaynak kodu görmeden çalışan uygulamaya dışarıdan istek gönderir.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [46, 47]
+    }
+  },
+  {
+    "id": "bsg-w06-q21",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "intermediate",
+    "question": "Bir sistemde hassas bir işlem hiçbir kayıt tutulmadan yapılabiliyor; kullanıcı sonradan işlemi kendisinin yaptığını inkâr edebiliyor. Bu tehdit STRIDE'ın hangi ailesine girer?",
+    "choices": [
+      "Spoofing",
+      "Tampering",
+      "Repudiation",
+      "Information disclosure",
+      "Elevation of privilege"
+    ],
+    "correctIndex": 2,
+    "explanation": "Repudiation, inkâr edilemezlik/izlenebilirlik hedefini tehdit eder; dersteki örneği kayıtsız hassas işlemdir. Tampering bütünlüğü, Spoofing kimlik doğrulamayı hedefler.",
+    "source": {
+      "id": "bsg-w06-teori-1-222-268",
+      "slides": [46, 47]
+    }
+  },
+  {
+    "id": "bsg-w06-q22",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "basic",
+    "question": "Koordineli güvenlik açığı açıklamasının (coordinated disclosure) akışı hangisidir?",
+    "choices": [
+      "Ayrıntıların hemen kamuya açılması → satıcının baskıyla yama yapması",
+      "Açığın süresiz gizli tutulup hiç kamuya duyurulmaması",
+      "Kamu duyurusu → satıcıya bildirim → kapsam dışı sistemlerde test",
+      "Yama çıkmadan önce açığın tüm teknik ayrıntılarıyla yayımlanması",
+      "Satıcıya özel bildirim → düzeltme → yamayla uyumlu kamu duyurusu"
+    ],
+    "correctIndex": 4,
+    "explanation": "Koordineli açıklamada araştırmacı önce satıcıya özel kanaldan bildirir, düzeltme hazırlanır ve duyuru birlikte zamanlanır. Hemen kamuya açmak tam açıklama, süresiz saklamak tam gizliliktir; kaynaktaki 90 gün yalnızca örnektir.",
+    "source": {
+      "id": "bsg-w06-teori-1-269-307",
+      "slides": [2, 3, 4]
+    }
+  },
+  {
+    "id": "bsg-w06-q23",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "intermediate",
+    "question": "Bug bounty programlarıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "choices": [
+      "İyi bir program kapsamı, izin verilen testleri ve yasaklı etkileri açıklar",
+      "Program, kapsamda yazmayan kurum sistemlerinin test edilmesine de izin verir",
+      "Maddi teşvik araştırmacıyı meşru bildirim kanalına yönlendirebilir",
+      "Kurum içi güvenlik ekibinin ve Secure SDLC'nin yerine geçmez",
+      "Araştırmacı kullanıcı verisini gereksiz yere toplamamalıdır"
+    ],
+    "correctIndex": 1,
+    "explanation": "Program kapsamı dışındaki sistemler otomatik olarak test izni kazanmaz. Diğer ifadeler dersin bug bounty anlatımıyla uyumludur.",
+    "source": {
+      "id": "bsg-w06-teori-1-269-307",
+      "slides": [2, 3, 4]
+    }
+  },
+  {
+    "id": "bsg-w06-q24",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "advanced",
+    "question": "Nadir beş denemelik bir burst'e ve uzun vadede dakikada bir denemeye izin vermek için token bucket parametreleri seçiliyor. Doğru seçim ve ilk dolu kova dahil bir saatte izin verilen yaklaşık deneme sayısı hangisidir?",
+    "choices": [
+      "`b=5`, `r=1/60` token/s; yaklaşık 65 deneme",
+      "`b=1`, `r=5/60` token/s; yaklaşık 300 deneme",
+      "`b=5`, `r=1` token/s; yaklaşık 3605 deneme",
+      "`b=60`, `r=1/5` token/s; yaklaşık 60 deneme",
+      "`b=5`, `r=1/60` token/s; tam olarak 5 deneme"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kapasite `b` kısa süreli burst'ü, dolum hızı `r` uzun dönem ortalamayı belirler: `b=5`, `r=1/60` token/s. Dolu kovadaki 5 token ile bir saatlik yaklaşık 60 yenileme birlikte yaklaşık 65 denemeye izin verir.",
+    "source": {
+      "id": "bsg-w06-teori-1-269-307",
+      "slides": [5, 6, 7, 8, 9, 10, 11]
+    },
+    "clarificationAr": "السعة b=5 تسمح بدفعة قصيرة، ومعدل r=1/60 يعني توكن كل دقيقة: 5 + نحو 60 في الساعة ≈ 65."
+  },
+  {
+    "id": "bsg-w06-q25",
+    "courseId": "information-systems-security",
+    "topicId": "week-06",
+    "difficulty": "intermediate",
+    "question": "Bir XML fatura yükleme özelliğinde belgedeki dış varlık, parser'ın bulut metadata adresine istek göndermesine yol açıyor. Bu vakanın doğru yorumu hangisidir?",
+    "choices": [
+      "Kök neden SSRF'dir; XML parser'ının ayarlarının bununla ilgisi yoktur",
+      "Bu bir SSTI'dir; şablon motoru metadata adresini yorumlamıştır",
+      "Bu bir CSRF'tir; kurbanın tarayıcısı metadata adresine gitmiştir",
+      "Kök neden XXE'dir; sunucunun iç hedefe istek atması SSRF davranışıdır",
+      "Kök neden XXE'dir; IMDSv2 tek başına bu açığı tamamen kapatır"
+    ],
+    "correctIndex": 3,
+    "explanation": "Parser'ın dış varlıkları işlemesi XXE kök nedenidir, iç hedefe istek ise SSRF etkisidir; DTD/harici entity kapatılmalı ve ağ çıkışı da sınırlanmalıdır. IMDSv2 ek bir engeldir, kök nedeni düzeltmez.",
+    "source": {
+      "id": "bsg-w06-teori-1-269-307",
+      "slides": [5, 6, 7, 8, 9, 10, 11]
+    }
+  }
+]

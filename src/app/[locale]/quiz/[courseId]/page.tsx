@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import { LanguageSwitch } from "@/components/language-switch";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { QuizTrainer } from "@/components/quiz/trainer";
-import { isLocale } from "@/lib/i18n";
+import { isLocale, locales } from "@/lib/i18n";
+import { courseQuizzes, findCourseQuiz } from "@/lib/quiz/courses";
 import { loadQuizBank } from "@/lib/quiz/load";
 import { quizMessages } from "@/lib/quiz/messages";
 import { routes } from "@/lib/routes";
@@ -12,41 +13,24 @@ import "@/styles/quiz.css";
 type Props = { params: Promise<{ locale: string; courseId: string }> };
 
 export function generateStaticParams() {
-  return [
-    { locale: "tr", courseId: "database-management" },
-    { locale: "ar", courseId: "database-management" },
-    { locale: "tr", courseId: "software-design" },
-    { locale: "ar", courseId: "software-design" },
-  ];
+  return courseQuizzes.flatMap(({ id }) =>
+    locales.map((locale) => ({ locale, courseId: id })),
+  );
 }
 
 export async function generateMetadata({ params }: Props) {
   const { locale, courseId } = await params;
-  if (
-    !isLocale(locale) ||
-    !["database-management", "software-design"].includes(courseId)
-  )
-    notFound();
+  const course = findCourseQuiz(courseId);
+  if (!isLocale(locale) || !course) notFound();
   return {
-    title:
-      courseId === "software-design"
-        ? locale === "tr"
-          ? "Yazılım Tasarımı ve Mimarisi Soru Bankası"
-          : "بنك أسئلة تصميم البرمجيات ومعماريتها"
-        : locale === "tr"
-          ? "Veritabanı Yönetim Sistemleri Soru Bankası"
-          : "بنك أسئلة نظم إدارة قواعد البيانات",
+    title: course.title[locale],
     description: quizMessages[locale].intro,
   };
 }
 
 export default async function CourseQuizPage({ params }: Props) {
   const { locale, courseId } = await params;
-  if (
-    !isLocale(locale) ||
-    !["database-management", "software-design"].includes(courseId)
-  )
-    notFound();
+  if (!isLocale(locale) || !findCourseQuiz(courseId)) notFound();
   const bank = await loadQuizBank(undefined, undefined, courseId);
   return (
     <div className="quiz-shell">
@@ -62,18 +46,17 @@ export default async function CourseQuizPage({ params }: Props) {
               ? "İşletim Sistemleri testi"
               : "اختبار نظم التشغيل"}
           </Link>
-          <Link
-            className="quiz-docs"
-            href={`/${locale}/quiz/${courseId === "software-design" ? "database-management" : "software-design"}/`}
-          >
-            {courseId === "software-design"
-              ? locale === "tr"
-                ? "Veritabanı testi"
-                : "اختبار قواعد البيانات"
-              : locale === "tr"
-                ? "Yazılım Tasarımı testi"
-                : "اختبار تصميم البرمجيات"}
-          </Link>
+          {courseQuizzes
+            .filter(({ id }) => id !== courseId)
+            .map(({ id, link }) => (
+              <Link
+                key={id}
+                className="quiz-docs"
+                href={`/${locale}/quiz/${id}/`}
+              >
+                {link[locale]}
+              </Link>
+            ))}
           <Link className="quiz-docs" href={routes.docs(locale)}>
             {quizMessages[locale].docs}
           </Link>

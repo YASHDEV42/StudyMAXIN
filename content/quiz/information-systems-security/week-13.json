@@ -1,0 +1,178 @@
+[
+  {
+    "id": "bsg-w13-q01",
+    "courseId": "information-systems-security",
+    "topicId": "week-13",
+    "difficulty": "basic",
+    "question": "Bir sızma testine başlamadan önceki en kritik ön koşul hangisidir?",
+    "choices": [
+      "Hedef sistemde 65.535 portun tamamını taramak",
+      "Yazılı kapsam ve angajman kuralları (RoE) üzerinde anlaşmak",
+      "Testi kara kutu yaklaşımıyla yapmaya karar vermek",
+      "Kullanılacak exploit ve payload'ları önceden seçmek",
+      "Bulguları puanlayacak CVSS aracını kurmak"
+    ],
+    "correctIndex": 1,
+    "explanation": "Yetki tekniğin kendisinden önemlidir: yazılı izin olmadan aynı `nmap` komutu suçtur. Bu yüzden ön etkileşimde kapsam, RoE ve sözleşme belirlenir.",
+    "source": {
+      "id": "bsg-w13-teori-1-530-632",
+      "slides": [
+        12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29,
+        30, 31, 32
+      ]
+    }
+  },
+  {
+    "id": "bsg-w13-q02",
+    "courseId": "information-systems-security",
+    "topicId": "week-13",
+    "difficulty": "intermediate",
+    "question": "Zafiyet taraması, sızma testi ve kırmızı takım karşılaştırıldığında kırmızı takımın asıl amacı hangisidir?",
+    "choices": [
+      "Bilinen açıkları gizlilik gözetmeden listelemek",
+      "Tek bir açığın sömürülebilirliğini kanıtlamak",
+      "Dış araştırmacılara sürekli açık davet sunmak",
+      "Kurumun tespit ve müdahale yeteneğini gizli, hedef odaklı biçimde sınamak",
+      "Kurumun uyum belgelerini ve politikalarını denetlemek"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kırmızı takım geniş, hedef odaklı ve gizlidir; insan, süreç ve fiziksel güvenliği de sınayarak tespit/müdahaleyi ölçer. Bilinen açıkları listelemek zafiyet taraması, sömürülebilirliği kanıtlamak sızma testidir.",
+    "source": {
+      "id": "bsg-w13-teori-1-530-632",
+      "slides": [
+        12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29,
+        30, 31, 32
+      ]
+    }
+  },
+  {
+    "id": "bsg-w13-q03",
+    "courseId": "information-systems-security",
+    "topicId": "week-13",
+    "difficulty": "intermediate",
+    "question": "MITRE ATT&CK'teki TTP kavramıyla ilgili hangisi doğrudur?",
+    "choices": [
+      "Taktik amacı, teknik yöntemi, prosedür bir grubun somut uygulamasını ifade eder",
+      "Taktik yöntemi, teknik amacı, prosedür savunma kuralını ifade eder",
+      "TTP, Kill Chain'in yedi doğrusal aşamasının kısaltmasıdır",
+      "Teknik, bir hash veya IP adresi gibi somut bir göstergedir",
+      "Prosedür, tüm grupların ortak kullandığı soyut amaçtır"
+    ],
+    "correctIndex": 0,
+    "explanation": "Taktik = amaç (neden), teknik = yöntem (nasıl, ör. T1059), prosedür = bir grubun somut uygulamasıdır. Hash veya IP gibi somut izler IOC'dir.",
+    "source": {
+      "id": "bsg-w13-teori-1-530-632",
+      "slides": [
+        12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29,
+        30, 31, 32
+      ]
+    }
+  },
+  {
+    "id": "bsg-w13-q04",
+    "courseId": "information-systems-security",
+    "topicId": "week-13",
+    "difficulty": "basic",
+    "question": "SIEM'in temel işleyiş adımlarının doğru sırası hangisidir?",
+    "choices": [
+      "Normalizasyon → toplama → uyarı → korelasyon",
+      "Korelasyon → toplama → normalizasyon → uyarı",
+      "Toplama → korelasyon → normalizasyon → uyarı",
+      "Uyarı → toplama → korelasyon → normalizasyon",
+      "Toplama → normalizasyon → korelasyon → uyarı"
+    ],
+    "correctIndex": 4,
+    "explanation": "SIEM önce logları toplar, farklı biçimleri ortak şemaya çevirir (normalizasyon), tek tek masum olayları birleştirir (korelasyon) ve sonra uyarı üretir.",
+    "source": {
+      "id": "bsg-w13-teori-1-530-632",
+      "slides": [32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45]
+    }
+  },
+  {
+    "id": "bsg-w13-q05",
+    "courseId": "information-systems-security",
+    "topicId": "week-13",
+    "difficulty": "advanced",
+    "question": "Bir tespit kuralı 1000 uyarı üretiyor: 30'u doğru pozitif (DP), 970'i yanlış pozitif (YP); ayrıca kuralın kaçırdığı 10 gerçek saldırı (YN) var. Kesinlik ve duyarlılık nedir?",
+    "choices": [
+      "Kesinlik 0,75; duyarlılık 0,03",
+      "Kesinlik 0,97; duyarlılık 0,25",
+      "Kesinlik 0,03; duyarlılık 0,75",
+      "Kesinlik 0,03; duyarlılık 0,25",
+      "Kesinlik 0,30; duyarlılık 0,75"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kesinlik = DP/(DP+YP) = 30/1000 = 0,03; duyarlılık = DP/(DP+YN) = 30/40 = 0,75. Düşük kesinlik çok sayıda yanlış pozitif, yani uyarı yorgunluğu demektir.",
+    "source": {
+      "id": "bsg-w13-teori-1-530-632",
+      "slides": [32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45]
+    },
+    "clarificationAr": "الدقة (Precision) = 30/1000، والحساسية (Recall) = 30/(30+10) = 0.75."
+  },
+  {
+    "id": "bsg-w13-q06",
+    "courseId": "information-systems-security",
+    "topicId": "week-13",
+    "difficulty": "basic",
+    "question": "Olay müdahalesinde sınırlama (containment) neden kök kazımadan (eradication) önce gelir?",
+    "choices": [
+      "Önce yayılma ve C2 durdurulur; aceleyle temizlik kanıtı yok edebilir",
+      "Kök kazıma, kök neden anlaşılmadan da güvenle yapılabildiği için",
+      "Sınırlama, çıkarılan dersler aşamasının bir parçası olduğu için",
+      "Kök kazıma ancak hukuki bildirimden sonra başlatılabildiği için",
+      "Sınırlama, yedekten geri yüklemenin diğer adı olduğu için"
+    ],
+    "correctIndex": 0,
+    "explanation": "Önce yayılmayı ve C2'yi durdurmak gerekir; aceleyle temizlik saldırgana kaçma fırsatı verir ve kanıtı yok eder. Kök kazıma ancak kök neden anlaşıldıktan sonra yapılır.",
+    "source": {
+      "id": "bsg-w13-teori-1-530-632",
+      "slides": [
+        45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61
+      ]
+    }
+  },
+  {
+    "id": "bsg-w13-q07",
+    "courseId": "information-systems-security",
+    "topicId": "week-13",
+    "difficulty": "intermediate",
+    "question": "Aktif bir saldırı sırasında incelenen sunucuda dosyasız kötücül yazılımdan şüpheleniliyor. Adli bilişim açısından doğru yaklaşım hangisidir?",
+    "choices": [
+      "Kanıtı korumak için makineyi hemen kapatmak",
+      "Önce disk imajını alıp RAM'i en sona bırakmak",
+      "İncelemeyi doğrudan orijinal disk üzerinde yapmak",
+      "Makineyi izole edip kapatmadan önce RAM'i toplamak",
+      "Uzak log arşivlerini RAM'den önce toplamak"
+    ],
+    "correctIndex": 3,
+    "explanation": "Uçuculuk sırasında RAM diskten önce gelir; makineyi hemen kapatmak süreçleri, bağlantıları, dosyasız kötücül yazılımı ve anahtarları yok eder. İnceleme kopya üzerinde, karma karşılaştırmasıyla yapılır.",
+    "source": {
+      "id": "bsg-w13-teori-1-530-632",
+      "slides": [
+        45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61
+      ]
+    }
+  },
+  {
+    "id": "bsg-w13-q08",
+    "courseId": "information-systems-security",
+    "topicId": "week-13",
+    "difficulty": "advanced",
+    "question": "Acı Piramidi'ne (Pyramid of Pain) göre hangi ifade doğrudur?",
+    "choices": [
+      "Hash değerleri saldırganın değiştirmesi en zor göstergelerdir",
+      "TTP'ler saldırgan için değiştirmesi en pahalı göstergelerdir; hash en az acı verir",
+      "IP adresleri piramidin tepesinde yer alan en dayanıklı göstergedir",
+      "IOC'ler davranışa odaklandığı için IOA'lardan daha dayanıklıdır",
+      "Alan adları TTP'lerden daha fazla acı verir ve uzun ömürlüdür"
+    ],
+    "correctIndex": 1,
+    "explanation": "Piramit alttan üste hash, IP, alan adı, ağ/host artefaktları, araçlar ve TTP'dir; tepeye çıktıkça saldırganın maliyeti artar. IOC'ler somut ve çabuk eskir, IOA'lar davranışsal ve daha dayanıklıdır.",
+    "source": {
+      "id": "bsg-w13-teori-1-530-632",
+      "slides": [
+        45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61
+      ]
+    }
+  }
+]

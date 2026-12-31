@@ -1,0 +1,487 @@
+[
+  {
+    "id": "bsg-w02-q01",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "basic",
+    "question": "Spartalıların skitalası (scytale) hangi şifreleme yaklaşımına örnektir?",
+    "choices": [
+      "Yerine koyma (substitution)",
+      "Yer değiştirme (transposition)",
+      "Çok alfabeli şifreleme",
+      "Akış şifrelemesi",
+      "Rotorlu makine şifrelemesi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Skitala sembolleri korur, yalnızca sıralarını karıştırır; doğru çaplı silindir fiziksel anahtar gibi davranır. Sezar ise sembolü değiştiren yerine koyma örneğidir.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [13, 14, 15, 16, 17, 18, 19]
+    }
+  },
+  {
+    "id": "bsg-w02-q02",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "intermediate",
+    "question": "Tek alfabeli yerine koyma şifresi 26! olası anahtar tablosuna sahip olduğu hâlde neden kırılabilir?",
+    "choices": [
+      "Anahtar uzayı aslında yalnızca 26 kaydırmadan oluşur",
+      "Reflektör nedeniyle hiçbir harf kendisine dönüşmez",
+      "Dilin harf sıklıkları korunur ve frekans analizine açık kalır",
+      "Tekrarlanan kısa anahtar sözcük periyodik örüntü bırakır",
+      "Algoritma bilindiği için anahtar doğrudan hesaplanır"
+    ],
+    "correctIndex": 2,
+    "explanation": "Büyük anahtar uzayı gerekli olabilir ama yeterli değildir; dil istatistiği şifreli metinde kalır ve el-Kindî’nin sistemleştirdiği frekans analizi anahtarı çıkarabilir.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [13, 14, 15, 16, 17, 18, 19]
+    }
+  },
+  {
+    "id": "bsg-w02-q03",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "intermediate",
+    "question": "Bletchley Park’ta kullanılan Bombe ile ilgili hangisi doğrudur?",
+    "choices": [
+      "Lorenz trafiği için yapılmış programlanabilir elektronik bilgisayardı",
+      "Binlerce vakum tüplü, genel amaçlı dijital bir bilgisayardı",
+      "Vigenère anahtar uzunluğunu Kasiski yöntemiyle bulan makineydi",
+      "Crib ile çelişkili Enigma ayarlarını eleyen elektromekanik makineydi",
+      "Enigma rotorlarını her tuş basımında ileri döndüren parçaydı"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bombe, mesajda bulunması muhtemel sözcük parçası (crib) üzerinden ayarları eleyen elektromekanik bir makineydi, bilgisayar değildi. Lorenz için yapılan programlanabilir elektronik makine Colossus’tur.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [13, 14, 15, 16, 17, 18, 19]
+    }
+  },
+  {
+    "id": "bsg-w02-q04",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "basic",
+    "question": "Kerckhoffs ilkesine göre bir şifreleme sisteminde gizli tutulması gereken unsur hangisidir?",
+    "choices": [
+      "Algoritmanın tasarımı",
+      "Anahtar",
+      "Şifreli metin",
+      "Blok boyutu",
+      "Tur sayısı"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sistem, düşman algoritmayı bilse bile güvenli kalmalıdır; gizli kalması gereken anahtardır. Algoritmayı saklamaya dayanmak belirsizlikle güvenliktir.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [20, 21, 22]
+    }
+  },
+  {
+    "id": "bsg-w02-q05",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "basic",
+    "question": "Saldırganın istediği açık metinleri sisteme şifreletebildiği saldırı modeli hangisidir?",
+    "choices": [
+      "Yalnız şifreli metin (ciphertext-only)",
+      "Bilinen açık metin (known-plaintext)",
+      "Seçilmiş şifreli metin (chosen-ciphertext)",
+      "Doğum günü saldırısı (birthday attack)",
+      "Seçilmiş açık metin (chosen-plaintext)"
+    ],
+    "correctIndex": 4,
+    "explanation": "Seçilmiş açık metin modelinde saldırgan istediği açık metni şifreletebilir; bilinen açık metinde ise yalnızca bazı hazır açık/şifreli çiftleri bilir. Seçilmiş şifreli metin, saldırganın şifreleri çözdürebildiği modeldir.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [20, 21, 22]
+    }
+  },
+  {
+    "id": "bsg-w02-q06",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "advanced",
+    "question": "128 bitlik bir AES anahtarı zayıf bir kullanıcı parolasından türetiliyorsa hangisi doğrudur?",
+    "choices": [
+      "Anahtar 128 bit olduğu için kaba kuvvet maliyeti değişmeden kalır",
+      "AES-128 bu durumda kendiliğinden AES-256 düzeyine yükselir",
+      "Kerckhoffs ilkesi gereği parolanın tahmin edilebilirliği önemsizdir",
+      "Bu zayıflık yalnızca ECB modu kullanıldığında ortaya çıkar",
+      "Saldırgan 2^128 anahtar yerine olası parolaları deneyebilir"
+    ],
+    "correctIndex": 4,
+    "explanation": "Büyük anahtar uzayı tek başına güvenlik değildir; anahtar düşük entropili bir paroladan geliyorsa saldırgan parola uzayını arar. Güvenlik en zayıf halkaya bağlıdır.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [20, 21, 22]
+    }
+  },
+  {
+    "id": "bsg-w02-q07",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "intermediate",
+    "question": "Feistel yapısında şifre çözme hakkında hangisi doğrudur?",
+    "choices": [
+      "Tur fonksiyonu F mutlaka tersinir bir fonksiyon olmalıdır",
+      "Çözmede tur anahtarları şifrelemedeki aynı sırayla uygulanır",
+      "F’nin tersinir olması gerekmez; tur anahtarları ters sırada uygulanır",
+      "Çözme, her turda F’nin ters fonksiyonu hesaplanarak yapılır",
+      "Feistel yapısı yalnızca AES gibi SPN tabanlı blok şifrelerinde kullanılır"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lᵢ = Rᵢ₋₁ olduğu için F’nin girdisi yeniden hesaplanır ve aynı terimle tekrar XOR yapılarak önceki sol yarı bulunur; F’yi ters çevirmek gerekmez. AES Feistel değil SPN mimarisidir.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [23, 24, 25, 26]
+    }
+  },
+  {
+    "id": "bsg-w02-q08",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "basic",
+    "question": "ChaCha20 ile ilgili hangisi doğrudur?",
+    "choices": [
+      "Toplama, döndürme ve XOR (ARX) tabanlı bir akış şifresidir",
+      "128 bitlik bloklar işleyen SPN mimarili bir blok şifresidir",
+      "İstatistiksel yanlılıklarıyla WEP’i zayıflatan eski bir şifredir",
+      "Tek başına hem gizlilik hem de bütünlük doğrulaması sağlar",
+      "56 bitlik anahtar kullanan tarihsel bir Feistel şifresidir"
+    ],
+    "correctIndex": 0,
+    "explanation": "ChaCha20 256 bit anahtar ve 96 bit nonce kullanan ARX tabanlı bir akış şifresidir; bütünlük için Poly1305 ile AEAD olarak kullanılır. WEP’i zayıflatan RC4’tür.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [23, 24, 25, 26]
+    }
+  },
+  {
+    "id": "bsg-w02-q09",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "basic",
+    "question": "256 bitlik anahtar kullanan AES-256’da kaç tur uygulanır?",
+    "choices": ["10", "12", "16", "14", "8"],
+    "correctIndex": 3,
+    "explanation": "AES’te 128, 192 ve 256 bit anahtarlar için sırasıyla 10, 12 ve 14 tur uygulanır; blok boyutu her durumda 128 bittir.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [27, 28, 29, 30, 31, 32, 33]
+    }
+  },
+  {
+    "id": "bsg-w02-q10",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "advanced",
+    "question": "AES ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "choices": [
+      "Son turda MixColumns adımı uygulanmaz",
+      "Blok boyutu anahtara göre 128, 192 veya 256 bit olur",
+      "ShiftRows her sütunu sabit bir matrisle çarpar",
+      "AES-128 anahtar genişletmesi toplam 11 sözcük üretir",
+      "Çözmede AddRoundKey için ayrı bir ters işlem gerekir"
+    ],
+    "correctIndex": 0,
+    "explanation": "Başlangıçta AddRoundKey yapılır, son turda MixColumns yoktur. Blok her zaman 128 bittir; AES-128 44 sözcük (11 tur anahtarı) üretir ve XOR kendi tersi olduğu için AddRoundKey değişmez.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [27, 28, 29, 30, 31, 32, 33]
+    },
+    "clarificationAr": "انتبه: 11 هو عدد مفاتيح الجولات، أما عدد الكلمات فهو 44."
+  },
+  {
+    "id": "bsg-w02-q11",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "basic",
+    "question": "ECB moduyla şifrelenmiş Tux görselinde penguenin hatlarının hâlâ seçilebilmesinin nedeni nedir?",
+    "choices": [
+      "AES algoritmasının ECB modunda pratikte kırılmış olması",
+      "Başlatma vektörünün (IV) gizli tutulmamış olması",
+      "Sayaç değerinin her blokta yeniden kullanılmış olması",
+      "Eş açık bloklar aynı anahtarla eş şifreli bloklara dönüşür",
+      "Padding işleminin hatalı biçimde uygulanmış olması"
+    ],
+    "correctIndex": 3,
+    "explanation": "ECB her bloğu bağımsız şifrelediği için tekrar eden içerik örüntü olarak görünür kalır; sorun AES’te değil kip seçimindedir. ECB’de IV kullanılmaz.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [33, 34, 35, 36, 37, 38, 39]
+    }
+  },
+  {
+    "id": "bsg-w02-q12",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "intermediate",
+    "question": "CTR (Counter) modu ile ilgili hangisi doğrudur?",
+    "choices": [
+      "Paralel işlenebilir ve padding istemez; ancak bütünlük sağlamaz",
+      "Her açık metin bloğu önce önceki şifreli blokla XOR’lanır",
+      "Aynı anahtar altında nonce/sayaç tekrarı güvenliği etkilemez",
+      "AES’ten doğrudan açık metin blokları geçirilerek şifrelenir",
+      "GHASH etiketiyle şifreli metindeki değişiklikleri yakalar"
+    ],
+    "correctIndex": 0,
+    "explanation": "CTR’de nonce‖sayaç AES’ten geçirilip açık metinle XOR’lanır; bit çevirme mümkündür, bu yüzden doğrulama sağlamaz. Önceki blokla zincirleme CBC’ye, GHASH ise GCM’e aittir.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [33, 34, 35, 36, 37, 38, 39]
+    }
+  },
+  {
+    "id": "bsg-w02-q13",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "intermediate",
+    "question": "Başlatma vektörü (IV) ve nonce hakkında aşağıdakilerden hangisi yanlıştır?",
+    "choices": [
+      "CBC’de IV taze ve öngörülemez olmalıdır",
+      "CTR’de aynı anahtar altında nonce/sayaç tekrarlanmamalıdır",
+      "GCM’de nonce tekrarı doğrulama yapısını da zayıflatabilir",
+      "Benzersizlik koşulları kipin belirtimine göre sağlanmalıdır",
+      "IV/nonce gizli tutulmazsa şifreleme kendiliğinden güvensizleşir"
+    ],
+    "correctIndex": 4,
+    "explanation": "IV ve nonce gizli olmak zorunda değildir; kritik olan kipin gerektirdiği tazelik/benzersizlik koşullarıdır. Diğer ifadeler kaynaktaki kurallarla uyumludur.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [33, 34, 35, 36, 37, 38, 39]
+    }
+  },
+  {
+    "id": "bsg-w02-q14",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "intermediate",
+    "question": "256 bit çıktı veren bir özet fonksiyonunda çakışma araması yaklaşık kaç denemede başarı şansına ulaşır?",
+    "choices": ["2^256", "2^128", "2^64", "2^255", "2^32"],
+    "correctIndex": 1,
+    "explanation": "Doğum günü sınırına göre n bitlik özet için çakışma araması yaklaşık 2^(n/2) denemedir; SHA-256’nın çakışma güvenliği bu yüzden yaklaşık 128 bittir.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [40, 41, 42, 43, 44, 45]
+    }
+  },
+  {
+    "id": "bsg-w02-q15",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "basic",
+    "question": "Belirli bir girdi verildiğinde, onunla aynı özeti üreten farklı bir girdi bulmanın zor olması hangi özelliktir?",
+    "choices": [
+      "Ön görüntü direnci",
+      "Çakışma direnci",
+      "İkinci ön görüntü direnci",
+      "Çığ etkisi",
+      "Uzunluk uzatma direnci"
+    ],
+    "correctIndex": 2,
+    "explanation": "İkinci ön görüntü direncinde girdi önceden verilidir. Çakışma direnci ise herhangi iki farklı girdinin aynı özeti vermesini bulmanın zorluğudur; ön görüntü direnci verilen özetten girdi bulmayla ilgilidir.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [40, 41, 42, 43, 44, 45]
+    },
+    "clarificationAr": "الفرق: في المقاومة الثانية يكون المُدخل الأول معطى، وفي مقاومة التصادم يختار المهاجم المُدخلين بحرية."
+  },
+  {
+    "id": "bsg-w02-q16",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "intermediate",
+    "question": "MAC’in dijital imza gibi inkâr edilemezlik sağlamamasının nedeni nedir?",
+    "choices": [
+      "MAC yalnızca şifreli metin üzerinde hesaplanabilir",
+      "MAC açık anahtarla doğrulandığından herkes etiket üretebilir",
+      "Ortak anahtarı bilen her iki taraf da geçerli etiket üretebilir",
+      "MAC hiçbir gizli anahtar kullanmayan bir özet fonksiyonudur",
+      "MAC etiketi her mesajda rastgele değiştiği için doğrulanamaz"
+    ],
+    "correctIndex": 2,
+    "explanation": "MAC gizli ve paylaşılan anahtarla üretilir; anahtarı bilen iki taraftan hangisinin etiketi ürettiği ayırt edilemez. Bu yüzden bütünlük ve köken doğrulaması verir, inkâr edilemezlik vermez.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [46, 47]
+    }
+  },
+  {
+    "id": "bsg-w02-q17",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "advanced",
+    "question": "HMAC’in naif `H(secret ‖ message)` yapısına göre temel üstünlüğü nedir?",
+    "choices": [
+      "Mesajı ayrıca şifreleyerek gizlilik de sağlar",
+      "Anahtarlı iç/dış karma yapısıyla uzunluk uzatmayı önler",
+      "Anahtar gerektirmediği için daha hızlı çalışır",
+      "Dijital imza gibi inkâr edilemezlik de sağlar",
+      "SHA-3 sünger yapısının kullanılmasını zorunlu kılar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Merkle–Damgård özetlerinde naif yapı devam ettirilebilir durumu açığa çıkarır; saldırgan gizli öneki bilmeden genişletilmiş geçerli etiket hesaplayabilir. HMAC’in iç/dış anahtarlı karması bunu önler.",
+    "source": {
+      "id": "bsg-w02-teori-1-43-89",
+      "slides": [46, 47]
+    }
+  },
+  {
+    "id": "bsg-w02-q18",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "basic",
+    "question": "Encrypt-then-MAC (EtM) kullanan bir alıcı gelen mesajı hangi sırayla işlemelidir?",
+    "choices": [
+      "Önce çözer, sonra açık metnin MAC’ini doğrular",
+      "Önce padding’i kontrol eder, sonra etiketi doğrular",
+      "Etiketi yalnızca çözme başarısız olursa kontrol eder",
+      "Önce etiketi doğrular, geçersizse çözmeden reddeder",
+      "Çözme ile etiket doğrulamasını paralel olarak başlatır"
+    ],
+    "correctIndex": 3,
+    "explanation": "EtM’de MAC şifreli metin üzerinde hesaplanır; alıcı değiştirilmiş veriyi çözme işlemine sokmadan reddeder. Bu, padding oracle gibi çözme davranışından sızan bilgi riskini azaltır.",
+    "source": {
+      "id": "bsg-w02-teori-1-90-142",
+      "slides": [1]
+    }
+  },
+  {
+    "id": "bsg-w02-q19",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "basic",
+    "question": "Parola saklamada kullanılan salt (tuz) ile ilgili hangisi doğrudur?",
+    "choices": [
+      "Veri tabanından ayrı tutulan, tüm kullanıcılar için ortak bir sırdır",
+      "Her parola tahmininin hesaplama maliyetini doğrudan artırır",
+      "Tüm kullanıcılar için aynı olursa daha etkili koruma sağlar",
+      "Gizli tutulmadığı takdirde hiçbir koruma sağlamaz",
+      "Her parolaya özgü, gizli olmayan ve özetle birlikte saklanan değerdir"
+    ],
+    "correctIndex": 4,
+    "explanation": "Salt benzersiz ve rastgeledir, gizli değildir; aynı parolalara farklı özet verip gökkuşağı tablolarını etkisiz kılar ama tahmin başına maliyeti artırmaz. Veri tabanından ayrı tutulan ortak sır pepper’dır.",
+    "source": {
+      "id": "bsg-w02-teori-1-90-142",
+      "slides": [1, 2, 3]
+    }
+  },
+  {
+    "id": "bsg-w02-q20",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "intermediate",
+    "question": "scrypt ve Argon2’yi PBKDF2’den ayıran temel özellik hangisidir?",
+    "choices": [
+      "Salt kullanımını gereksiz hâle getirmeleri",
+      "Bellek maliyetiyle GPU/ASIC paralelliğini pahalılaştırmaları",
+      "Yalnızca yinelemeli HMAC ile CPU maliyeti oluşturmaları",
+      "72 baytlık bir parola girdi sınırına sahip olmaları",
+      "Dosya özetleri için olabildiğince hızlı tasarlanmaları"
+    ],
+    "correctIndex": 1,
+    "explanation": "PBKDF2 ağırlıklı olarak CPU maliyeti oluşturur; scrypt ve Argon2 bellek maliyeti ekleyerek paralel donanım saldırılarını pahalılaştırır. 72 bayt sınırı bcrypt’e aittir.",
+    "source": {
+      "id": "bsg-w02-teori-1-90-142",
+      "slides": [1, 2, 3]
+    }
+  },
+  {
+    "id": "bsg-w02-q21",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "basic",
+    "question": "Python’da kriptografik bir oturum token’ı üretmek için hangisi uygundur?",
+    "choices": [
+      "`random` modülü",
+      "Zaman damgasından türetilen değer",
+      "İşlem kimliği (PID)",
+      "`secrets` modülü",
+      "Sayaçtan türetilen değer"
+    ],
+    "correctIndex": 3,
+    "explanation": "Güvenlik amaçlı değerler için platformun CSPRNG’si (`secrets` / `os.urandom`) kullanılır. `random` (Mersenne Twister) simülasyon içindir; zaman, PID veya sayaçtan kendi “rastgele” değerinizi üretmeyin.",
+    "source": {
+      "id": "bsg-w02-teori-1-90-142",
+      "slides": [4, 5]
+    }
+  },
+  {
+    "id": "bsg-w02-q22",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "intermediate",
+    "question": "Grover algoritmasının simetrik şifrelemeye etkisine karşı temel yanıt hangisidir?",
+    "choices": [
+      "Anahtar boyunu artırmak; AES-256 yaklaşık AES-128 klasik payı verir",
+      "Simetrik şifrelemeyi bırakıp RSA tabanlı şifrelemeye geçmek",
+      "AES-256’nın bugün kırıldığını kabul edip kullanımdan kaldırmak",
+      "Anahtar boyunu yarıya indirip tur sayısını iki katına çıkarmak",
+      "Grover’ın yalnızca ECC’yi etkilediğini kabul edip önlem almamak"
+    ],
+    "correctIndex": 0,
+    "explanation": "Grover anahtar aramasını yaklaşık karekök hızlandırır (2^128 → 2^64); anahtarı uzatmak güvenlik payını geri kazandırır. RSA/DH/ECC’yi tehdit eden Shor’dur ve orada anahtar uzatmak yetmez.",
+    "source": {
+      "id": "bsg-w02-teori-1-90-142",
+      "slides": [6]
+    }
+  },
+  {
+    "id": "bsg-w02-q23",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "advanced",
+    "question": "“Şimdi topla, sonra çöz” (harvest now, decrypt later) tehdidi için hangisi doğrudur?",
+    "choices": [
+      "Uzun ömürlü sırlar için post-kuantum hazırlığı bugünden anlamlı kılar",
+      "Bugünkü kuantum cihazlarının RSA-2048’i kırabildiğini gösterir",
+      "Yalnızca simetrik şifrelemeyi hedefler ve anahtar uzatmayla çözülür",
+      "Mevcut tüm şifrelemenin bugün kırılmış olduğu anlamına gelir",
+      "Büyük kuantum donanımı varsayımından bağımsız bir tehdittir"
+    ],
+    "correctIndex": 0,
+    "explanation": "Saldırgan şifreli trafiği bugün toplayıp gelecekte yeterli donanım çıkarsa çözmeye çalışabilir; gizlilik süresi geçiş takviminden uzunsa hazırlık şimdi gerekir. Tehdit büyük ve hataya dayanıklı kuantum donanım varsayımına bağlıdır.",
+    "source": {
+      "id": "bsg-w02-teori-1-90-142",
+      "slides": [6]
+    }
+  },
+  {
+    "id": "bsg-w02-q24",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "advanced",
+    "question": "CBC modunda iletim sırasında Cᵢ bloğunun tek bir biti bozulursa çözme sonucunda ne olur?",
+    "choices": [
+      "Yalnızca Pᵢ’de aynı konumdaki tek bit çevrilir",
+      "Pᵢ’den sonraki tüm açık metin blokları bütünüyle bozulur",
+      "Pᵢ bütünüyle bozulur, Pᵢ₊₁’de ise aynı konumdaki bit çevrilir",
+      "Pᵢ etkilenmez, yalnızca Pᵢ₊₁ bütünüyle bozulur",
+      "CBC hatayı kendisi yakalar ve mesajı otomatik reddeder"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pᵢ = Dₖ(Cᵢ) ⊕ Cᵢ₋₁ olduğundan bozuk Cᵢ AES ters dönüşümüyle Pᵢ’yi tümüyle bozar; Cᵢ ise Pᵢ₊₁ hesabında yalnızca XOR’landığı için orada aynı bit çevrilir. CBC bütünlük sağlamaz, MAC gerekir.",
+    "source": {
+      "id": "bsg-w02-teori-1-90-142",
+      "slides": [6, 7, 8, 9, 10, 11]
+    },
+    "clarificationAr": "Cᵢ يدخل فك التشفير في كتلته فيُفسدها كلها، ويدخل XOR فقط في الكتلة التالية فيقلب البت المقابل."
+  },
+  {
+    "id": "bsg-w02-q25",
+    "courseId": "information-systems-security",
+    "topicId": "week-02",
+    "difficulty": "intermediate",
+    "question": "İki mesaj aynı one-time pad anahtarı K ile şifrelenirse (C₁ = M₁⊕K, C₂ = M₂⊕K), C₁⊕C₂ neye eşit olur?",
+    "choices": ["K", "M₁⊕M₂⊕K", "C₁⊕K", "0", "M₁⊕M₂"],
+    "correctIndex": 4,
+    "explanation": "C₁⊕C₂ = (M₁⊕K)⊕(M₂⊕K) = M₁⊕M₂; anahtar birbirini götürür ve açık metinler arasındaki ilişki açığa çıkar. Bu yüzden OTP anahtarı yalnızca bir kez kullanılır.",
+    "source": {
+      "id": "bsg-w02-teori-1-90-142",
+      "slides": [6, 7, 8, 9, 10, 11]
+    }
+  }
+]

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type RefObject } from "react";
 import type { Locale } from "@/lib/i18n";
 import type { PublishedQuizBank } from "@/lib/quiz/audit";
@@ -19,6 +20,9 @@ export function SourceNote({
   const t = quizMessages[locale];
   const source = bank.sources.find(({ id }) => id === question.source.id)!;
   const references = bank.referencesByQuestion[question.id];
+  // Security questions were written from the StudyMAXIN lessons, which cite
+  // physical pages of the private theory notes rather than slides.
+  const notesPages = bank.courseId === "information-systems-security";
   return (
     <details className="quiz-source">
       <summary>
@@ -26,17 +30,21 @@ export function SourceNote({
         {question.clarificationAr && locale === "ar" ? ` · ${t.arabic}` : ""}
       </summary>
       <p>
-        {references
-          ? t.sourceContext
-          : source.kind === "original-slides"
-            ? t.original
-            : source.kind === "textbook-excerpt"
-              ? locale === "tr"
-                ? "Kitap değerlendirme soruları"
-                : "أسئلة التقييم في الكتاب"
-              : t.notes}{" "}
+        {notesPages
+          ? locale === "tr"
+            ? "StudyMAXIN dersi · teori ders notları"
+            : "درس StudyMAXIN · مذكرات المادة النظرية"
+          : references
+            ? t.sourceContext
+            : source.kind === "original-slides"
+              ? t.original
+              : source.kind === "textbook-excerpt"
+                ? locale === "tr"
+                  ? "Kitap değerlendirme soruları"
+                  : "أسئلة التقييم في الكتاب"
+                : t.notes}{" "}
         · <bdi lang="tr">{source.title}</bdi> ·{" "}
-        {source.kind === "textbook-excerpt"
+        {source.kind === "textbook-excerpt" || notesPages
           ? locale === "tr"
             ? "sayfa"
             : "صفحة"
@@ -48,6 +56,21 @@ export function SourceNote({
           {references.map((reference) => {
             const url = new URL(reference);
             const name = url.pathname.split("/").filter(Boolean).at(-1);
+            if (notesPages) {
+              const lesson = url.pathname.replace(
+                /^\/(tr|ar)\//,
+                `/${locale}/`,
+              );
+              return (
+                <li key={reference}>
+                  <Link href={lesson}>
+                    {locale === "tr"
+                      ? "Konunun dersini aç"
+                      : "افتح درس الموضوع"}
+                  </Link>
+                </li>
+              );
+            }
             return (
               <li key={reference}>
                 <a href={reference} dir="ltr">

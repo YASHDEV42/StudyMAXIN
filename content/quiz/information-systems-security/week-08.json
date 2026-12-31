@@ -1,0 +1,500 @@
+[
+  {
+    "id": "bsg-w08-q01",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "basic",
+    "question": "Kullanıcı modunda çalışan bir uygulama diske yazmak istediğinde ne olur?",
+    "choices": [
+      "Disk denetleyicisine kullanıcı modundan doğrudan kendisi yazar",
+      "Sistem çağrısıyla çekirdekten ister; çekirdek yetkiyi denetler",
+      "Sistem çağrısı süresince uygulamaya tam çekirdek yetkisi verilir",
+      "MMU isteği çekirdeğe uğramadan doğrudan diske iletir",
+      "Uygulama Halka 0’a geçip kendi kodunu orada çalıştırır"
+    ],
+    "correctIndex": 1,
+    "explanation": "Uygulama doğrudan diske yazamaz; `write` gibi bir sistem çağrısıyla çekirdekten ister. Bu geçiş uygulamaya çekirdek gücü vermez, çekirdeğe sınırları belirli bir istek iletir.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [15, 16, 17, 18, 19]
+    }
+  },
+  {
+    "id": "bsg-w08-q02",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "advanced",
+    "question": "Meltdown ve Spectre ile ilgili hangisi doğrudur?",
+    "choices": [
+      "İkisi aynı saldırıdır ve KPTI bu saldırıların ikisini de tamamen ortadan kaldırır",
+      "Spekülatif sonuçlar geri alındığından önbellek gibi yerlerde hiçbir iz ve sızıntı kalmaz",
+      "Meltdown yalnızca bir yazılım hatasıdır; işlemci tasarımıyla hiçbir ilgisi yoktur",
+      "Meltdown denetim öncesi geçici erişim izine, Spectre kurbanı yanlış yola sokmaya dayanır",
+      "Spectre yalnızca sanal makinelerde, Meltdown ise yalnızca Halka 3 kodunda çalışır"
+    ],
+    "correctIndex": 3,
+    "explanation": "Meltdown belirli işlemcilerde yetki denetimi öncesi geçici erişimden kalan izleri ölçer; Spectre kurban kodu yanlış yola yönlendirip o kodun erişebildiği veriyi sızdırır. KPTI özellikle Meltdown sınıfı için bir savunmadır; ikisi farklı ailelerdir.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [15, 16, 17, 18, 19]
+    },
+    "clarificationAr": "Meltdown يستغل الوصول المؤقت قبل فحص الصلاحية، أما Spectre فيخدع كود الضحية ليسلك مساراً خاطئاً؛ عائلتان مختلفتان."
+  },
+  {
+    "id": "bsg-w08-q03",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "basic",
+    "question": "Bellek güvenli diller hakkında hangisi doğrudur?",
+    "choices": [
+      "Bellek hatalarını azaltır ama mantık veya enjeksiyon açıklarını çözmez",
+      "Rust ile yazılmış bir uygulamada hiçbir güvenlik açığı oluşamaz",
+      "Java ve Python bellek güvenliğini derlemede sahiplik kurallarıyla sağlar",
+      "Güvenli dildeki `unsafe` sınırları hiçbir ek dikkat gerektirmez",
+      "Kaynaktaki yaklaşık %70 oranı tüm yazılımlar için evrensel bir sabittir"
+    ],
+    "correctIndex": 0,
+    "explanation": "Güvenli diller bellek hata sınıfını azaltır ama uygulama mantığı, kimlik doğrulama veya enjeksiyon açıklarını çözmez. Sahiplik/ödünç alma Rust’a aittir; Java/Python çalışma zamanı denetimi ve GC kullanır.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [20, 21, 22]
+    }
+  },
+  {
+    "id": "bsg-w08-q04",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "intermediate",
+    "question": "x86‑64’te çerçeve işaretçisi kullanan geleneksel düzende, yığın kanaryası yokken yerel bir tampon taşırılıyor. Yazma sırasıyla hangi alanlara ulaşır?",
+    "choices": [
+      "Önce kayıtlı dönüş adresine, sonra kayıtlı RBP’ye",
+      "Önce öbekteki komşu nesneye, sonra yığına",
+      "Önce kod bölümüne, sonra veri/BSS bölümüne",
+      "Yalnızca daha düşük adreslerdeki yerel değişkenlere",
+      "Önce kayıtlı RBP’ye, sonra kayıtlı dönüş adresine"
+    ],
+    "correctIndex": 4,
+    "explanation": "Yığın düşük adreslere büyür, tampona yazma ise yüksek adreslere ilerler; bu yüzden taşma önce kayıtlı EBP/RBP’ye, sonra dönüş adresine ulaşır. Kanarya etkin olsaydı bunlardan önce o bozulurdu.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [20, 21, 22]
+    }
+  },
+  {
+    "id": "bsg-w08-q05",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "basic",
+    "question": "Yığın taşmasının (stack buffer overflow) kök nedeni nedir?",
+    "choices": [
+      "Serbest bırakılmış bir nesneye eski işaretçiyle yeniden erişmek",
+      "Dış girdiyi biçim dizgesi olarak yorumlamak",
+      "Yerel tampona kapasitesinden uzun veriyi denetimsiz yazmak",
+      "Aynı bellek tahsisini iki kez serbest bırakmak",
+      "Bildirilen uzunluğu denetlemeden sınır dışı okumak"
+    ],
+    "correctIndex": 2,
+    "explanation": "Yığın taşması, yerel tampon kapasitesinden uzun verinin (ör. `strcpy` ile) sınır kontrolü olmadan yazılmasıdır. Diğer seçenekler sırasıyla use‑after‑free, format string, double‑free ve Heartbleed tipi sınır dışı okumadır.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [23, 24, 25, 26, 27, 28, 29]
+    }
+  },
+  {
+    "id": "bsg-w08-q06",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "intermediate",
+    "question": "Yerel testte `AAAA...` girdisi bir C programını çökertiyor. Hangi çıkarım doğrudur?",
+    "choices": [
+      "Çökme, uzaktan kod yürütülebileceğini her koşulda kesin olarak kanıtlar",
+      "Çökme olduysa kanarya ve NX korumalarının devre dışı olduğu kesindir",
+      "Çökme tek başına kod yürütme kanıtı değildir; istismar koşullara bağlıdır",
+      "Çökme yalnızca donanım arızasının belirtisidir, yazılım kusuru değildir",
+      "Çökmeyen diğer girdiler programın tamamen güvenli olduğunu kanıtlar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bir çökme hizmet reddi veya veri bozulması da olabilir; istismar edilebilirlik kontrol edilebilirliğe ve savunmalara bağlıdır. Bu yüzden çökme tek başına uzaktan kod yürütme kanıtı sayılmaz.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [23, 24, 25, 26, 27, 28, 29]
+    }
+  },
+  {
+    "id": "bsg-w08-q07",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "basic",
+    "question": "`printf(user_input)` kullanımı hangi bellek kusuruna yol açar?",
+    "choices": [
+      "Use-after-free",
+      "Double-free",
+      "Tamsayı (integer) taşması",
+      "Off-by-one",
+      "Format string açığı"
+    ],
+    "correctIndex": 4,
+    "explanation": "Dış girdi biçim dizgesi olarak yorumlandığı için format string açığı oluşur. Düzeltme, girdiyi veri olarak geçirmektir: `printf(\"%s\", user_input)`.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [30, 31, 32, 33]
+    }
+  },
+  {
+    "id": "bsg-w08-q08",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "intermediate",
+    "question": "Heartbleed (CVE-2014-0160) hangi tür kusura örnektir?",
+    "choices": [
+      "TLS heartbeat’te uzaktan kod yürüten bir yığın taşması",
+      "Uzunluk alanı denetlenmediği için sınır dışı bellek okuma",
+      "Serbest bırakılan oturum nesnesinin yeniden kullanılması",
+      "Kullanıcı girdisinin biçim dizgesi olarak işlenmesi",
+      "Derleyiciye gömülü, kendini yeniden üreten bir arka kapı"
+    ],
+    "correctIndex": 1,
+    "explanation": "Heartbleed’de bildirilen uzunluğun gerçekten gelen veriyle desteklendiği denetlenmedi ve bellek sınır dışı okundu. Saldırgan kod yürütmeden oturum verisi veya anahtar materyalini açığa çıkarabiliyordu.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [30, 31, 32, 33]
+    }
+  },
+  {
+    "id": "bsg-w08-q09",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "advanced",
+    "question": "Format string açığında `%n` belirtecini özellikle tehlikeli yapan nedir?",
+    "choices": [
+      "Yazdırılan bayt sayısını bir adrese yazar; keyfi yazmaya dönüşebilir",
+      "Yığındaki ve yazmaçlardaki değerleri onaltılık olarak sızdırır",
+      "Sıradaki değeri bir adres sayıp oradan dizge okuyarak sızıntı yapar",
+      "Yalnızca satır sonu ekler; doğrudan bir güvenlik etkisi yoktur",
+      "Tamponu NUL ile sonlandırarak taşmayı otomatik olarak önler"
+    ],
+    "correctIndex": 0,
+    "explanation": "`%n` o ana kadar yazdırılan bayt sayısını argümanın gösterdiği adrese yazar; genişlik ve hedef ayarlanarak keyfi bellek yazmasına dönüşebilir. Sızıntı `%x`/`%p`, adresten okuma ise `%s` ile olur.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [30, 31, 32, 33]
+    },
+    "clarificationAr": "%x و%p تسرّب القيم، %s تقرأ من عنوان، أما %n فتكتب في الذاكرة، ولهذا هي الأخطر."
+  },
+  {
+    "id": "bsg-w08-q10",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "basic",
+    "question": "DEP/NX’in doğrudan hedeflediği saldırı adımı hangisidir?",
+    "choices": [
+      "ROP ile mevcut kod parçalarının yeniden kullanılması",
+      "Bellek bölgelerinin adreslerinin önceden tahmin edilmesi",
+      "GOT bağlama tablosunun saldırgan tarafından üzerine yazılması",
+      "Yazılabilir veri sayfalarındaki baytların doğrudan yürütülmesi",
+      "Testlerde saptanmamış bellek hatalarının üretime çıkması"
+    ],
+    "correctIndex": 3,
+    "explanation": "DEP/NX veri sayfalarının yürütülmesini sınırlar; ROP gibi kod yeniden kullanımını tek başına ortadan kaldırmaz. Adres tahmini ASLR’nin, GOT koruması RELRO’nun konusudur.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [34, 35, 36, 37, 38, 39, 40]
+    }
+  },
+  {
+    "id": "bsg-w08-q11",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "advanced",
+    "question": "Tam RELRO (`-z relro -z now`) kısmi RELRO’dan nasıl ayrılır?",
+    "choices": [
+      "`.got.plt` bölümünü tembel bağlama için yazılabilir bırakır",
+      "Her fonksiyona yığın kanaryası ekleyerek taşmayı saptar",
+      "Ana çalıştırılabilir dosyayı yeniden konumlandırılabilir yapar",
+      "Sembolleri yüklemede çözüp tüm GOT’u salt okunur yapar",
+      "Başlangıç süresini kısaltmak için sembol bağlamayı çalışma anına erteler"
+    ],
+    "correctIndex": 3,
+    "explanation": "Tam RELRO (BIND_NOW) tüm sembolleri yükleme anında çözer ve GOT’un tamamını salt okunur yapar; bedeli biraz daha uzun başlangıç süresidir. Kısmi RELRO’da `.got.plt` tembel bağlama için yazılabilir kalır.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [34, 35, 36, 37, 38, 39, 40]
+    },
+    "clarificationAr": "الجزئي: ‎.got.plt‎ يبقى قابلاً للكتابة. الكامل: حل كل الرموز عند التحميل وجعل GOT كله للقراءة فقط."
+  },
+  {
+    "id": "bsg-w08-q12",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "intermediate",
+    "question": "CFI (Control-Flow Integrity) korumasının amacı nedir?",
+    "choices": [
+      "Dolaylı dallanma hedeflerini izinli kümeyle sınırlamak",
+      "Veri sayfalarında kod yürütülmesini engellemek",
+      "Adres alanı bölgelerini her çalıştırmada rastgeleleştirmek",
+      "ELF bağlama tablolarını salt okunur hale getirmek",
+      "Bellek hatalarını test sırasında sanitizer ile saptamak"
+    ],
+    "correctIndex": 0,
+    "explanation": "CFI dolaylı kontrol akışı hedeflerini izin verilen kümeyle sınırlar; pratik kapsamı derleyiciye ve politikaya bağlıdır. Diğer seçenekler sırasıyla NX, ASLR, RELRO ve ASan/UBSan’ın işlevleridir.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [34, 35, 36, 37, 38, 39, 40]
+    }
+  },
+  {
+    "id": "bsg-w08-q13",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "basic",
+    "question": "Bir kullanıcının, aynı yetki düzeyindeki başka bir kullanıcının hesabına erişim kazanması hangi tür ayrıcalık yükseltmedir?",
+    "choices": [
+      "Dikey ayrıcalık yükseltme",
+      "Confused deputy",
+      "TOCTOU yarışı",
+      "Çekirdek ayrıcalık yükseltmesi",
+      "Yatay ayrıcalık yükseltme"
+    ],
+    "correctIndex": 4,
+    "explanation": "Yatay yükseltme aynı düzeyde başka bir kullanıcının yetkisine geçiştir; dikey yükseltme ise daha güçlü bir role (ör. root) geçiştir.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [41, 42, 43, 44, 45, 46]
+    }
+  },
+  {
+    "id": "bsg-w08-q14",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "basic",
+    "question": "Linux’ta `rwxr-xr-x` izninin sekizlik (oktal) gösterimi nedir?",
+    "choices": ["644", "775", "755", "751", "777"],
+    "correctIndex": 2,
+    "explanation": "r=4, w=2, x=1 olduğundan sahip rwx=7, grup r‑x=5, diğerleri r‑x=5; yani 755.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [41, 42, 43, 44, 45, 46]
+    }
+  },
+  {
+    "id": "bsg-w08-q15",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "intermediate",
+    "question": "Ayrıcalıklı bir program önce bir dosyanın kullanıcıya ait olduğunu kontrol ediyor, ardından dosyayı açıp yazıyor. Saldırgan bu iki adım arasında dosyayı başka bir dosyayla değiştiriyor. Bu hangi kusurdur?",
+    "choices": [
+      "Format string açığı",
+      "TOCTOU yarış koşulu",
+      "Yatay ayrıcalık yükseltme",
+      "Double-free hatası",
+      "Off-by-one hatası"
+    ],
+    "correctIndex": 1,
+    "explanation": "TOCTOU’da kontrol ile kullanım arasında nesne değişir. Savunma, kontrol ve kullanım işlemlerini güvenli/atomik yapmaktır.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [41, 42, 43, 44, 45, 46]
+    }
+  },
+  {
+    "id": "bsg-w08-q16",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "intermediate",
+    "question": "Linux’ta namespaces ile cgroups arasındaki fark nedir?",
+    "choices": [
+      "Namespaces görünümü ayırır; cgroups CPU/bellek gibi kaynakları sınırlar",
+      "Namespaces sistem çağrılarını filtreler; cgroups dosya izinlerini belirler",
+      "İkisi aynı işlevi görür; yalnızca farklı çekirdek sürümlerindeki adlarıdır",
+      "cgroups ayrı konuk çekirdeği çalıştırır; namespaces MAC politikası uygular",
+      "Namespaces yalnızca ağı, cgroups yalnızca süreç kimliklerini ayırır"
+    ],
+    "correctIndex": 0,
+    "explanation": "Namespaces PID, mount, network, user gibi görünümleri ayırır; cgroups CPU, bellek ve süreç sayısı gibi kaynakları gruplar ve sınırlar. Sistem çağrısı filtresi seccomp’tur.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [47, 48, 49, 50, 51]
+    }
+  },
+  {
+    "id": "bsg-w08-q17",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "intermediate",
+    "question": "Sandbox ve süreç yalıtımı hakkında aşağıdakilerden hangisi yanlıştır?",
+    "choices": [
+      "Konteynerler ana makinenin çekirdeğini paylaşır",
+      "seccomp sistem çağrısı filtresidir, tek başına dosya erişim kontrolü değildir",
+      "SELinux/AppArmor klasik izinlere ek bir MAC politika katmanı koyar",
+      "Gereksiz `CAP_SYS_ADMIN` konteyner yalıtımını zayıflatabilir",
+      "Sandbox süreçteki kusuru düzelterek istismarı imkânsız kılar"
+    ],
+    "correctIndex": 4,
+    "explanation": "Sandbox süreçteki kusuru düzeltmez; ele geçirilme sonrası hasarı ve erişimi sınırlar. Diğer ifadeler derste doğrudan geçer.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [47, 48, 49, 50, 51]
+    }
+  },
+  {
+    "id": "bsg-w08-q18",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "basic",
+    "question": "Secure Boot ile measured boot (ölçümlü önyükleme) arasındaki fark nedir?",
+    "choices": [
+      "Measured boot imzasız bileşeni engeller; Secure Boot ise yalnızca ölçüm kaydı tutar",
+      "İkisi aynı mekanizmadır; yalnızca üreticiye göre adı değişir",
+      "Measured boot disk şifrelemesidir; Secure Boot ağ kimlik doğrulamasıdır",
+      "Secure Boot yetkisiz bileşeni durdurmayı, measured boot ölçüp PCR’ye yazmayı hedefler",
+      "Secure Boot yan kanalları engeller; measured boot güvenlik yamalarını otomatik uygular"
+    ],
+    "correctIndex": 3,
+    "explanation": "Secure Boot imza/politika ile yetkisiz bileşenin çalışmasını önlemeye çalışır; measured boot bileşen özetlerini TPM PCR’lerine kaydederek durum kanıtı sağlar. Ölçmek engellemek değildir; ikisi tamamlayıcıdır.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [52, 53]
+    }
+  },
+  {
+    "id": "bsg-w08-q19",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "intermediate",
+    "question": "TPM’de bir PCR kaydına yeni bir ölçüm nasıl eklenir?",
+    "choices": [
+      "Yeni ölçüm, eski PCR değerinin üzerine doğrudan yazılarak eklenir",
+      "`PCR_yeni = PCR_eski + ölçüm` şeklinde toplanır",
+      "`PCR_yeni = H(PCR_eski || ölçüm)` şeklinde genişletilir",
+      "Ölçüm yalnızca olay günlüğüne yazılır, PCR değişmez",
+      "PCR her ölçümde sıfırlanıp yalnızca son ölçümü tutar"
+    ],
+    "correctIndex": 2,
+    "explanation": "PCR genişletmede önceki değer ile bileşen özeti birleştirilip özetlenir: `PCR_yeni = H(PCR_eski || ölçüm)`. Bu yüzden herhangi bir ölçüm değişirse PCR durumu da değişir.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [52, 53]
+    }
+  },
+  {
+    "id": "bsg-w08-q20",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "advanced",
+    "question": "Disk anahtarı TPM’e mühürlenmiş (BitLocker) bir dizüstünde bootloader değiştiriliyor ve PCR değerleri artık beklenen durumla eşleşmiyor. Beklenen davranış nedir?",
+    "choices": [
+      "TPM değişikliği fark etmez ve disk normal şekilde açılır",
+      "TPM anahtarı serbest bırakmaz ve sistem kurtarma anahtarı ister",
+      "PCR değeri değişen bileşeni doğrudan adlandırıp onu otomatik siler",
+      "Disk şifreleme anahtarı kalıcı olarak silinir ve veri kurtarılamaz",
+      "Disk anahtarı doğrulama için ağ üzerinden üreticiye gönderilir"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mühürlemede anahtar yalnızca PCR değerleri beklenen durumla eşleşince açılır; eşleşmezse BitLocker kurtarma anahtarı ister. PCR tek başına hangi bileşenin sorunlu olduğunu açıklamaz; bunun için olay günlüğü gerekir.",
+    "source": {
+      "id": "bsg-w08-teori-1-307-359",
+      "slides": [52, 53]
+    }
+  },
+  {
+    "id": "bsg-w08-q21",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "basic",
+    "question": "Kaynağa göre yama yönetimi döngüsü hangi adımlardan oluşur?",
+    "choices": [
+      "Yalnızca otomatik dağıtım; envanter ve test adımları gereksizdir",
+      "Önce dağıtım, ardından envanter; istisnalar hiçbir yerde kaydedilmez",
+      "Yalnızca en eski ve tarihsel olarak bilinen açıkların yamalanması",
+      "Yama uygulamak yerine yalnızca günlüklerin toplanıp izlenmesi",
+      "Envanter, önceliklendirme, test, dağıtım, doğrulama, istisna takibi"
+    ],
+    "correctIndex": 4,
+    "explanation": "Yama yönetimi varlık/sürüm envanteri, risk önceliklendirme, test, dağıtım, doğrulama ve istisna takibinden oluşur. Günlükler görünürlük sağlar ama tek başına önleme değildir.",
+    "source": {
+      "id": "bsg-w08-teori-1-360-397",
+      "slides": [1, 2, 3]
+    }
+  },
+  {
+    "id": "bsg-w08-q22",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "intermediate",
+    "question": "Uzaktan SSH ile yönetilen bir sunucuda `ufw default deny incoming` kuralı etkinleştirilecek. Kaynağa göre önce ne yapılmalıdır?",
+    "choices": [
+      "Sistemdeki tüm setuid dosyalarını kontrolsüz silmek",
+      "SSH servisini tamamen kapatmak",
+      "Yönetim erişimini ve kurtarma yolunu doğrulamak",
+      "Yerel denetim günlüklerini tamamen temizlemek",
+      "CIS önerilerinin hepsini test etmeden uygulamak"
+    ],
+    "correctIndex": 2,
+    "explanation": "Uzaktan yönetilen sunucuda firewall kuralını uygulamadan önce erişim yolunu ve kurtarma konsolunu doğrulamak gerekir; aksi halde yönetim erişimi kesilebilir.",
+    "source": {
+      "id": "bsg-w08-teori-1-360-397",
+      "slides": [1, 2, 3]
+    }
+  },
+  {
+    "id": "bsg-w08-q23",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "basic",
+    "question": "Thompson’ın “Trusting Trust” düşünce deneyinin ana dersi nedir?",
+    "choices": [
+      "Açık kaynak kodu denetlendiyse dağıtılan ikili de doğrulanmış sayılır",
+      "Kaynak incelemesi, build zinciri ve ikili doğrulamasının yerine geçmez",
+      "Her derleyicinin gizli bir arka kapı taşıdığı kanıtlanmıştır",
+      "Yalnızca linker güvenilirse derleyiciye güvenmek gerekmez",
+      "İmzalı bir artifact imzalayanın güvenilirliğini de kanıtlar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Değiştirilmiş bir derleyici temiz görünen kaynaktan arka kapılı ikili üretebilir; bu yüzden kaynak incelemesi build zinciri ve ikili doğrulamasının yerine geçmez. Deney her derleyicinin böyle olduğu iddiası değildir.",
+    "source": {
+      "id": "bsg-w08-teori-1-360-397",
+      "slides": [4, 5, 6]
+    }
+  },
+  {
+    "id": "bsg-w08-q24",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "advanced",
+    "question": "XZ Utils (CVE-2024-3094) vakası hakkında hangisi doğrudur?",
+    "choices": [
+      "Tetikleyici yalnızca release tarball’daydı; Git kaynağını incelemek yetmezdi",
+      "Thompson’ın kendini yeniden üreten derleyici tekniğinin birebir aynı uygulamasıdır",
+      "Arka kapı doğrudan OpenSSH projesinin Git deposundaki koda eklenmişti",
+      "Açık, otomatik bir reproducible build denetimi sırasında ortaya çıkarıldı",
+      "SolarWinds vakasıyla aynı build sunucusu ele geçirme mekanizmasıdır"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tetikleyici yalnızca yayımlanan sürüm arşivlerinde, yük ise Git’teki ikili test dosyalarında gizliydi; bu yüzden yalnızca Git kaynağını incelemek tetikleyiciyi göstermiyordu. Açık, Andres Freund’un sshd yavaşlığını incelemesiyle bulundu ve Thompson tekniğiyle özdeş değildir.",
+    "source": {
+      "id": "bsg-w08-teori-1-360-397",
+      "slides": [4, 5, 6]
+    },
+    "clarificationAr": "الدرس: مسار إنتاج الأرشيف المنشور والملف التنفيذي حدّ ثقة بحد ذاته، ولا يكفي فحص مستودع Git."
+  },
+  {
+    "id": "bsg-w08-q25",
+    "courseId": "information-systems-security",
+    "topicId": "week-08",
+    "difficulty": "intermediate",
+    "question": "Bir hizmetin yalnızca 443 portuna bağlanması gerekiyor. Bölümün karar mantığına göre en uygun yaklaşım hangisidir?",
+    "choices": [
+      "Programı setuid root yapıp tüm root yetkisiyle çalıştırmak",
+      "Hizmete geniş ve genel amaçlı `CAP_SYS_ADMIN` yetkisi vermek",
+      "Seccomp’u kapatıp konteyneri ayrıcalıklı modda çalıştırmak",
+      "Dar `CAP_NET_BIND_SERVICE` vermek veya bağlanınca yetkiyi bırakmak",
+      "Portu rastgele yüksek bir porta taşıyıp yalnızca ASLR korumasına güvenmek"
+    ],
+    "correctIndex": 3,
+    "explanation": "En az ayrıcalık gereği tüm root yerine yalnızca ayrıcalıklı porta bağlanma yetkisi veren `CAP_NET_BIND_SERVICE` ya da bağlandıktan sonra ayrıcalığı bırakma değerlendirilir. `CAP_SYS_ADMIN` geniş ve riskli bir yetkidir.",
+    "source": {
+      "id": "bsg-w08-teori-1-360-397",
+      "slides": [7, 8, 9, 10, 11]
+    }
+  }
+]
