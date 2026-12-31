@@ -5,6 +5,7 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import { QuizTrainer } from "@/components/quiz/trainer";
 import { isLocale } from "@/lib/i18n";
 import { getQuizBank } from "@/lib/quiz";
+import { courseQuizzes } from "@/lib/quiz/courses";
 import { quizMessages } from "@/lib/quiz/messages";
 import { routes } from "@/lib/routes";
 import "@/styles/quiz.css";
@@ -33,17 +34,15 @@ export default async function QuizPage({ params }: Props) {
               Study<em>MAXIN</em>
             </bdi>
           </Link>
-          <Link
-            className="quiz-docs"
-            href={`/${locale}/quiz/database-management/`}
-          >
-            {locale === "tr" ? "Veritabanı testi" : "اختبار قواعد البيانات"}
-          </Link>
-          <Link className="quiz-docs" href={`/${locale}/quiz/software-design/`}>
-            {locale === "tr"
-              ? "Yazılım Tasarımı testi"
-              : "اختبار تصميم البرمجيات"}
-          </Link>
+          {courseQuizzes.map(({ id, link }) => (
+            <Link
+              key={id}
+              className="quiz-docs"
+              href={`/${locale}/quiz/${id}/`}
+            >
+              {link[locale]}
+            </Link>
+          ))}
           <Link className="quiz-docs" href={routes.docs(locale)}>
             {quizMessages[locale].docs}
           </Link>

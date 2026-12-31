@@ -1,0 +1,506 @@
+[
+  {
+    "id": "bsg-w04-q01",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "basic",
+    "question": "Kullanıcı doğru parolayla giriş yaptıktan sonra sistemin, onun hangi kaynakta hangi işlemi yapabileceğine karar vermesine ne denir?",
+    "choices": [
+      "Kimlik doğrulama (authentication)",
+      "Yetkilendirme (authorization)",
+      "Tanımlama (identification)",
+      "Kimlik (identity) iddiası",
+      "Biyometrik tanımlama (1:N)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tanımlama hesabı seçer, kimlik doğrulama iddiayı kanıtla sınar; doğrulanmış öznenin kaynak ve işlem izni ise yetkilendirmedir. Doğru parola her kaynağa erişim hakkı vermez.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [13, 14, 15, 16]
+    }
+  },
+  {
+    "id": "bsg-w04-q02",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "intermediate",
+    "question": "Bir biyometrik sistemde benzerlik eşiği daha katı hâle getirilirse genellikle ne olur?",
+    "choices": [
+      "FAR ve FRR aynı anda birlikte azalır",
+      "FAR artar, buna karşılık FRR azalır",
+      "FAR ve FRR değişmez, yalnızca CER değeri değişir",
+      "FAR azalabilir, buna karşılık FRR artar",
+      "FRR azalır ve CER değeri sıfıra iner"
+    ],
+    "correctIndex": 3,
+    "explanation": "Katı eşik yetkisizin yanlış kabulünü (FAR) azaltırken gerçek kullanıcının reddedilmesini (FRR) artırabilir; eşik değiştikçe biri azalırken diğeri artar.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [13, 14, 15, 16]
+    },
+    "clarificationAr": "FAR = قبول شخص غير مخوَّل خطأً، FRR = رفض الشخص المخوَّل خطأً؛ تشديد العتبة يخفض الأول ويرفع الثاني."
+  },
+  {
+    "id": "bsg-w04-q03",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "basic",
+    "question": "Aşağıdaki kombinasyonlardan hangisi gerçekten iki farklı faktör sınıfı içerir?",
+    "choices": [
+      "PIN ve akıllı kartın kriptografik kanıtı",
+      "Parola ve güvenlik sorusunun cevabı",
+      "İki farklı hizmete ait birbirinden bağımsız iki ayrı parola",
+      "PIN ve ezberlenmiş bir kurtarma ifadesi",
+      "Parola ve annenin kızlık soyadı bilgisi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Akıllı kartın kriptografik kanıtı 'sahip olunan şey', PIN 'bilinen şey'dir. Parola, güvenlik sorusu veya ezber ifadenin hepsi aynı 'bilinen şey' sınıfındadır.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [13, 14, 15, 16]
+    }
+  },
+  {
+    "id": "bsg-w04-q04",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "intermediate",
+    "question": "Her karakteri 26 küçük harften gerçekten rastgele seçilen 16 karakterlik bir parolanın entropisi yaklaşık kaç bittir?",
+    "choices": [
+      "≈ 41,4 bit",
+      "≈ 37,6 bit",
+      "≈ 75,2 bit",
+      "≈ 416 bit",
+      "≈ 128 bit"
+    ],
+    "correctIndex": 2,
+    "explanation": "H = L × log₂(N) = 16 × log₂(26) ≈ 75,2 bit. 41,4 bit, 36 sembolden seçilen 8 karakterin entropisidir.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [17, 18, 19, 20, 21, 22]
+    }
+  },
+  {
+    "id": "bsg-w04-q05",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "intermediate",
+    "question": "Saldırgan birkaç yaygın parolayı binlerce farklı hesapta, her hesapta yalnızca bir-iki kez deniyor. Bu hangi saldırıdır?",
+    "choices": [
+      "Credential stuffing",
+      "Kaba kuvvet (brute force)",
+      "Tuş kaydedici (keylogger)",
+      "Gerçek zamanlı aracı (AiTM) oltalama",
+      "Password spraying"
+    ],
+    "correctIndex": 4,
+    "explanation": "Password spraying az sayıda yaygın parolayı çok sayıda hesaba dener ve tek hesapta art arda hatalı denemeden kaçınır. Credential stuffing ise başka sitede sızmış doğru kullanıcı adı/parola çiftlerini dener.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [17, 18, 19, 20, 21, 22]
+    }
+  },
+  {
+    "id": "bsg-w04-q06",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "intermediate",
+    "question": "Parola politikasıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "choices": [
+      "Daha önce sızmış olduğu bilinen parolalar kabul edilmemelidir",
+      "Parola yöneticilerine ve yapıştırmaya izin verilmelidir",
+      "Uzun parolalar desteklenmeli ve teşvik edilmelidir",
+      "Hız sınırlama çevrimiçi tahmin denemelerini azaltır",
+      "Sık değişim ve sembol şartı gerçek entropiyi garanti eder"
+    ],
+    "correctIndex": 4,
+    "explanation": "Biçimsel karmaşıklık kuralları ve sık değişim kullanıcıyı öngörülebilir kalıplara itebilir; gerçek entropiyi garanti etmez. Diğer ifadeler kaynakta önerilen politikalardır.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [17, 18, 19, 20, 21, 22]
+    }
+  },
+  {
+    "id": "bsg-w04-q07",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "basic",
+    "question": "TOTP'yi HOTP'den ayıran temel fark hangisidir?",
+    "choices": [
+      "TOTP sayaç yerine zaman adımı kullanır: T=⌊(UnixTime−T0)/X⌋",
+      "TOTP, HMAC yerine her kod için RSA imzası kullanır",
+      "TOTP paylaşılan gizli anahtar gerektirmeden kod üretir",
+      "TOTP kodu her girişte sunucu tarafından kullanıcıya SMS ile gönderilir",
+      "TOTP sayaç, HOTP ise zaman adımı kullanarak kod üretir"
+    ],
+    "correctIndex": 0,
+    "explanation": "HOTP (RFC 4226) paylaşılan anahtar ve artan sayacı HMAC'e verir; TOTP (RFC 6238) sayacın yerine zaman adımını (yaygın X=30 sn) kullanır. Son seçenek ikisinin rolünü ters çevirir.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [23, 24, 25]
+    }
+  },
+  {
+    "id": "bsg-w04-q08",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "basic",
+    "question": "Saldırgan doğru parolayı ele geçirmiş ve kullanıcıya art arda onay bildirimleri göndererek onu sonunda 'Onayla'ya basmaya zorluyor. Bu hangi risktir?",
+    "choices": [
+      "SIM swap",
+      "Session fixation",
+      "MFA yorgunluğu",
+      "Credential stuffing",
+      "Kerberos bilet hırsızlığı"
+    ],
+    "correctIndex": 2,
+    "explanation": "İsteği açıkça göstermeyen push onayları, sürekli bildirimle onay aldırmaya çalışan MFA yorgunluğu saldırısına açıktır. SIM swap ise SMS kodlarına yönelik bir risktir.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [23, 24, 25]
+    }
+  },
+  {
+    "id": "bsg-w04-q09",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "intermediate",
+    "question": "Kullanıcı gerçek siteye çok benzeyen sahte bir alan adına yönlendiriliyor. Passkey'in bu saldırıya dayanıklı olmasının nedeni hangisidir?",
+    "choices": [
+      "Passkey, TOTP kodunu daha kısa sürede geçersiz kılarak aktarılmasını engeller",
+      "Sunucu kullanıcının parolasını daha güçlü ve yavaş bir karmayla saklar",
+      "Parmak izi örneği sunucuya gönderilir ve orada kayıtlı origin bilgisiyle karşılaştırılır",
+      "İmza challenge'a ve tarayıcının gördüğü origin'e bağlıdır; sahte alan geçerli imza alamaz",
+      "Özel anahtar her giriş sırasında sunucuya şifreli olarak gönderilip orada doğrulanır"
+    ],
+    "correctIndex": 3,
+    "explanation": "WebAuthn'de cihaz challenge ve origin içeren istemci verisini özel anahtarla imzalar; farklı origin için gerçek siteye geçerli imza üretilemez. Özel anahtar ve biyometri cihazdan çıkmaz.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [26, 27, 28, 29, 30]
+    }
+  },
+  {
+    "id": "bsg-w04-q10",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "advanced",
+    "question": "FIDO2/WebAuthn ve passkey ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "choices": [
+      "WebAuthn site–tarayıcı arayüzünü, CTAP istemci–kimlik doğrulayıcı iletişimini tanımlar",
+      "Passkey kullanılınca çerez hırsızlığı ve zayıf hesap kurtarma riski de ortadan kalkar",
+      "Passkey kullanan sunucu, parola doğrulama sırrı yerine kayıtlı açık anahtarı saklar",
+      "Eşitlenen passkey'de bulut hesabının ve senkronizasyonun güvenliği de önemlidir",
+      "Sunucu challenge, origin/rpId, imza ve kullanıcı doğrulama bayraklarını denetlemelidir"
+    ],
+    "correctIndex": 1,
+    "explanation": "Oltalamaya dayanıklılık her saldırıyı imkânsız kılmaz; ele geçirilmiş uç cihaz, çalıntı oturum ve zayıf hesap kurtarma ayrı risklerdir. Diğer ifadeler kaynakla uyumludur.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [26, 27, 28, 29, 30]
+    }
+  },
+  {
+    "id": "bsg-w04-q11",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "intermediate",
+    "question": "Kerberos'ta Ticket-Granting Ticket'ın (TGT) işlevi nedir?",
+    "choices": [
+      "Doğrudan hedef hizmete sunularak ona erişim sağlar",
+      "Kullanıcı parolasını her hizmete güvenle taşıyan kaptır",
+      "TGS'den belirli bir hizmete özgü hizmet bileti almaya yarar",
+      "İstemcinin okuyup içeriğini düzenleyebildiği oturum kaydıdır",
+      "Hizmetin açık anahtarıyla imzalanmış X.509 sertifikasıdır"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kullanıcı önce doğrulanıp TGT alır, sonra TGT ile TGS'den hizmete özel bilet ister; TGT hizmete doğrudan erişim bileti değildir. TGT krbtgt anahtarıyla şifreli olduğundan istemci onu okuyamaz, yalnızca taşır.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [31]
+    }
+  },
+  {
+    "id": "bsg-w04-q12",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "basic",
+    "question": "Tek oturum açma (SSO) ile ilgili hangisi doğrudur?",
+    "choices": [
+      "SSO kullanan hizmetler artık kendi yetkilendirme kararlarını vermek zorunda değildir",
+      "Hesabı IdP'de kapatmak mevcut tüm oturum ve biletleri anında kendiliğinden sonlandırır",
+      "SSO, OAuth'un başka bir adıdır ve esas olarak kaynak yetkisi devri için kullanılır",
+      "SSO her uygulamada ayrı parola isteyerek parolaların tekrar kullanılmasını önler",
+      "IdP yüksek değerli tek bağımlılık olur; ele geçirilmesi birçok hizmeti etkileyebilir"
+    ],
+    "correctIndex": 4,
+    "explanation": "SSO MFA ve politikayı merkezîleştirir ama IdP'yi kritik bağımlılık yapar. Her SP kendi kaynak yetkilendirmesini yapmalıdır; hesap kapatma yeni girişleri durdurur, mevcut oturumlar ayrıca ele alınır.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [31]
+    }
+  },
+  {
+    "id": "bsg-w04-q13",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "basic",
+    "question": "OAuth 2.0'ın temel amacı hangisidir?",
+    "choices": [
+      "Oturum açan kişinin kimliğini ID token ile kanıtlamak",
+      "Parola paylaşmadan uygulamaya kullanıcı adına sınırlı yetki devretmek",
+      "XML tabanlı federatif kimlik beyanlarını kurumlar arasında taşımak",
+      "Ağda biletler ve simetrik anahtarlar kullanarak kullanıcının kimliğini doğrulamak",
+      "Tarayıcı ile sunucu arasındaki HTTP trafiğini şifrelemek"
+    ],
+    "correctIndex": 1,
+    "explanation": "OAuth sınırlı ve geri alınabilir yetki devridir; tek başına kimlik doğrulama değildir. ID token OIDC'ye, XML beyanları SAML'e, biletler Kerberos'a, trafik şifreleme TLS'e aittir.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [32, 33, 34]
+    }
+  },
+  {
+    "id": "bsg-w04-q14",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "intermediate",
+    "question": "Bir mobil uygulama (public client) client secret'ı güvenle saklayamıyor. Ele geçirilen yetki kodunun başka bir tarafça token'a çevrilmesini zorlaştıran mekanizma hangisidir?",
+    "choices": [
+      "PKCE",
+      "state",
+      "Dar scope",
+      "Refresh token rotation",
+      "Client credentials"
+    ],
+    "correctIndex": 0,
+    "explanation": "PKCE, başlangıçta üretilen verifier'ın türetilmiş challenge'ını isteğe bağlar; kodu çalan taraf verifier'ı bilmediği için token alamaz. state ise yanıtı başlatılan akışla eşleştirip CSRF benzeri karışıklıkları önler.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [32, 33, 34]
+    },
+    "clarificationAr": "PKCE يربط الكود بقيمة سرية (verifier) يعرفها التطبيق فقط؛ أما state فهو للحماية من CSRF."
+  },
+  {
+    "id": "bsg-w04-q15",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "advanced",
+    "question": "Bir OAuth istemci kaydında redirect URI denetimi gevşek tutulmuş (yalnızca ön ek eşleşmesi aranıyor). Hangisi doğrudur?",
+    "choices": [
+      "PKCE kullanıldığı sürece redirect URI doğrulamasına hiç gerek kalmaz",
+      "Bu durum yalnızca access token ömrünü kısaltır; başka bir güvenlik etkisi yoktur",
+      "state parametresi kullanıldığında bu risk tamamen ortadan kalkar",
+      "Kod saldırganın adresine kaçırılabilir; redirect URI kayıtlı adresle tam eşleşmeli",
+      "Bağlantıda TLS kullanıldığı için kodun başka bir adrese gitmesi mümkün değildir"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kaynak, redirect URI'nin önceden kaydedilmiş adresle tam eşleşmesini ister; gevşek veya açık yönlendirme kodu saldırgana kaçırabilir. TLS yalnızca aktarımı korur, yanlış adrese yönlendirmeyi engellemez.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [32, 33, 34]
+    }
+  },
+  {
+    "id": "bsg-w04-q16",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "basic",
+    "question": "JWT'nin payload bölümü hakkında hangisi doğrudur?",
+    "choices": [
+      "İmza payload'ı şifrelediği için içerik dışarıdan okunamaz",
+      "Base64URL kodlaması AES'e eşdeğer bir gizlilik sağlar",
+      "Payload'ı yalnızca imzalama anahtarına sahip olanlar okuyabilir",
+      "Base64URL ile kodlanır, şifrelenmez; bu yüzden sır konmamalıdır",
+      "İmza sayesinde payload'a parola veya kart numarası koymak güvenli hâle gelir"
+    ],
+    "correctIndex": 3,
+    "explanation": "Base64URL kodlama şifreleme değildir; payload çoğu JWT türünde okunabilir. İmza bütünlüğe yardım eder, gizlilik sağlamaz.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [35, 36]
+    }
+  },
+  {
+    "id": "bsg-w04-q17",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "intermediate",
+    "question": "OIDC ID token doğrulanırken nonce claim'inin istekte gönderilen değerle karşılaştırılmasının amacı nedir?",
+    "choices": [
+      "Token'ın hangi istemci veya API için düzenlendiğini doğrulamak",
+      "Yakalanmış bir ID token'ın tekrar kullanılmasını (replay) önlemek",
+      "Token'ın son kullanma süresinin dolup dolmadığını belirlemek",
+      "Sunucunun doğrulamada kullanacağı imza algoritmasını token'ın içinden seçmek",
+      "Token'ı düzenleyen sağlayıcının beklenen sağlayıcı olduğunu doğrulamak"
+    ],
+    "correctIndex": 1,
+    "explanation": "nonce kontrolü yakalanmış ID token'ın yeniden kullanılmasını önlemeye yardım eder. Hedef kitle aud, süre exp, düzenleyen iss ile denetlenir; algoritma ise token'dan seçilmemelidir.",
+    "source": {
+      "id": "bsg-w04-teori-1-143-178",
+      "slides": [35, 36]
+    }
+  },
+  {
+    "id": "bsg-w04-q18",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "intermediate",
+    "question": "Bir API algoritmayı JWT header'ından okuyor. Saldırgan header'a alg: none yazıp payload'da role=admin yapıyor. Doğru önlem hangisidir?",
+    "choices": [
+      "Payload'ı Base64URL yerine standart Base64 ile kodlamaya geçmek",
+      "Token ömrünü uzatarak sık yeniden giriş gereksinimini azaltmak",
+      "role claim'ini payload'dan çıkarıp header bölümüne taşımak",
+      "Yalnızca exp claim'ini denetleyip süresi geçmiş olan token'ları reddetmek",
+      "Algoritmayı sunucuda sabitlemek; imza doğrulanmadan claim kullanmamak"
+    ],
+    "correctIndex": 4,
+    "explanation": "Algoritmayı token header'ına bırakmak alg: none ve algoritma karıştırma hatalarına yol açar; sunucu algoritmayı kendi yapılandırmasından seçmeli ve imza geçmeden role gibi claim'lere güvenmemelidir.",
+    "source": {
+      "id": "bsg-w04-teori-1-179-221",
+      "slides": [1]
+    }
+  },
+  {
+    "id": "bsg-w04-q19",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "advanced",
+    "question": "Bir API'ye, aynı güvenilir issuer tarafından geçerli imzayla ama farklı bir API için (başka aud) düzenlenmiş, süresi dolmamış bir token geliyor. API ne yapmalıdır?",
+    "choices": [
+      "İmza geçerli olduğu için token'ı olduğu gibi kabul etmelidir",
+      "iss doğru olduğu için kabul edip yalnızca scope'u daraltmalıdır",
+      "aud beklenen hizmetle eşleşmediği için token'ı reddetmelidir",
+      "exp geçmediği sürece token'ı kabul etmeye devam etmelidir",
+      "Token'ı ID token olarak yorumlayıp kullanıcı oturumu açmalıdır"
+    ],
+    "correctIndex": 2,
+    "explanation": "Geçerli imza, token'ın bu API için düzenlendiğini tek başına göstermez; başka API'ye düzenlenmiş token aud denetiminde reddedilir. ID token ve access token da birbirinin yerine kabul edilmemelidir.",
+    "source": {
+      "id": "bsg-w04-teori-1-179-221",
+      "slides": [1]
+    },
+    "clarificationAr": "التوقيع الصحيح لا يكفي؛ يجب أن يطابق aud هذه الخدمة بالذات، وإلا يُرفض التوكن."
+  },
+  {
+    "id": "bsg-w04-q20",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "intermediate",
+    "question": "Saldırgan kurbana kendi bildiği bir oturum kimliğini kullandırıyor; kurban giriş yaptıktan sonra aynı kimlik geçerli kalıyor. Saldırı ve temel savunma hangisidir?",
+    "choices": [
+      "Session fixation; girişte oturum kimliğini yenileyip eskisini iptal etmek",
+      "CSRF; cookie'ye yalnızca Secure bayrağını eklemek",
+      "XSS; cookie'den HttpOnly bayrağını kaldırmak",
+      "Credential stuffing; parola karmaşıklık kurallarını artırıp sık değiştirmek",
+      "Session fixation; oturum zaman aşımı süresini uzatıp kullanıcıyı uyarmak"
+    ],
+    "correctIndex": 0,
+    "explanation": "Session fixation'da saldırganın bildiği kimlik girişten sonra da geçerli kalır; başarılı girişte ve yetki değişiminde kimliği yenilemek temel savunmadır. Zaman aşımını uzatmak riski artırır.",
+    "source": {
+      "id": "bsg-w04-teori-1-179-221",
+      "slides": [2, 3]
+    }
+  },
+  {
+    "id": "bsg-w04-q21",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "basic",
+    "question": "Cookie bayrakları ile ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+    "choices": [
+      "HttpOnly — JavaScript'in cookie değerini okumasını engeller",
+      "Secure — çapraz site isteklerinde cookie gönderimini sınırlar",
+      "SameSite — cookie'nin yalnızca HTTPS üzerinden gönderilmesini sağlar",
+      "HttpOnly — XSS saldırısının bütün etkilerini tek başına engeller",
+      "Secure — CSRF saldırısını tek başına tamamen önler"
+    ],
+    "correctIndex": 0,
+    "explanation": "Secure yalnız HTTPS'te gönderim, HttpOnly JavaScript erişimini engelleme, SameSite çapraz site gönderimini sınırlama içindir. HttpOnly XSS'in tüm etkilerini, Secure ise CSRF'yi tek başına durdurmaz.",
+    "source": {
+      "id": "bsg-w04-teori-1-179-221",
+      "slides": [2, 3]
+    }
+  },
+  {
+    "id": "bsg-w04-q22",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "advanced",
+    "question": "Yüksek bütünlüklü bir süreç düşük bütünlüklü kaynaktan veri okumaz ve düşük bütünlüklü özne yüksek bütünlüklü nesneyi değiştiremez. Bu hangi model ve kurallardır?",
+    "choices": [
+      "Bell–LaPadula — gizlilik; yukarı okuma yok, aşağı yazma yok",
+      "Biba — gizlilik; yukarı okuma yok, aşağı yazma yok",
+      "Biba — bütünlük; aşağı okuma yok, yukarı yazma yok",
+      "Bell–LaPadula — bütünlük; aşağı okuma yok, yukarı yazma yok",
+      "RBAC — rol; rol birikimi yok, görev ayrılığı var"
+    ],
+    "correctIndex": 2,
+    "explanation": "Biba bütünlüğe odaklanır ve Bell–LaPadula'nın yönlerini ters çevirir: aşağı okuma yok, yukarı yazma yok. Bell–LaPadula ise gizlilik için yukarı okuma ve aşağı yazmayı yasaklar.",
+    "source": {
+      "id": "bsg-w04-teori-1-179-221",
+      "slides": [4, 5]
+    },
+    "clarificationAr": "Biba للنزاهة (لا قراءة للأسفل، لا كتابة للأعلى)، وBell–LaPadula للسرية (لا قراءة للأعلى، لا كتابة للأسفل)."
+  },
+  {
+    "id": "bsg-w04-q23",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "basic",
+    "question": "Bir hastanede kayıtlara erişim; kullanıcının görevine, cihazın yönetilen olup olmadığına, saate ve kaydın hassasiyetine göre veriliyor. Bu hangi erişim kontrol modelidir?",
+    "choices": [
+      "DAC (isteğe bağlı)",
+      "MAC (zorunlu, etiket tabanlı)",
+      "RBAC (yalnızca rol tabanlı)",
+      "ABAC (öznitelik tabanlı)",
+      "Bell–LaPadula bilgi akışı"
+    ],
+    "correctIndex": 3,
+    "explanation": "ABAC kullanıcı, kaynak, eylem ve bağlam niteliklerinden karar üretir; cihaz, saat ve hassasiyet gibi dinamik koşullar ABAC'a uygundur. RBAC yalnızca sabit rollere dayanır.",
+    "source": {
+      "id": "bsg-w04-teori-1-179-221",
+      "slides": [4, 5]
+    }
+  },
+  {
+    "id": "bsg-w04-q24",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "basic",
+    "question": "Zero Trust yaklaşımının temel ilkesi hangisidir?",
+    "choices": [
+      "İç ağı güvenilir, interneti ise güvensiz bölge olarak kabul edip sınırı korumak",
+      "Kullanıcıya her tıklamada parolasını baştan yazdırarak sürekli doğrulamak",
+      "Tek bir güvenlik ürünü satın alarak kurumda mutlak ve kalıcı güvenlik sağlamak",
+      "VPN'e başarıyla bağlanan her cihaza tüm iç kaynaklara kalıcı erişim izni vermek",
+      "Ağ konumunu güven kanıtı saymamak; her isteği kimlik, cihaz ve bağlamla değerlendirmek"
+    ],
+    "correctIndex": 4,
+    "explanation": "Zero Trust ağ konumunu tek başına güven kanıtı saymaz ve erişimi talep ile risk bağlamında değerlendirir. 'Asla güvenme, daima doğrula' her tıklamada parola istemek değildir; Zero Trust bir ürün de değildir.",
+    "source": {
+      "id": "bsg-w04-teori-1-179-221",
+      "slides": [6, 7]
+    }
+  },
+  {
+    "id": "bsg-w04-q25",
+    "courseId": "information-systems-security",
+    "topicId": "week-04",
+    "difficulty": "advanced",
+    "question": "Günlüklerde çok sayıda farklı hesaba az sayıda denemeyle ve çoğunlukla doğru parolayla girişler görülüyor; parolalar Argon2id ile saklanıyor. Hangisi doğrudur?",
+    "choices": [
+      "Password spraying; Argon2id maliyetini 50 kat artırmak saldırıyı durdurur",
+      "Credential stuffing; güçlü karma doğru parolayı durdurmaz, benzersiz parola ve MFA gerekir",
+      "Kaba kuvvet; parola karmaşıklık kuralı eklemek bu durumda tek başına yeterli olacaktır",
+      "Credential stuffing; parolalar Argon2id ile saklandığı için bu girişler başarısız kalır",
+      "Session fixation; girişten sonra oturum kimliği yenilendiğinde saldırı tamamen biter"
+    ],
+    "correctIndex": 1,
+    "explanation": "Doğru parolalarla çok hesaba az deneme, başka yerde sızmış çiftlerin denendiğini gösterir. Saklama karması çevrimdışı tahmini zorlaştırır ama doğru parolayla girişi durdurmaz; benzersiz parola, MFA/passkey, sızıntı denetimi ve bot/risk takibi gerekir.",
+    "source": {
+      "id": "bsg-w04-teori-1-179-221",
+      "slides": [7, 8, 9, 10, 11]
+    }
+  }
+]

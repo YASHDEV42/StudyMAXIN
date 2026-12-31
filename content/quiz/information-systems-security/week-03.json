@@ -1,0 +1,498 @@
+[
+  {
+    "id": "bsg-w03-q01",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "basic",
+    "question": "10 kişilik bir grupta her kişi çifti ayrı bir simetrik anahtar kullanacaksa toplam kaç anahtar gerekir?",
+    "choices": ["20", "90", "45", "100", "10"],
+    "correctIndex": 2,
+    "explanation": "Çiftlere özgü simetrik anahtar sayısı n(n−1)/2 = 10×9/2 = 45'tir. 20 değeri açık anahtarlı modeldeki yaklaşık 2n anahtar sayısıdır.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [13, 14, 15, 16, 17]
+    }
+  },
+  {
+    "id": "bsg-w03-q02",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "basic",
+    "question": "Tuzak kapılı (trapdoor) fonksiyonda belirli bir gizli bilgi ters işlemi kolaylaştırır. RSA'da bu gizli kapı hangisidir?",
+    "choices": [
+      "Modül n'nin asal çarpanları p ve q",
+      "Açık üs e (çoğunlukla seçilen 65537)",
+      "Herkese açık olarak yayımlanan modül n",
+      "Ayrık logaritmadaki gizli üs x",
+      "Şifreli metin c'nin kendi değeri"
+    ],
+    "correctIndex": 0,
+    "explanation": "RSA'da p ve q'yu bilen φ(n)'yi ve dolayısıyla d'yi hesaplayabilir; bu yüzden asal çarpanlar tuzak kapıdır. n ve e zaten açıktır.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [13, 14, 15, 16, 17]
+    }
+  },
+  {
+    "id": "bsg-w03-q03",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "intermediate",
+    "question": "Kimlik doğrulaması olmayan ham DH değişiminde saldırgan Alice ile bir, Bob ile ayrı bir DH kurup trafiği aktarıyor. Bu saldırı ve doğru önlem hangisidir?",
+    "choices": [
+      "Replay; açık değerlere her oturumda zaman damgası eklemek",
+      "Logjam; asal p'yi taraflar arasında gizli tutup paylaşmamak",
+      "Padding oracle; tüm hatalarda tutarlı hata mesajı üretmek",
+      "Downgrade; ortak sırrı ağdan ayrıca şifreli bir kanaldan göndermek",
+      "Ortadaki adam; değişimi sertifika ve imzayla kimliğe bağlamak"
+    ],
+    "correctIndex": 4,
+    "explanation": "Ham DH sır kurar ama karşıdakinin kim olduğunu kanıtlamaz; aradaki adam her tarafla ayrı sır kurabilir. Çözüm, değişimi sertifika/imza ile kimliğe bağlamaktır.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [18, 19, 20, 21]
+    }
+  },
+  {
+    "id": "bsg-w03-q04",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "intermediate",
+    "question": "DH'de p=23, g=5 seçiliyor; Alice a=4, Bob b=3 gizli değerlerini kullanıyor. Bob'un gönderdiği B değeri ve ortak sır hangisidir?",
+    "choices": [
+      "B=4, ortak sır 18",
+      "B=10, ortak sır 18",
+      "B=10, ortak sır 4",
+      "B=15, ortak sır 12",
+      "B=10, ortak sır 12"
+    ],
+    "correctIndex": 1,
+    "explanation": "B=5³ mod 23=10 ve A=5⁴ mod 23=4'tür; ortak sır 10⁴ mod 23 = 4³ mod 23 = 18 olur. 4 değeri Alice'in gönderdiği A'dır, ortak sır değildir.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [18, 19, 20, 21]
+    }
+  },
+  {
+    "id": "bsg-w03-q05",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "intermediate",
+    "question": "RSA'da p=61, q=53 ve e=17 seçiliyor. φ(n) ve özel üs d hangisidir?",
+    "choices": [
+      "φ(n)=3233, d=2753",
+      "φ(n)=3120, d=17",
+      "φ(n)=3233, d=2790",
+      "φ(n)=3120, d=2753",
+      "φ(n)=3120, d=2790"
+    ],
+    "correctIndex": 3,
+    "explanation": "φ(n)=(61−1)(53−1)=3120 ve 17×2753=1+15×3120 olduğundan d=2753'tür. 3233 φ değil n=pq'dur; 2790 ise m=65'in şifreli metnidir.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [22, 23, 24, 25, 26, 27, 28, 29]
+    }
+  },
+  {
+    "id": "bsg-w03-q06",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "advanced",
+    "question": "RSA imzası CRT ile hızlandırılırken bir donanım hatası kollardan birini bozuyor. Saldırgan hatalı imza s' ile mesaj m'yi biliyor. Hangisi doğrudur?",
+    "choices": [
+      "Hatalı imza doğrulamada reddedileceği için saldırgana hiçbir bilgi sızmaz",
+      "Saldırgan yalnızca zaten açık olan e'yi öğrenir; özel anahtar tamamen güvende kalır",
+      "Bu saldırı yalnızca aynı nonce iki ayrı imzada kullanıldığında mümkündür",
+      "gcd(s'ᵉ−m, n) bir asal çarpanı verebilir; imza yayımlanmadan doğrulanmalıdır",
+      "Saldırgan çarpanı bulmak için yine de ayrık logaritma problemini çözmelidir"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bellcore türü saldırıda tek hatalı CRT imzası gcd(s'ᵉ−m,n) ile p veya q'yu sızdırabilir; bu yüzden imza yayımlanmadan açık anahtarla doğrulanmalıdır. Nonce tekrarı ECDSA'ya özgü ayrı bir hatadır.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [22, 23, 24, 25, 26, 27, 28, 29]
+    },
+    "clarificationAr": "هجوم Bellcore: توقيع واحد خاطئ ناتج عن CRT يكفي لكشف أحد العاملين الأوليين لـ n."
+  },
+  {
+    "id": "bsg-w03-q07",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "basic",
+    "question": "Kaynaktaki tabloya göre yaklaşık 128 bit güvenlik düzeyi için hangi ECC–RSA anahtar boyu eşleştirmesi verilir?",
+    "choices": [
+      "128 bit ECC — 1024 bit RSA",
+      "256 bit ECC — 3072 bit RSA",
+      "512 bit ECC — 2048 bit RSA",
+      "256 bit ECC — 1024 bit RSA",
+      "3072 bit ECC — 256 bit RSA"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kaynak 128 bit güvenlik için 256 bit ECC ile 3072 bit RSA'yı eşleştirir; bu yaklaşık bir eşdeğerliktir. ECC'nin avantajı benzer güvenliği daha kısa anahtarla sağlamasıdır.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [29, 30, 31]
+    }
+  },
+  {
+    "id": "bsg-w03-q08",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "advanced",
+    "question": "Bir cihaz yazılımı tüm ECDSA imzalarında aynı k nonce'unu kullanıyor. Saldırgan iki farklı mesajın imzasını topluyor. Sonuç ne olur?",
+    "choices": [
+      "İmza denklemlerinin farkından k, ardından özel anahtar d bulunabilir",
+      "Yalnızca iki mesajın içeriği açığa çıkar, özel anahtar güvende kalır",
+      "İmzalar geçersiz hâle gelir ama hiçbir anahtar bilgisi sızmaz",
+      "Saldırgan yalnızca zaten açık olan doğrulama anahtarını öğrenir",
+      "Saldırı yalnızca eğri yerine RSA modülü kullanıldığında işe yarar"
+    ],
+    "correctIndex": 0,
+    "explanation": "ECDSA'da k tekrar edilirse iki imzanın r değeri aynı olur; s değerlerinin farkından k, sonra d hesaplanır (PlayStation 3 vakası). İmza gizlilik sağlamadığı için mesaj içeriğinin açığa çıkması söz konusu değildir.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [29, 30, 31]
+    }
+  },
+  {
+    "id": "bsg-w03-q09",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "intermediate",
+    "question": "Kaynakta anlatılan 2006 Debian OpenSSL değişikliğinin sonucu hangisidir?",
+    "choices": [
+      "Dual EC DRBG'nin gizli nokta ilişkisi yayımlandı ve NIST üreteci hemen standarttan çıkardı",
+      "Heartbeat uzunluk alanı denetlenmediği için sunucu belleğindeki anahtarlar dışarı sızdı",
+      "RSA anahtarları küçük asallarla üretildiği için tüm anahtarların boyu 512 bite indi",
+      "Zaman damgası yerine /dev/urandom kullanılması anahtarları tahmin edilebilir yaptı",
+      "Entropi girdisi büyük ölçüde kaldırıldı; PID neredeyse tek girdi oldu, uzay ~32.768'e indi"
+    ],
+    "correctIndex": 4,
+    "explanation": "Analiz aracı uyarısını gidermek için entropi girdisi kaldırılmış, PID yaklaşık tek girdi olmuş ve olası değerler ~32.768'e düşmüştür (CVE-2008-0166). /dev/urandom önerilen CSPRNG arayüzüdür, sorunun kaynağı değildir.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [32, 33]
+    }
+  },
+  {
+    "id": "bsg-w03-q10",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "basic",
+    "question": "Dijital imza aşağıdaki güvencelerden hangisini sağlamaz?",
+    "choices": [
+      "İçeriğin imzadan sonra değişmediğinin gösterilmesi",
+      "İmzanın belirli bir açık anahtarla doğrulanabilmesi",
+      "İmzalanan içeriğin dinleyenlerden gizlenmesi",
+      "Özel anahtarla ilişkili mesaj kökeninin gösterilmesi",
+      "İçerik değiştiğinde doğrulamanın başarısız olması"
+    ],
+    "correctIndex": 2,
+    "explanation": "İmza bütünlük ve özel anahtarla ilişkili köken sağlar; doğrulama açık anahtarla yapılabildiği için içeriği gizlemez. Gizlilik için ayrıca şifreleme gerekir.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [33, 34, 35]
+    }
+  },
+  {
+    "id": "bsg-w03-q11",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "intermediate",
+    "question": "PGP ile imzalı ve şifreli bir e-posta gönderilirken hangisi doğrudur?",
+    "choices": [
+      "Mesaj hiç simetrik anahtar kullanılmadan doğrudan alıcının açık anahtarıyla şifrelenir, imza ise ayrıca atılmaz",
+      "Simetrik anahtar göndericinin açık anahtarıyla korunur, imza ise alıcının kendi özel anahtarıyla atılır",
+      "Mesaj göndericinin özel anahtarıyla şifrelenir ve gizlilik yalnızca bu yolla, imzayla birlikte sağlanır",
+      "Anahtar-kimlik bağı her zaman tek bir merkezi kök CA tarafından imzalanarak kurulur; kullanıcı imzası yoktur",
+      "Mesaj simetrik anahtarla şifrelenir; bu anahtarı alıcının açık anahtarı korur, imzayı göndericinin özel anahtarı atar"
+    ],
+    "correctIndex": 4,
+    "explanation": "PGP hibrittir: hızlı simetrik anahtar mesajı şifreler, alıcının açık anahtarı bu oturum anahtarını korur, göndericinin özel anahtarı imzalar. Güven ağı merkezi CA yerine kullanıcıların birbirini imzalamasına dayanır.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [35, 36, 37]
+    }
+  },
+  {
+    "id": "bsg-w03-q12",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "basic",
+    "question": "Bir X.509 sertifikasında aşağıdakilerden hangisi bulunmaz?",
+    "choices": [
+      "Subject Public Key Info (açık anahtar)",
+      "Issuer (düzenleyen CA) bilgisi",
+      "Sertifika sahibinin özel (gizli) anahtarı",
+      "Not Before/Not After geçerlilik tarihleri",
+      "Subject Alternative Name (SAN) alanı"
+    ],
+    "correctIndex": 2,
+    "explanation": "Sertifika açık anahtarı kimliğe bağlar; gizli anahtar sertifikada yer almaz, sahibi tarafından korunur.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [37, 38, 39, 40, 41]
+    }
+  },
+  {
+    "id": "bsg-w03-q13",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "intermediate",
+    "question": "Bir kimlik avı sitesi kendi alan adı için geçerli bir DV sertifikası alıp HTTPS ile yayın yapıyor. Hangisi doğrudur?",
+    "choices": [
+      "Geçerli DV, CA'nın işletmeyi ayrıntılı biçimde denetlediğini gösterir",
+      "DV yalnızca alan adının kontrolünü doğrular; sitenin dürüstlüğünü kanıtlamaz",
+      "Tarayıcılar DV sertifikalı siteleri her durumda otomatik olarak güvenilmez işaretler",
+      "HTTPS bağlantısı sitenin içeriğinin zararsız olduğunu garanti eder",
+      "Bu durum ancak düzenleyen CA ele geçirilmişse ortaya çıkabilir"
+    ],
+    "correctIndex": 1,
+    "explanation": "DV, başvuranın alan adını kontrol ettiğini doğrular; kimlik avı sitesi de kendi alan adına geçerli DV alabilir. HTTPS kimlik doğrulamalı şifreli bağlantıdır, içeriğin dürüstlüğü garantisi değildir.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [37, 38, 39, 40, 41]
+    }
+  },
+  {
+    "id": "bsg-w03-q14",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "intermediate",
+    "question": "TLS 1.3 takım adı TLS_AES_256_GCM_SHA384 için hangisi doğrudur?",
+    "choices": [
+      "Anahtar değişiminin statik RSA olduğunu ve sertifika imzasının SHA-384 ile atıldığını belirtir",
+      "ECDHE anahtar değişimini, AES-256 şifresini ve RSA imzasını birlikte belirtir",
+      "AES-256'nın CBC kipinde ve SHA-384 tabanlı ayrı bir MAC ile kullanılacağını belirtir",
+      "Şifreyi, kipi ve hash'i belirtir; anahtar değişimi ve sertifika imzası adda yer almaz",
+      "İstemcinin sertifikasının da GCM kipinde ayrıca doğrulanması gerektiğini belirtir"
+    ],
+    "correctIndex": 3,
+    "explanation": "TLS 1.3'te takım adı AES-256 + GCM + SHA-384'ü belirtir; anahtar değişimi ve sertifika imza algoritması takım adının dışındadır. TLS 1.3 statik RSA anahtar değişimini kullanmaz.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [42, 43, 44, 45, 46]
+    }
+  },
+  {
+    "id": "bsg-w03-q15",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "advanced",
+    "question": "Bir bankacılık API'si TLS 1.3 0-RTT'yi 'para transferi başlat' isteği için açmayı düşünüyor. Hangisi doğrudur?",
+    "choices": [
+      "0-RTT verisi yeniden oynatılabilir; yalnızca tekrarı zararsız isteklerde kullanılır",
+      "0-RTT her seferinde taze ECDHE kullandığı için replay saldırısına karşı tamamen dayanıklıdır",
+      "0-RTT tek seferlik ve yan etkili işlemler için özellikle tasarlanmış bir kiptir",
+      "HSTS preload etkin olduğunda 0-RTT'deki replay riski de tamamen ortadan kalkar",
+      "0-RTT yalnızca sunucu sertifikası doğrulamasını atladığı için hız kazandırır"
+    ],
+    "correctIndex": 0,
+    "explanation": "0-RTT ilk veriyi beklemeden yollar ama saldırgan aynı isteği yeniden oynatabilir; para transferi gibi yan etkili işlemler için uygun değildir. HSTS yalnızca alan adını HTTPS'e sabitler, replay'i önlemez.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [42, 43, 44, 45, 46]
+    },
+    "clarificationAr": "بيانات 0-RTT يمكن إعادة إرسالها (replay)، لذا لا تُستخدم لعمليات مثل تحويل الأموال."
+  },
+  {
+    "id": "bsg-w03-q16",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "basic",
+    "question": "Heartbleed (CVE-2014-0160) açığını en iyi tanımlayan ifade hangisidir?",
+    "choices": [
+      "Heartbeat'te beyan edilen uzunluğun gerçek kayda göre denetlenmemesiyle bellek dışına okuma",
+      "RSA'nın matematiksel yapısındaki bir kusurdan sunucunun özel anahtarının doğrudan hesaplanması",
+      "AES-GCM'de aynı nonce'un tekrar tekrar kullanılması nedeniyle kayıtlı trafiğin çözülmesi",
+      "İşlem süresindeki küçük farklardan gizli anahtar bitlerinin tek tek çıkarılması",
+      "Bağlantıyı eski 512 bitlik dışa aktarma DH gruplarına zorlayan bir downgrade saldırısı"
+    ],
+    "correctIndex": 0,
+    "explanation": "Heartbleed OpenSSL'deki bir sınır denetimi hatasıdır: payload_length gerçek kayda göre sınanmadığından komşu bellek sızar. RSA/AES/TLS matematiği kırılmamıştır.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [46, 47, 48, 49]
+    }
+  },
+  {
+    "id": "bsg-w03-q17",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "basic",
+    "question": "Bir uygulama gizli token karşılaştırmasında ilk uyuşmayan karakterde döngüden çıkıyor; saldırgan yanıt sürelerini ölçüyor. Saldırı sınıfı ve önlem hangisidir?",
+    "choices": [
+      "Padding oracle; şifrelemede OAEP dolgusuna geçmek ve PSS kullanmak",
+      "Bellek sızıntısı; uzunluk alanını kayıt sınırına göre denetlemek",
+      "Ortadaki adam; sunucu sertifikasını uygulamada sabitlemek (certificate pinning)",
+      "Zamanlama yan kanalı; ilk uyuşmazlıkta çıkmayan sabit zamanlı karşılaştırma",
+      "Kaba kuvvet; token'a daha fazla sembol çeşidi ve uzunluk eklemek"
+    ],
+    "correctIndex": 3,
+    "explanation": "Erken çıkan karşılaştırmada doğru önek daha uzun sürer ve süre farkı sırrı sızdırır; çözüm sırla ilişkili ölçülebilir farkı azaltan sabit zamanlı karşılaştırmadır.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [49, 50]
+    }
+  },
+  {
+    "id": "bsg-w03-q18",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "intermediate",
+    "question": "Bir kuruluş imza anahtarını HSM'ye taşıdı. Hangisi doğrudur?",
+    "choices": [
+      "Anahtar donanımda olduğu için artık erişim kontrolüne ve denetim kayıtlarına gerek kalmaz",
+      "HSM her imza işleminde anahtarı geçici olarak ana sunucu belleğine düz metin kopyalar",
+      "Anahtarın düz metin dışarı çıkması zorlaşır; yetkisiz imza isteğini kendiliğinden engellemez",
+      "Anahtar HSM'de korunduğundan düzenli rotasyon ve süresi dolunca güvenli imha gereksizdir",
+      "HSM yalnızca anahtarı saklayan bir kasadır; imza işlemini her zaman ana uygulama sunucusu yapar"
+    ],
+    "correctIndex": 2,
+    "explanation": "HSM anahtarı içinde üretir, saklar ve işlemi kendisi yapar; amaç anahtarın dışarı çıkmamasıdır. Ancak modüle imza isteği gönderen uygulamanın yetkisi ayrıca erişim kontrolü ve denetimle sınırlanmalıdır.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [50, 51]
+    }
+  },
+  {
+    "id": "bsg-w03-q19",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "basic",
+    "question": "Kuantum algoritmalarının kriptografiye etkisiyle ilgili hangisi doğrudur?",
+    "choices": [
+      "Grover RSA modülünü çarpanlarına ayırır; Shor ise AES anahtarlarını doğrudan bulur",
+      "Shor RSA, DH ve ECC'yi tehdit eder; Grover kaba kuvvet aramasını kabaca karesel hızlandırır",
+      "Shor yalnızca RSA'yı etkiler; ECC ayrık logaritmaya dayandığı için kuantuma karşı güvendedir",
+      "Grover, AES-256 dahil tüm simetrik şifrelerin güvenliğini tamamen ortadan kaldırır",
+      "Bugünkü kuantum cihazları büyük RSA anahtarlarını zaten pratikte kırmaktadır"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shor çarpanlara ayırma ve ayrık logaritmayı verimli kılabileceği için RSA, DH ve ECC'yi tehdit eder; Grover simetrik güvenliği kabaca yarıya indirir, bu yüzden AES-256 geniş pay sağlar.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [51, 52, 53]
+    }
+  },
+  {
+    "id": "bsg-w03-q20",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "basic",
+    "question": "'Şimdi topla, sonra çöz' tehdidine göre PQC geçişinde hangi veri en önce korunmalıdır?",
+    "choices": [
+      "Yarın kamuya açıklanacak bir şirket basın bülteni",
+      "30 dakika sonra geçersizleşen bir web oturumu bilgisi",
+      "Web sitesinde zaten herkese açık olan ürün kataloğu",
+      "Dün kamuya yayımlanmış bir yıllık faaliyet raporu",
+      "Onlarca yıl gizli kalması gereken genom kayıtları"
+    ],
+    "correctIndex": 4,
+    "explanation": "Rakip şifreli trafiği bugün saklayıp ileride kuantum yeteneğiyle çözebilir; bu yüzden öncelik ölçütü verinin gizli kalması gereken süredir.",
+    "source": {
+      "id": "bsg-w03-teori-1-90-142",
+      "slides": [51, 52, 53]
+    }
+  },
+  {
+    "id": "bsg-w03-q21",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "basic",
+    "question": "NIST'in 2024'te yayımladığı FIPS 203 ML-KEM nedir?",
+    "choices": [
+      "Dilithium kökenli, kafes tabanlı bir dijital imza şeması",
+      "Açık kanalda ortak sır kuran, Kyber kökenli anahtar kapsülleme mekanizması",
+      "SPHINCS+ kökenli, durum tutmayan hash tabanlı imza şeması",
+      "Toplu veriyi doğrudan şifreleyen, AES'in yerini alan yeni bir blok şifresi",
+      "Kullanılmış yaprak durumunu saklamak zorunda olan XMSS/LMS türü imza"
+    ],
+    "correctIndex": 1,
+    "explanation": "ML-KEM (FIPS 203) ortak sır kuran KEM'dir; veri trafiğini ardından simetrik algoritma korur. Dilithium kökenli imza ML-DSA, SPHINCS+ kökenli imza SLH-DSA'dır.",
+    "source": {
+      "id": "bsg-w03-teori-1-143-178",
+      "slides": [1, 2, 3, 4]
+    }
+  },
+  {
+    "id": "bsg-w03-q22",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "advanced",
+    "question": "X25519 ile ML-KEM'i birleştiren hibrit anahtar değişimi için hangisi doğrudur?",
+    "choices": [
+      "Her türlü birleştirme, nasıl yapılırsa yapılsın otomatik olarak en güçlü bileşen kadar güvenlidir",
+      "ML-KEM sırrı yalnızca X25519 açık anahtarını imzalamak için kullanılır; oturum anahtarına girmez",
+      "Klasik X25519 sırrı yalnızca yedek olarak saklanır ve oturum anahtarının türetilmesine katılmaz",
+      "Hibrit tasarım, ML-KEM açık anahtarının boyutunu X25519 gibi 32 bayta indirerek boyut sorununu çözer",
+      "Sırlar bağlam etiketli HKDF ile birleşir; bir bileşen zayıflarsa diğeri korur, tasarım doğru olmalıdır"
+    ],
+    "correctIndex": 4,
+    "explanation": "Hibritte X25519 ve ML-KEM'den iki sır üretilir ve bağlamı belirten HKDF ile oturum anahtarına birleştirilir; güvenlik her birleştirmede kendiliğinden elde edilmez. ML-KEM-768 açık anahtarı kaynakta 1184 bayttır.",
+    "source": {
+      "id": "bsg-w03-teori-1-143-178",
+      "slides": [1, 2, 3, 4]
+    }
+  },
+  {
+    "id": "bsg-w03-q23",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "intermediate",
+    "question": "Açık anahtar kriptografisindeki tuzak–önlem eşleştirmelerinden hangisi yanlıştır?",
+    "choices": [
+      "Dolgusuz RSA — şifrelemede OAEP, imzada PSS",
+      "Zayıf RNG — sistem CSPRNG'si kullanmak",
+      "Kimlik doğrulamasız DH — imzalı ve sertifikalı değişim",
+      "ECDSA nonce tekrarı — RSA anahtar boyunu artırmak",
+      "Değişken zaman/hata — sabit zaman ve tutarlı hata"
+    ],
+    "correctIndex": 3,
+    "explanation": "ECDSA nonce tekrarının önlemi güvenli nonce üretimi veya denetlenmiş Ed25519 gibi bir imza uygulamasıdır; RSA anahtar boyu bu hatayla ilgisizdir. Diğer eşleştirmeler kaynaktaki tabloyla uyumludur.",
+    "source": {
+      "id": "bsg-w03-teori-1-143-178",
+      "slides": [5]
+    }
+  },
+  {
+    "id": "bsg-w03-q24",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "advanced",
+    "question": "Square-and-multiply ile 7¹³ mod 11 hesaplanıyor (13 = 1101₂). Sonuç ve gereken işlem sayısı hangisidir?",
+    "choices": [
+      "Sonuç 2; üç kareleme ve iki ek çarpma yeterlidir",
+      "Sonuç 9; üç kareleme ve iki ek çarpma yeterlidir",
+      "Sonuç 2; on iki ardışık çarpma zorunludur",
+      "Sonuç 3; dört kareleme ve üç ek çarpma gerekir",
+      "Sonuç 7; iki kareleme ve bir ek çarpma yeterlidir"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mod 11'de 7²=5, 7⁴=3, 7⁸=9 ve 7¹³=7⁸·7⁴·7=9·3·7≡2'dir; üç kareleme ve iki ek çarpma ardışık yöntemdeki 12 çarpmadan azdır. 9 yalnızca 7⁸'in değeridir.",
+    "source": {
+      "id": "bsg-w03-teori-1-143-178",
+      "slides": [5, 6, 7, 8, 9, 10]
+    }
+  },
+  {
+    "id": "bsg-w03-q25",
+    "courseId": "information-systems-security",
+    "topicId": "week-03",
+    "difficulty": "intermediate",
+    "question": "Saldırgan yıllarca bir sunucunun TLS 1.3 (ECDHE) trafiğini kaydediyor, sonra sunucunun uzun süreli imza anahtarını çalıyor. Hangisi doğrudur?",
+    "choices": [
+      "Çalınan imza anahtarıyla kaydedilmiş tüm oturumların ortak sırları sonradan hesaplanabilir",
+      "Sertifika iptal edilmediği sürece kaydedilmiş geçmiş tüm trafik çözülebilir",
+      "Oturuma özgü ECDHE sırları silindiğinden çalınan anahtar eski oturumları tek başına açmaz",
+      "Yalnızca AES-128 kullanan oturumlar açılır, AES-256 kullananlar ise korunur",
+      "Saldırgan imza anahtarıyla kayıtlı Finished mesajlarından oturum sırrını çıkarır"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bu ileri gizliliktir: sunucu anahtarı imza/kimlik içindir, geçici ECDHE sırları oturum sonunda silinir. Bu nedenle sonradan sızan kalıcı anahtar geçmiş oturum sırlarını geri getirmez.",
+    "source": {
+      "id": "bsg-w03-teori-1-143-178",
+      "slides": [10, 11]
+    }
+  }
+]

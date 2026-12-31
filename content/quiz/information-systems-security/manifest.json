@@ -1,0 +1,317 @@
+{
+  "courseId": "information-systems-security",
+  "title": {
+    "tr": "Bilgi Sistemleri ve Güvenliği",
+    "ar": "نظم المعلومات وأمنها"
+  },
+  "topics": [
+    {
+      "id": "week-01",
+      "title": {
+        "tr": "Bilgi Güvenliğine Giriş: Zihniyet, Modeller ve Ekonomi",
+        "ar": "مدخل لأمن المعلومات: التفكير والنماذج والاقتصاد"
+      }
+    },
+    {
+      "id": "week-02",
+      "title": {
+        "tr": "Kriptografi I — Simetrik Şifreleme ve Bütünlük",
+        "ar": "التشفير ١: التشفير المتماثل وسلامة البيانات"
+      }
+    },
+    {
+      "id": "week-03",
+      "title": {
+        "tr": "Kriptografi II — Açık Anahtar, PKI ve TLS",
+        "ar": "التشفير ٢: المفتاح العام وPKI وTLS"
+      }
+    },
+    {
+      "id": "week-04",
+      "title": {
+        "tr": "Kimlik Doğrulama ve Erişim Kontrolü",
+        "ar": "التحقق من الهوية والتحكم بالوصول"
+      }
+    },
+    {
+      "id": "week-05",
+      "title": {
+        "tr": "Web Güvenliği I — OWASP ve Klasik Açıklar",
+        "ar": "أمن الويب ١: OWASP والثغرات الأساسية"
+      }
+    },
+    {
+      "id": "week-06",
+      "title": {
+        "tr": "Web Güvenliği II — API ve Güvenli Geliştirme",
+        "ar": "أمن الويب ٢: واجهات API والتطوير الآمن"
+      }
+    },
+    {
+      "id": "week-07",
+      "title": {
+        "tr": "Ağ Güvenliği",
+        "ar": "أمن الشبكات"
+      }
+    },
+    {
+      "id": "week-08",
+      "title": {
+        "tr": "İşletim Sistemi ve Sistem Güvenliği",
+        "ar": "أمن أنظمة التشغيل والأنظمة"
+      }
+    },
+    {
+      "id": "week-09",
+      "title": {
+        "tr": "Kötücül Yazılım Analizi ve Savunma",
+        "ar": "تحليل البرمجيات الخبيثة والدفاع"
+      }
+    },
+    {
+      "id": "week-10",
+      "title": {
+        "tr": "Bulut, Konteyner ve Tedarik Zinciri Güvenliği",
+        "ar": "أمن السحابة والحاويات وسلسلة التوريد"
+      }
+    },
+    {
+      "id": "week-11",
+      "title": {
+        "tr": "Uygulamalı Kriptografi ve Mahremiyet",
+        "ar": "التشفير التطبيقي والخصوصية"
+      }
+    },
+    {
+      "id": "week-12",
+      "title": {
+        "tr": "Yapay Zekâ ve Güvenlik",
+        "ar": "الذكاء الاصطناعي والأمن"
+      }
+    },
+    {
+      "id": "week-13",
+      "title": {
+        "tr": "Saldırı ve Savunma Operasyonları",
+        "ar": "عمليات الهجوم والدفاع"
+      }
+    },
+    {
+      "id": "week-14",
+      "title": {
+        "tr": "Güvenlik Yönetişimi, Risk ve Uyum",
+        "ar": "حوكمة الأمن والمخاطر والامتثال"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "bsg-w01-teori-1-1-42",
+      "topicId": "week-01",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-1-42.pdf",
+      "slideCount": 42,
+      "sha256": "637247b15e9c2f239ae9d012373fcc2b83f7eaaa525907fcae5e083e3a90f128"
+    },
+    {
+      "id": "bsg-w01-teori-1-43-89",
+      "topicId": "week-01",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-43-89.pdf",
+      "slideCount": 47,
+      "sha256": "29489e38a2fc1aeffae47b199dc29d1de22e61f3944511d523fe64ca45a446db"
+    },
+    {
+      "id": "bsg-w02-teori-1-43-89",
+      "topicId": "week-02",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-43-89.pdf",
+      "slideCount": 47,
+      "sha256": "29489e38a2fc1aeffae47b199dc29d1de22e61f3944511d523fe64ca45a446db"
+    },
+    {
+      "id": "bsg-w02-teori-1-90-142",
+      "topicId": "week-02",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-90-142.pdf",
+      "slideCount": 53,
+      "sha256": "c5f2a855d23ae35adc6e6e7aee57d8873299b3e9e7be400d151f6daf615c899a"
+    },
+    {
+      "id": "bsg-w03-teori-1-143-178",
+      "topicId": "week-03",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-143-178.pdf",
+      "slideCount": 36,
+      "sha256": "8cb5eea00c9028a37af054d14a244731e10937e131e27e6148d92798e8a41a15"
+    },
+    {
+      "id": "bsg-w03-teori-1-90-142",
+      "topicId": "week-03",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-90-142.pdf",
+      "slideCount": 53,
+      "sha256": "c5f2a855d23ae35adc6e6e7aee57d8873299b3e9e7be400d151f6daf615c899a"
+    },
+    {
+      "id": "bsg-w04-teori-1-143-178",
+      "topicId": "week-04",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-143-178.pdf",
+      "slideCount": 36,
+      "sha256": "8cb5eea00c9028a37af054d14a244731e10937e131e27e6148d92798e8a41a15"
+    },
+    {
+      "id": "bsg-w04-teori-1-179-221",
+      "topicId": "week-04",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-179-221.pdf",
+      "slideCount": 43,
+      "sha256": "31177daace333b66843fb4dff996e5fb81ab3cfe225e47f8d5344b022a239309"
+    },
+    {
+      "id": "bsg-w05-teori-1-179-221",
+      "topicId": "week-05",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-179-221.pdf",
+      "slideCount": 43,
+      "sha256": "31177daace333b66843fb4dff996e5fb81ab3cfe225e47f8d5344b022a239309"
+    },
+    {
+      "id": "bsg-w05-teori-1-222-268",
+      "topicId": "week-05",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-222-268.pdf",
+      "slideCount": 47,
+      "sha256": "99f40be5fb66b4094f81d44b6feaf0fa6fae321e45e88f23e6e11f3998c86c87"
+    },
+    {
+      "id": "bsg-w06-teori-1-222-268",
+      "topicId": "week-06",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-222-268.pdf",
+      "slideCount": 47,
+      "sha256": "99f40be5fb66b4094f81d44b6feaf0fa6fae321e45e88f23e6e11f3998c86c87"
+    },
+    {
+      "id": "bsg-w06-teori-1-269-307",
+      "topicId": "week-06",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-269-307.pdf",
+      "slideCount": 39,
+      "sha256": "66f2d3c1ee2d7893909799f518fee114227247a8699389a3fea36c85c14cd2a4"
+    },
+    {
+      "id": "bsg-w07-teori-1-269-307",
+      "topicId": "week-07",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-269-307.pdf",
+      "slideCount": 39,
+      "sha256": "66f2d3c1ee2d7893909799f518fee114227247a8699389a3fea36c85c14cd2a4"
+    },
+    {
+      "id": "bsg-w07-teori-1-307-359",
+      "topicId": "week-07",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-307-359.pdf",
+      "slideCount": 53,
+      "sha256": "ffaf46f05a01818c2f768792f73e3b52c87f3b11a45accff54c27a2b5acde023"
+    },
+    {
+      "id": "bsg-w08-teori-1-307-359",
+      "topicId": "week-08",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-307-359.pdf",
+      "slideCount": 53,
+      "sha256": "ffaf46f05a01818c2f768792f73e3b52c87f3b11a45accff54c27a2b5acde023"
+    },
+    {
+      "id": "bsg-w08-teori-1-360-397",
+      "topicId": "week-08",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-360-397.pdf",
+      "slideCount": 38,
+      "sha256": "3ceee2cbdc2a3d6938fec49d4493d544927817e8890e41291940feefa8f5da4d"
+    },
+    {
+      "id": "bsg-w09-teori-1-360-397",
+      "topicId": "week-09",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-360-397.pdf",
+      "slideCount": 38,
+      "sha256": "3ceee2cbdc2a3d6938fec49d4493d544927817e8890e41291940feefa8f5da4d"
+    },
+    {
+      "id": "bsg-w09-teori-1-398-447",
+      "topicId": "week-09",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-398-447.pdf",
+      "slideCount": 50,
+      "sha256": "83dd6e9b091640f6c6a58041538067957ed4016d21013b1dbcca5db6ea9b2449"
+    },
+    {
+      "id": "bsg-w10-teori-1-398-447",
+      "topicId": "week-10",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-398-447.pdf",
+      "slideCount": 50,
+      "sha256": "83dd6e9b091640f6c6a58041538067957ed4016d21013b1dbcca5db6ea9b2449"
+    },
+    {
+      "id": "bsg-w10-teori-1-448-489",
+      "topicId": "week-10",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-448-489.pdf",
+      "slideCount": 42,
+      "sha256": "aa1c30111a1677ff3feda4f3a2ad685d34d2fd0d5de3e2e7881a9e42a430c6d5"
+    },
+    {
+      "id": "bsg-w11-teori-1-448-489",
+      "topicId": "week-11",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-448-489.pdf",
+      "slideCount": 42,
+      "sha256": "aa1c30111a1677ff3feda4f3a2ad685d34d2fd0d5de3e2e7881a9e42a430c6d5"
+    },
+    {
+      "id": "bsg-w11-teori-1-490-529",
+      "topicId": "week-11",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-490-529.pdf",
+      "slideCount": 40,
+      "sha256": "4ce2c521d32e9fe205dc5e4afd07aa7328c11dc60df01daee2126abf246b3f0d"
+    },
+    {
+      "id": "bsg-w12-teori-1-490-529",
+      "topicId": "week-12",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-490-529.pdf",
+      "slideCount": 40,
+      "sha256": "4ce2c521d32e9fe205dc5e4afd07aa7328c11dc60df01daee2126abf246b3f0d"
+    },
+    {
+      "id": "bsg-w12-teori-1-530-632",
+      "topicId": "week-12",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-530-632.pdf",
+      "slideCount": 103,
+      "sha256": "c186531e401068adc2531003058b9ff2bd4870ec2c013dd644c02b69c8b57efa"
+    },
+    {
+      "id": "bsg-w13-teori-1-530-632",
+      "topicId": "week-13",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-530-632.pdf",
+      "slideCount": 103,
+      "sha256": "c186531e401068adc2531003058b9ff2bd4870ec2c013dd644c02b69c8b57efa"
+    },
+    {
+      "id": "bsg-w14-teori-1-530-632",
+      "topicId": "week-14",
+      "kind": "secondary-notes",
+      "title": "Bilgi Sistemleri ve Güvenliği — Teori Ders Notları · teori-1-530-632.pdf",
+      "slideCount": 103,
+      "sha256": "c186531e401068adc2531003058b9ff2bd4870ec2c013dd644c02b69c8b57efa"
+    }
+  ]
+}

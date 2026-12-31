@@ -1,0 +1,505 @@
+[
+  {
+    "id": "bsg-w07-q01",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "basic",
+    "question": "Dört katmanlı TCP/IP modelinde ARP hangi katmanda yer alır?",
+    "choices": [
+      "Taşıma katmanı",
+      "Uygulama katmanı",
+      "Ağ erişimi katmanı",
+      "İnternet katmanı",
+      "Oturum (session) katmanı"
+    ],
+    "correctIndex": 2,
+    "explanation": "TCP/IP görünümünde ağ erişimi katmanı Ethernet, ARP ve Wi‑Fi’yi kapsar. İnternet katmanı IP ve ICMP içindir; oturum katmanı ise TCP/IP’de değil, OSI modelinde bulunur.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [13, 14, 15, 16, 17, 18]
+    }
+  },
+  {
+    "id": "bsg-w07-q02",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "intermediate",
+    "question": "Bir paket uç hedefe giderken bir yönlendiriciden geçiyor (NAT yok). Hangisi doğrudur?",
+    "choices": [
+      "MAC adresleri bağlantı başına değişir; IP hedefi normalde uç hedefi gösterir",
+      "IP hedef adresi her atlamada bir sonraki yönlendiricinin adresiyle değiştirilir",
+      "MAC adresleri uçtan uca sabit kalır; IP adresleri her atlamada değişir",
+      "Yönlendirici Ethernet çerçevesini hiç değiştirmeden bir sonraki bağlantıya iletir",
+      "TCP port numaraları her yönlendiricide yeniden atanarak paket iletilir"
+    ],
+    "correctIndex": 0,
+    "explanation": "Yönlendirici bir sonraki bağlantı için Ethernet çerçevesini yeniden kurar, bu yüzden MAC adresleri bağlantı başına değişir; IP hedefi ise normalde uç hedefi gösterir. NAT gibi dönüşümler bunun istisnasıdır.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [13, 14, 15, 16, 17, 18]
+    }
+  },
+  {
+    "id": "bsg-w07-q03",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "basic",
+    "question": "TCP üçlü el sıkışmasında istemci SYN ile seq=x gönderdikten sonra sunucunun SYN‑ACK yanıtı ne taşır?",
+    "choices": [
+      "seq=x+1 ve ack=y",
+      "seq=y ve ack=y+1",
+      "Sıra numarası olmadan yalnızca ack=x",
+      "seq=x ve ack=x+1",
+      "seq=y ve ack=x+1"
+    ],
+    "correctIndex": 4,
+    "explanation": "Akış SYN(seq=x) → SYN‑ACK(seq=y, ack=x+1) → ACK(ack=y+1) şeklindedir. Sunucu kendi başlangıç numarası y’yi yollar ve istemcinin x’ini x+1 ile onaylar.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [18, 19, 20, 21, 22, 23]
+    }
+  },
+  {
+    "id": "bsg-w07-q04",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "intermediate",
+    "question": "SYN cookies, SYN flood saldırısına karşı nasıl çalışır?",
+    "choices": [
+      "Gelen her SYN için backlog kuyruğunun boyutunu otomatik olarak iki katına çıkarır",
+      "İlk SYN’de durum ayırmaz; anahtarlı doğrulamayı SYN‑ACK sıra numarasına kodlar",
+      "Sahte kaynak adresli paketleri internet sağlayıcısının çıkışında filtreleyerek durdurur",
+      "Bağlantıyı TLS ile şifreleyerek sahte SYN paketlerini meşru olanlardan ayırt eder",
+      "İstemcinin tarayıcısına HTTP çerezi yerleştirip sonraki bağlantı isteklerini doğrular"
+    ],
+    "correctIndex": 1,
+    "explanation": "SYN cookie, ilk SYN için bağlantı kaydı ayırmaz; son ACK gelince cookie’yi yeniden hesaplar ve geçerliyse kaydı açar. Sağlayıcı çıkışında sahte kaynak filtreleme ise BCP 38’dir, SYN cookie değildir.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [18, 19, 20, 21, 22, 23]
+    }
+  },
+  {
+    "id": "bsg-w07-q05",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "basic",
+    "question": "Bir saldırgan kafe ağında kurbana “ağ geçidinin IP’si benim MAC’imde”, ağ geçidine de “kurbanın IP’si benim MAC’imde” diye sahte duyurular gönderiyor. Bu hangi saldırıdır?",
+    "choices": [
+      "MAC flooding (CAM taşırma)",
+      "DNS önbellek zehirleme",
+      "VLAN hopping",
+      "ARP zehirleme ile MITM",
+      "SYN flood"
+    ],
+    "correctIndex": 3,
+    "explanation": "İki yönlü sahte IP–MAC eşleşmesi duyurmak ARP zehirlemedir ve trafiği saldırgan üzerinden geçirerek MITM konumu oluşturur. Bunun için saldırganın aynı yerel yayın alanında bulunması gerekir.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [23, 24, 25, 26]
+    }
+  },
+  {
+    "id": "bsg-w07-q06",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "advanced",
+    "question": "MAC flooding ile CAM tablosu sahte adreslerle doldurulduğunda birçok anahtar nasıl davranır ve uygun kontrol nedir?",
+    "choices": [
+      "Tüm portlarını kapatır; kontrol olarak DHCP snooping etkinleştirilir",
+      "Çerçeveleri yalnızca trunk portuna yollar; kontrol olarak DTP kapatılmasıdır",
+      "ARP önbelleğini temizler; kontrol olarak statik ARP kullanılır",
+      "Bilinmeyen unicast’ı tüm portlara taşır; kontrol port başına MAC sınırıdır",
+      "Yalnızca yayın çerçevelerini düşürür; kontrol olarak DNSSEC kullanılır"
+    ],
+    "correctIndex": 3,
+    "explanation": "CAM dolunca birçok anahtar fail‑open davranıp hedefi tabloda olmayan unicast çerçeveleri hub gibi tüm portlara taşır; bu dinlemeye imkân verir. Kontrol, port security ile port başına MAC sınırıdır.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [23, 24, 25, 26]
+    }
+  },
+  {
+    "id": "bsg-w07-q07",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "basic",
+    "question": "DNSSEC hangi güvenlik hedefini sağlar?",
+    "choices": [
+      "DNS sorgularını şifreleyerek ağdaki gözlemciden gizler",
+      "Yanıt bütünlüğünü ve kaynağını imza zinciriyle doğrular",
+      "Bağlanılan IP adresini ağ üzerindeki gözlemciden gizler",
+      "DNS sunucusunu hacimsel DDoS saldırılarına karşı korur",
+      "Sorguları 853 portunda TLS ile taşıyarak koruma sağlar"
+    ],
+    "correctIndex": 1,
+    "explanation": "DNSSEC imza zinciriyle kayıtların bütünlüğünü ve kaynağını doğrular; gizlilik sağlamaz. Sorguyu şifrelemek DoT/DoH’un işidir.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [26, 27, 28, 29]
+    }
+  },
+  {
+    "id": "bsg-w07-q08",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "intermediate",
+    "question": "DNSSEC’te DS kaydı neyi ifade eder?",
+    "choices": [
+      "Alt bölge KSK DNSKEY’inin üst bölgede saklanan özeti",
+      "Bölgedeki bir kayıt kümesi üzerine atılmış imza",
+      "Resolver’ın veriyi doğruladığını gösteren yanıt bayrağı",
+      "Bir adın bulunmadığına dair imzalı yokluk kanıtı",
+      "Kök bölgenin trust anchor’ının şifrelenmiş bir kopyası"
+    ],
+    "correctIndex": 0,
+    "explanation": "DS, alt bölgenin KSK DNSKEY’inin hash’idir ve üst bölgede saklanıp imzalanarak güven zincirini alt bölgeye bağlar. Kayıt kümesi imzası RRSIG, doğrulama bayrağı `ad`, yokluk kanıtı NSEC/NSEC3’tür.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [26, 27, 28, 29]
+    }
+  },
+  {
+    "id": "bsg-w07-q09",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "advanced",
+    "question": "Kaminsky’nin 2008’de ortaya koyduğu DNS önbellek zehirleme yönteminin ayırt edici yanı nedir?",
+    "choices": [
+      "Authoritative sunucunun özel anahtarını çalıp sahte RRSIG imzaları üretmesi ve yayması",
+      "DoH trafiğini engelleyip istemciyi şifresiz klasik DNS kullanmaya zorlaması",
+      "Kurbanın hosts dosyasını zararlı yazılımla değiştirip alan adlarını yönlendirmesi",
+      "Resolver’ı tek bir sorgu ve sabit sorgu kimliğiyle yalnızca bir kez zehirlemesi",
+      "Rastgele alt alan sorgularıyla yarışı yineleyip sahte NS/glue ile alanı hedeflemesi"
+    ],
+    "correctIndex": 4,
+    "explanation": "Kaminsky yöntemi çözümleyiciyi rastgele alt alan adlarıyla tekrar tekrar yeni sorgu yapmaya zorlayıp sahte NS/glue kayıtlarıyla alanın yetkili yönlendirmesini etkilemeyi amaçlar. Kaynak port rastgeleleştirme tahmini zorlaştırdı; kalıcı çözüm DNSSEC’tir.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [26, 27, 28, 29]
+    },
+    "clarificationAr": "الفكرة: تكرار السباق عبر نطاقات فرعية عشوائية جديدة في كل مرة، وحقن سجلات NS/glue مزيفة للسيطرة على النطاق كله وليس على اسم واحد فقط."
+  },
+  {
+    "id": "bsg-w07-q10",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "basic",
+    "question": "BPF capture filter ile Wireshark display filter arasındaki fark nedir?",
+    "choices": [
+      "İkisi aynı sözdizimini kullanır; aralarındaki tek fark menüdeki yerleridir",
+      "Display filter yakalanacak paketleri, capture filter ekranda görüneni belirler",
+      "Capture filter yakalarken süzer; display filter kayıttaki alanlarda arar",
+      "Capture filter yalnızca TLS trafiğini, display filter yalnızca HTTP’yi işler",
+      "Display filter eşleşmeyen paketleri dosyadan kalıcı olarak silip kaydı küçültür"
+    ],
+    "correctIndex": 2,
+    "explanation": "Capture filter paket yakalanırken ve dosyaya yazılmadan önce kapsamı daraltır; display filter mevcut yakalamada `http.request.method` gibi çözülmüş alanları arar. Dilleri ve kullanım zamanları farklıdır.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [29, 30, 31]
+    }
+  },
+  {
+    "id": "bsg-w07-q11",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "intermediate",
+    "question": "Switch’e kablolu bağlı bir dizüstünde ağ arayüzü promiscuous mode’a alınıyor; başka hiçbir işlem yapılmıyor. Hangisi doğrudur?",
+    "choices": [
+      "Switch’in başka porta gönderdiği unicast trafik kendiliğinden bu arayüze gelmez",
+      "Aynı switch’teki tüm kullanıcıların unicast trafiği otomatik olarak görünür hale gelir",
+      "TLS ile şifrelenmiş içerik bu kip sayesinde açık metin olarak okunabilir",
+      "Arayüz havadaki kablosuz çerçeveleri monitor mode gibi yakalamaya başlar",
+      "Bu kip ağa sahte ARP paketleri ekleyerek otomatik olarak aktif dinleme yapar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Promiscuous mode switch yalıtımını kaldırmaz; switch unicast’ı hedef MAC’in portuna iletir. Başkasının trafiğini görmek çoğu zaman ARP poisoning gibi aktif bir konum gerektirir.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [29, 30, 31]
+    }
+  },
+  {
+    "id": "bsg-w07-q12",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "basic",
+    "question": "`nmap -sS` taramasında hedef port gönderilen SYN’e RST ile yanıt veriyor. Bu sonuç neyle uyumludur?",
+    "choices": [
+      "Port açıktır ve bir servis dinlemektedir",
+      "Port kesinlikle güvenlik duvarıyla filtrelenmiştir",
+      "Port kapalıdır",
+      "Hedef host tamamen kapalıdır",
+      "Servis sürümü bir CVE ile eşleşmiştir"
+    ],
+    "correctIndex": 2,
+    "explanation": "`-sS`’te SYN‑ACK açık portla, RST kapalı portla uyumludur; yanıtsızlık ise filtreleme veya paket kaybı olabilir.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [31, 32, 33]
+    }
+  },
+  {
+    "id": "bsg-w07-q13",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "advanced",
+    "question": "`nmap -sU` taramasında bir UDP portundan hiçbir yanıt gelmiyor. Nmap bunu nasıl raporlar ve neden?",
+    "choices": [
+      "closed; çünkü kapalı UDP portu hiçbir zaman herhangi bir yanıt vermez",
+      "open; çünkü UDP’de yanıtsızlık her zaman açık port demektir",
+      "filtered; çünkü sessizlik her zaman bir güvenlik duvarını gösterir",
+      "host down; çünkü yanıt gelmemesi hostun kapalı olduğunu kesin kanıtlar",
+      "open|filtered; çünkü açık port da filtrelenmiş port da sessiz kalabilir"
+    ],
+    "correctIndex": 4,
+    "explanation": "Kapalı UDP portu genellikle ICMP port unreachable (tip 3, kod 3) döndürür; yanıt gelmemesi ise açık ya da filtrelenmiş olabileceğinden `open|filtered` raporlanır.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [31, 32, 33]
+    },
+    "clarificationAr": "المنفذ المغلق يرد عادة برسالة ICMP port unreachable، أما الصمت فلا يميّز بين مفتوح ومُرشَّح."
+  },
+  {
+    "id": "bsg-w07-q14",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "basic",
+    "question": "Bağlantı durumunu izleyerek içeriden başlatılmış bir bağlantının dönüş paketini beklenmeyen dış paketten ayırabilen güvenlik duvarı türü hangisidir?",
+    "choices": [
+      "Durumsuz paket filtre",
+      "WAF",
+      "NAT",
+      "Stateful firewall",
+      "Anomali tabanlı IDS"
+    ],
+    "correctIndex": 3,
+    "explanation": "Stateful firewall bağlantı durumunu izler. Paket filtre her paketi bağlamdan bağımsız değerlendirir; WAF ise HTTP uygulama katmanına bakar.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [33, 34, 35, 36]
+    }
+  },
+  {
+    "id": "bsg-w07-q15",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "intermediate",
+    "question": "Bir saldırgan internete açık web sunucusunu ele geçirip kurum içindeki veritabanlarına yayılmaya çalışıyor. Bu yanal hareketi en doğrudan sınırlayan önlem hangisidir?",
+    "choices": [
+      "Web sunucusunun adresini NAT ile dış dünyadan gizlemek",
+      "DMZ/iç güvenlik duvarıyla yalnız gerekli akışları açmak",
+      "İç ağdaki tüm trafiği uçtan uca TLS ile şifrelemek",
+      "Kurumdaki tüm DNS sorgularını DoH ile taşımak",
+      "Kablosuz ağı WPA3‑Personal’a geçirip parolayı güçlendirmek"
+    ],
+    "correctIndex": 1,
+    "explanation": "Segmentasyon ele geçirilen sunucudan yanal hareketi zorlaştırır; DMZ’den hassas veritabanlarına yalnızca gerekli akışlar açılır. NAT bir güvenlik duvarı politikası değildir, şifreleme de erişimi kısıtlamaz.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [33, 34, 35, 36]
+    }
+  },
+  {
+    "id": "bsg-w07-q16",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "basic",
+    "question": "IDS ile IPS arasındaki temel fark nedir?",
+    "choices": [
+      "IDS yalnızca şifreli trafiği, IPS yalnızca açık metin trafiği inceler",
+      "IPS hiçbir zaman yanlış pozitif üretmez, IDS ise sık üretir",
+      "IDS inline durur, IPS ise yalnızca trafiğin kopyasını izler",
+      "IDS her zaman anomali tabanlı, IPS her zaman imza tabanlıdır",
+      "IDS izleyip alarm verir; IPS inline durup trafiği engelleyebilir"
+    ],
+    "correctIndex": 4,
+    "explanation": "IDS izler ve alarm verir; IPS akış üzerinde inline durur ve eşleşen trafiği engelleyebilir. IPS’in yanlış pozitifi meşru trafiği kesebileceği için engelleme politikası dikkatle ayarlanır.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [36, 37, 38]
+    }
+  },
+  {
+    "id": "bsg-w07-q17",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "intermediate",
+    "question": "Bir Snort kuralı aynı kaynaktan 30 saniyede 5 SSH SYN denemesinde alarm veriyor. Saldırgan denemelerini bu eşiğin altında kalacak kadar yavaşlatıyor. Hangi yaklaşım bu durumu yakalamaya en çok yardım eder?",
+    "choices": [
+      "Kuralda `alert` yerine `drop` eylemi yazıp trafiği engellemek",
+      "Uzun zaman penceresi, hesap düzeyi olaylar ve anomali analizi",
+      "Kuralın `sid` kimlik numarasını yeni bir değerle değiştirmek",
+      "Kuraldaki hedef portu 22 yerine 2222 olarak değiştirmek",
+      "Kuralın `rev` revizyon değerini bir artırıp yeniden yüklemek"
+    ],
+    "correctIndex": 1,
+    "explanation": "Low‑and‑slow deneme kısa eşiğin altında kalır; daha uzun pencere, hesap düzeyinde olaylar ve anomali analizi yararlıdır. `drop` yalnızca eşleşen trafiği engeller, eşik altı trafik yine eşleşmez; `sid`/`rev` ise kimlik ve revizyon alanlarıdır.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [36, 37, 38]
+    }
+  },
+  {
+    "id": "bsg-w07-q18",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "intermediate",
+    "question": "IPsec’te AH ile ESP arasındaki fark hangisidir?",
+    "choices": [
+      "AH şifreleme sağlar; ESP yalnızca bütünlük sağlar ve hiç şifrelemez",
+      "AH ve ESP yalnızca anahtar değişimi yapar; korumayı IKE sağlar",
+      "ESP yalnızca transport modunda, AH yalnızca tunnel modunda kullanılabilir",
+      "AH bütünlük/kaynak doğrular, şifrelemez; ESP şifreleme de sağlayabilir",
+      "AH NAT arkasında sorunsuz çalışır; ESP ise NAT ile her zaman bozulur"
+    ],
+    "correctIndex": 3,
+    "explanation": "AH bütünlük ve kaynak doğrulaması sağlar, şifrelemez; ESP şifreleme ile bütünlük/kimlik doğrulamayı birlikte sağlayabilir. AH dış IP başlığının değişmez alanlarını da doğruladığı için NAT ile bozulur.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [38, 39]
+    }
+  },
+  {
+    "id": "bsg-w07-q19",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "intermediate",
+    "question": "WireGuard yapılandırmasında bir peer için `AllowedIPs = 0.0.0.0/0` yazılması ne anlama gelir?",
+    "choices": [
+      "Tüm IPv4 trafiği tünele yönlendirilir (full tunnel)",
+      "Yalnızca kurum alt ağı tünele gönderilir (split tunnel)",
+      "Peer’in açık anahtarı doğrulanmadan bağlantı kabul edilir",
+      "Tünel şifrelemesi kapatılır ve trafik düz metin geçer",
+      "Bu peer’den gelen hiçbir trafik kabul edilmez"
+    ],
+    "correctIndex": 0,
+    "explanation": "`0.0.0.0/0` tüm IPv4 trafiğini tünele gönderir (full tunnel); yalnızca kurum alt ağını yazmak split tunnel’dır. AllowedIPs, cryptokey routing ile anahtarı izinli adres aralıklarına bağlar.",
+    "source": {
+      "id": "bsg-w07-teori-1-269-307",
+      "slides": [38, 39]
+    }
+  },
+  {
+    "id": "bsg-w07-q20",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "basic",
+    "question": "WPA2‑Personal ev ağında PMK nasıl elde edilir?",
+    "choices": [
+      "Erişim noktası parolayı açık metin olarak istemciye gönderir",
+      "ANonce ve SNonce kullanılarak PRF ile türetilir",
+      "Parola ve SSID’den PBKDF2 ile türetilir; havadan gönderilmez",
+      "RC4 ve kısa IV ile her pakette yeniden üretilir",
+      "Her bağlantıda SAE/Dragonfly ile müzakere edilir"
+    ],
+    "correctIndex": 2,
+    "explanation": "WPA2‑Personal’da PMK parola ve SSID’den PBKDF2 ile türetilir ve havadan gönderilmez. ANonce/SNonce ile PRF’den türetilen anahtar PTK’dir; SAE ise WPA3’e aittir.",
+    "source": {
+      "id": "bsg-w07-teori-1-307-359",
+      "slides": [3, 4, 5]
+    }
+  },
+  {
+    "id": "bsg-w07-q21",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "advanced",
+    "question": "KRACK saldırısı ile ilgili hangisi doğrudur?",
+    "choices": [
+      "WPA2’de kullanılan şifre algoritmasını matematiksel olarak kırar",
+      "3. mesajı yeniden oynatarak bazı istemcilerde nonce sayacını sıfırlatır",
+      "WPA2 kullanan her cihazın tüm trafiğini yama durumundan bağımsız olarak açar",
+      "Yakalanan el sıkışmadan çevrimdışı sözlük denemesiyle parolayı bulur",
+      "Yalnızca WEP’in RC4 ve tekrarlı IV zayıflığından yararlanır"
+    ],
+    "correctIndex": 1,
+    "explanation": "KRACK algoritmayı kırmaz; üçüncü mesajın yeniden oynatılmasıyla bazı istemcilerin anahtarı tekrar kurup nonce sayacını sıfırlamasını hedefler ve anahtar/nonce tekrarına yol açar. Etki istemci uygulamasına ve yamalara bağlıdır.",
+    "source": {
+      "id": "bsg-w07-teori-1-307-359",
+      "slides": [3, 4, 5]
+    }
+  },
+  {
+    "id": "bsg-w07-q22",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "intermediate",
+    "question": "Saldırgan kurbanın IP’sini kaynak olarak yazarak 20 Mbit/s sorgu trafiği üretiyor; yanlış yapılandırılmış servis yaklaşık 50 kat büyük yanıt veriyor. Kurbana yönelen yaklaşık trafik nedir?",
+    "choices": [
+      "Yaklaşık 70 Mbit/s",
+      "Yaklaşık 400 Mbit/s",
+      "Yaklaşık 0,4 Mbit/s",
+      "Yaklaşık 10 Gbit/s",
+      "Yaklaşık 1 Gbit/s"
+    ],
+    "correctIndex": 4,
+    "explanation": "Amplifikasyonda 20 Mbit/s × 50 ≈ 1000 Mbit/s, yani yaklaşık 1 Gbit/s hedef trafiği oluşur. 70 toplama, 0,4 ise bölme hatasıdır.",
+    "source": {
+      "id": "bsg-w07-teori-1-307-359",
+      "slides": [5, 6, 7]
+    }
+  },
+  {
+    "id": "bsg-w07-q23",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "basic",
+    "question": "SYN flood hangi DDoS sınıfına girer?",
+    "choices": [
+      "Protokol saldırısı (bağlantı/durum tablosu)",
+      "Hacimsel saldırı (bant genişliğini doldurma)",
+      "Uygulama saldırısı (pahalı HTTP işlemleri)",
+      "Amplifikasyon saldırısı (büyük UDP yanıtı)",
+      "Katman 2 saldırısı (CAM tablosu)"
+    ],
+    "correctIndex": 0,
+    "explanation": "SYN flood ağ cihazının bağlantı durumu kaynaklarını tükettiği için protokol saldırısıdır. UDP flood ve amplification ise bant genişliğini dolduran hacimsel saldırılardır.",
+    "source": {
+      "id": "bsg-w07-teori-1-307-359",
+      "slides": [5, 6, 7]
+    }
+  },
+  {
+    "id": "bsg-w07-q24",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "intermediate",
+    "question": "Ağ güvenliği kontrollerinin kapsamıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "choices": [
+      "DNSSEC imza zincirini doğrular, DNS sorgusunu şifrelemez",
+      "NAT adres çevirisidir, tam bir erişim politikası değildir",
+      "VPN, cihazdan hedef web sunucusuna kadar tüm yolu korur",
+      "Şifreleme gizlilik ve bütünlük sağlar, DoS’u önlemez",
+      "Segmentasyon içeri sızmış saldırganın yanal hareketini sınırlar"
+    ],
+    "correctIndex": 2,
+    "explanation": "VPN yalnızca cihaz ile VPN sunucusu arasını korur; sonrası için HTTPS gibi uçtan uca koruma gerekir. Diğer ifadeler dersteki kapsam düzeltmeleriyle uyumludur.",
+    "source": {
+      "id": "bsg-w07-teori-1-307-359",
+      "slides": [7, 8]
+    }
+  },
+  {
+    "id": "bsg-w07-q25",
+    "courseId": "information-systems-security",
+    "topicId": "week-07",
+    "difficulty": "advanced",
+    "question": "Çözümlü örneklerdeki katman eşlemesine göre hangisi doğrudur?",
+    "choices": [
+      "SYN flood–internet; ARP zehirleme–taşıma; DNS zehirleme–uygulama; IP spoofing–ağ erişimi",
+      "SYN flood–taşıma; ARP zehirleme–internet; DNS zehirleme–taşıma; IP spoofing–uygulama",
+      "SYN flood–uygulama; ARP zehirleme–ağ erişimi; DNS zehirleme–internet; IP spoofing–taşıma",
+      "SYN flood–taşıma; ARP zehirleme–ağ erişimi; DNS zehirleme–uygulama; IP spoofing–internet",
+      "SYN flood–taşıma; ARP zehirleme–ağ erişimi; DNS zehirleme–internet; IP spoofing–uygulama"
+    ],
+    "correctIndex": 3,
+    "explanation": "SYN flood TCP durumunu hedeflediği için taşıma, ARP zehirleme ağ erişimi, DNS zehirleme uygulama, kaynak IP sahteciliği ise internet katmanına eşlenir.",
+    "source": {
+      "id": "bsg-w07-teori-1-307-359",
+      "slides": [8, 9, 10, 11, 12]
+    },
+    "clarificationAr": "SYN flood ← النقل، ARP ← الوصول للشبكة، DNS ← التطبيق، تزوير عنوان IP ← طبقة الإنترنت."
+  }
+]

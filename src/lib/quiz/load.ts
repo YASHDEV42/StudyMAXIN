@@ -4,6 +4,11 @@ import { publishAuditedBank } from "./audit";
 import { operatingSystemsId, validateBank } from "./bank";
 import { loadSoftwareDesignBank } from "./software-design";
 
+const auditFiles: Record<string, string> = {
+  [operatingSystemsId]: "quiz-audit.json",
+  "information-systems-security": "bsg-quiz-audit.json",
+};
+
 export async function loadQuizBank(
   root = join(process.cwd(), "content", "quiz"),
   auditPath?: string,
@@ -31,9 +36,7 @@ export async function loadQuizBank(
         join(
           process.cwd(),
           "docs",
-          courseId === operatingSystemsId
-            ? "quiz-audit.json"
-            : "database-quiz-audit.json",
+          auditFiles[courseId] ?? "database-quiz-audit.json",
         ),
       "utf8",
     ).then((raw): unknown => JSON.parse(raw)),

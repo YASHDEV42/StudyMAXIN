@@ -1,0 +1,559 @@
+[
+  {
+    "id": "bsg-w12-q01",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "basic",
+    "question": "Çekişmeli makine öğrenmesini klasik güvenlik saldırılarından ayıran temel fark hangisidir?",
+    "choices": [
+      "Saldırının yalnızca beyaz kutu erişimiyle yapılabilmesi",
+      "Saldırıların yalnızca eğitim aşamasında gerçekleşmesi",
+      "Hedefin her zaman modeli çalıştıran sunucudaki bellek taşması olması",
+      "Hedefin bir kod açığı değil, modelin öğrenilmiş davranışı olması",
+      "Savunmanın yalnızca güçlü şifrelemeyle sağlanabilmesi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Çekişmeli ML modeli yanıltma, çalma veya gizli bilgi çıkarma saldırılarını inceler; saldırı kodun mantığına değil, \"istatistiğin çatlaklarına\" yani öğrenilmiş davranışa yönelir.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [12, 13, 14, 15, 16, 17]
+    }
+  },
+  {
+    "id": "bsg-w12-q02",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "intermediate",
+    "question": "Gradyan inişiyle model eğitimi ile gradyan tabanlı çekişmeli saldırı arasındaki fark için hangisi doğrudur?",
+    "choices": [
+      "Eğitimde girdi değişir; saldırıda parametreler kaybı artıracak yönde güncellenir",
+      "Eğitimde parametreler kaybı azaltır; saldırıda model sabitken girdi kaybı artıracak yönde oynatılır",
+      "İkisinde de parametreler değişir; yalnızca öğrenme hızları birbirinden farklıdır",
+      "Saldırıda kaybın parametrelere göre gradyanı kullanılıp ağırlıklar sıfırlanır",
+      "Saldırı gradyan kullanmaz; girdiye yalnızca rastgele gürültü ekleyerek çalışır"
+    ],
+    "correctIndex": 1,
+    "explanation": "Eğitimde girdi sabittir ve parametreler ∇θJ'nin tersine güncellenir; saldırıda model sabittir ve ∇ₓJ kullanılarak girdi kaybı büyütecek yönde değiştirilir. Modeli eğiten matematik onu kandırmak için de kullanılır.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [12, 13, 14, 15, 16, 17]
+    }
+  },
+  {
+    "id": "bsg-w12-q03",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "basic",
+    "question": "Bir saldırgan bir bulut YZ hizmetine yalnızca sıradan bir müşteri gibi sorgu gönderip yanıt alabiliyor; mimariyi ve ağırlıkları bilmiyor. Bu hangi erişim düzeyidir?",
+    "choices": [
+      "Beyaz kutu",
+      "Gri kutu",
+      "Eğitim aşaması erişimi",
+      "Tam gradyan erişimi",
+      "Kara kutu"
+    ],
+    "correctIndex": 4,
+    "explanation": "Kara kutu saldırgan yalnızca sorgu–yanıt arayüzünü görür. Beyaz kutuda mimari, ağırlıklar ve gradyanlar; gri kutuda ise mimari veya eğitim verisinin bir kısmı bilinir.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [17, 18, 19]
+    }
+  },
+  {
+    "id": "bsg-w12-q04",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "advanced",
+    "question": "\"Modelimin ağırlıkları gizli, bu yüzden çekişmeli örneklere karşı güvendeyim\" iddiası neden zayıftır?",
+    "choices": [
+      "Vekil modelde üretilen örnek aktarılabilirlik sayesinde hedefi de kandırabilir",
+      "Ağırlıklar her sorgu yanıtıyla birlikte kendiliğinden sızdırılır",
+      "Çekişmeli örnekler yalnızca kara kutu modellerde etkili olur",
+      "Gizli tutulan ağırlıklar eğitim verisinin zehirlenmesini kolaylaştırır",
+      "MITRE ATLAS ağırlıkların herkese açık yayımlanmasını zorunlu kılar"
+    ],
+    "correctIndex": 0,
+    "explanation": "Aktarılabilirlik nedeniyle saldırgan hedefe hiç erişmeden kendi vekil (surrogate) modelinde saldırı üretip hedefe taşıyabilir; bu yüzden kara kutu savunması beklenenden zordur.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [17, 18, 19]
+    }
+  },
+  {
+    "id": "bsg-w12-q05",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "intermediate",
+    "question": "x = [0,50; 0,50; 0,50], ∇ₓJ = [0,8; −0,3; 0,1] ve ε = 0,1 için hedefsiz FGSM ile elde edilen x' hangisidir?",
+    "choices": [
+      "[0,58; 0,47; 0,51]",
+      "[0,40; 0,60; 0,40]",
+      "[0,60; 0,40; 0,60]",
+      "[0,60; 0,40; 0,50]",
+      "[0,60; 0,60; 0,60]"
+    ],
+    "correctIndex": 2,
+    "explanation": "sign(∇ₓJ) = [+1, −1, +1] olduğundan δ = [0,1; −0,1; 0,1] ve x' = [0,60; 0,40; 0,60] olur. Gradyanı küçük olan üçüncü piksel de tam ε kadar itilir, çünkü L∞ kısıtında önemli olan büyüklük değil yöndür.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [19, 20, 21, 22, 23, 24]
+    },
+    "clarificationAr": "في FGSM نأخذ إشارة التدرّج فقط، فكل بكسل يتحرك بمقدار ε كاملاً في اتجاه الإشارة مهما كان مقدار التدرّج صغيراً."
+  },
+  {
+    "id": "bsg-w12-q06",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "advanced",
+    "question": "PGD saldırısının FGSM'e göre özellikleriyle ilgili hangisi yanlıştır?",
+    "choices": [
+      "Küçük α adımlarını yineleyerek doğrusallaştırma hatasından kurtulur",
+      "Her adımda girdiyi ε-topuna geri yansıtarak bütçeyi korur",
+      "Tek bir geri yayılımla sonuç verdiği için FGSM'den daha hızlıdır",
+      "Rastgele başlangıçla kaybın farklı tepelerini keşfeder",
+      "Savunmaları sınamada fiilî standart kabul edilir"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tek geri yayılımla çalışan \"hızlı\" yöntem FGSM'dir; PGD çok adımlı ve yinelemelidir. Bu yüzden yalnızca FGSM'e dayanarak \"dayanıklı\" demek sahte güven verir.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [19, 20, 21, 22, 23, 24]
+    }
+  },
+  {
+    "id": "bsg-w12-q07",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "intermediate",
+    "question": "Madry'nin çekişmeli eğitim formülasyonu min_θ E[max_{‖δ‖∞≤ε} J(θ, x+δ, y)] için hangisi doğrudur?",
+    "choices": [
+      "İçteki max en kötü δ'yı arayan saldırganı, dıştaki min modeli güncelleyen savunanı temsil eder",
+      "İçteki max modeli güncelleyen savunanı, dıştaki min en kötü δ'yı arayan saldırganı temsil eder",
+      "İçteki max öğrenme hızını, dıştaki min ise izin verilen ε bütçesini temsil eder",
+      "İçteki max temiz doğruluğu, dıştaki min ise çekişmeli doğruluğu temsil eder",
+      "İçteki max gradyan maskelemeyi, dıştaki min ise sertifikalı yarıçapı temsil eder"
+    ],
+    "correctIndex": 0,
+    "explanation": "İç oyunda saldırgan en kötü çekişmeli örneği (pratikte PGD ile) bulur, dış oyunda model bu örnek üzerindeki kaybı azaltacak şekilde güncellenir.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [24, 25]
+    }
+  },
+  {
+    "id": "bsg-w12-q08",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "advanced",
+    "question": "Savunucu damıtma (defensive distillation) neden sonunda başarısız bir savunma sayıldı?",
+    "choices": [
+      "Temiz verideki doğruluğu neredeyse sıfıra indirdi",
+      "Yalnızca fiziksel dünyadaki saldırılara karşı çalıştı",
+      "Kanıtlanabilir yarıçap hesabı aşırı pahalıydı",
+      "Gradyanı yok etmedi, gizledi; uyarlanmış C&W saldırısıyla kırıldı",
+      "Eğitim verisinin zehirlenmesine kapı açtı"
+    ],
+    "correctIndex": 3,
+    "explanation": "Yüksek sıcaklıklı softmax gradyanları küçülterek FGSM'i zorlaştırdı ama Carlini ve Wagner, logit'ler üzerinden çalışan uyarlanmış saldırıyla savunmayı kırdı. Bu, gradyan maskelemenin sahte güvenlik olduğunu gösterir.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [24, 25]
+    }
+  },
+  {
+    "id": "bsg-w12-q09",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "basic",
+    "question": "Bir saldırgan spam filtresinin eğitim verisindeki spam örneklerinin %10'unu kasıtlı olarak \"normal\" diye etiketliyor. Bu saldırının adı nedir?",
+    "choices": [
+      "Üyelik çıkarımı (membership inference)",
+      "Etiket ters çevirme (label flipping)",
+      "Model tersine çevirme (model inversion)",
+      "Gradyan maskeleme (gradient masking)",
+      "Model çalma (model extraction)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Etiket ters çevirme, veri zehirlemenin en basit ve klasik biçimidir; etkisi genellikle zehir oranıyla orantılıdır ve filtre ilgili sinyale körleşir.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [26, 27, 28, 29]
+    }
+  },
+  {
+    "id": "bsg-w12-q10",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "intermediate",
+    "question": "BadNets tarzı arka kapılı bir model temiz test kümesinde neden normal doğruluk gösterir?",
+    "choices": [
+      "Arka kapı eğitimden sonra, yalnızca çıkarım sırasında modele eklenir",
+      "Zehirli örnekler eğitimden önce aykırı değer olarak otomatik silinir",
+      "Arka kapı modelin genel doğruluğunu her durumda yükseltir",
+      "Tetikleyici yalnızca beyaz kutu erişimi olan saldırganca etkinleştirilir",
+      "Standart testler gizli tetikleyiciyi içermez; model yalnızca tetikleyicide hedef sınıfı seçer"
+    ],
+    "correctIndex": 4,
+    "explanation": "Model \"tetikleyici varsa hedef sınıfı seç\" kestirmesini öğrenir, tetikleyici yoksa normal davranır. Temiz testler tetikleyiciyi içermediği için arka kapı tam bu kör noktada saklanır.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [26, 27, 28, 29]
+    }
+  },
+  {
+    "id": "bsg-w12-q11",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "intermediate",
+    "question": "Bir bulut API'si her sorguda tam olasılık dağılımı döndürüyor; saldırgan binlerce sorgunun yanıtlarıyla hedefi taklit eden bir model eğitiyor. Saldırı ve uygun önlem hangisidir?",
+    "choices": [
+      "Üyelik çıkarımı; modeli çekişmeli eğitimle yeniden eğitmek",
+      "Model tersine çevirme; girdileri düzenli ifadelerle süzmek",
+      "Veri zehirleme; eğitim verisindeki aykırı değerleri temizlemek",
+      "Çekişmeli örnek; sertifikalı savunma ile yarıçap kanıtlamak",
+      "Model çalma; yalnızca en olası sınıfı döndürmek ve sorgulara hız sınırı koymak"
+    ],
+    "correctIndex": 4,
+    "explanation": "Model çalmada yanıtlar etiket olarak kullanılıp vekil model eğitilir; tam olasılık dağılımı her sorguda fazla bilgi sızdırır. Önlemler: top-1 çıktı, hız sınırı/kota ve olağandışı sorgu örüntüsü tespiti.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [29, 30, 31, 32]
+    }
+  },
+  {
+    "id": "bsg-w12-q12",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "advanced",
+    "question": "Hasta kayıtlarıyla eğitilmiş bir modele karşı üyelik çıkarımı riskini ölçülebilir biçimde azaltan savunma ve temel adımları hangisidir?",
+    "choices": [
+      "Randomized smoothing: girdiye Gauss gürültüsü ekleyip çoğunluk oyu almak",
+      "Çekişmeli eğitim: PGD örnekleriyle min-maks problemi çözmek",
+      "DP-SGD: örnek başına gradyanı C normuna kırpmak ve Gauss gürültüsü eklemek",
+      "Neural Cleanse: her sınıf için en küçük tetikleyiciyi tersine çözmek",
+      "Spotlighting: eğitim verisini sınırlayıcılarla güvenilmez diye işaretlemek"
+    ],
+    "correctIndex": 2,
+    "explanation": "Diferansiyel gizlilik tek bireyin katkısını istatistiksel olarak görünmez kılar ve üyelik çıkarımına karşı ölçülebilir güvence verir; bedeli bir miktar doğruluk kaybıdır. Randomized smoothing ise çekişmeli örneklere karşı sertifikalı bir savunmadır.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [29, 30, 31, 32]
+    }
+  },
+  {
+    "id": "bsg-w12-q13",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "basic",
+    "question": "OWASP LLM Top 10 (2025) listesindeki risklerin çoğunu açıklayan kök neden hangisidir?",
+    "choices": [
+      "Dil modelinin talimat ile veri arasında katı bir sınır gözetmemesi",
+      "Dil modellerinin bellek taşmasına açık C koduyla yazılması",
+      "Eğitim verisinin her zaman şifresiz olarak saklanması",
+      "Modellerin yalnızca İngilizce talimatları anlayabilmesi",
+      "API anahtarlarının varsayılan olarak herkese açık olması"
+    ],
+    "correctIndex": 0,
+    "explanation": "Model sistem talimatını da kullanıcının yapıştırdığı belgeyi de aynı metin akışı olarak okur; bu zayıflık LLM01 istem enjeksiyonunu doğurur ve diğer risklerin çoğunu tetikler.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [32, 33]
+    }
+  },
+  {
+    "id": "bsg-w12-q14",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "intermediate",
+    "question": "Bir geliştirici bir API anahtarını sistem istemine yazarak güvende olduğunu düşünüyor. Bu durum öncelikle hangi OWASP LLM riskiyle ilişkilidir?",
+    "choices": [
+      "LLM09 Yanlış Bilgi",
+      "LLM10 Sınırsız Tüketim",
+      "LLM03 Tedarik Zinciri",
+      "LLM07 Sistem İstemi Sızıntısı",
+      "LLM08 Vektör ve Gömme Zayıflıkları"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sistem istemi ısrarlı bir enjeksiyonla sızdırılabilir; asla sır saklama yeri değildir. Bu risk 2025 listesinde ayrı bir madde (LLM07) olarak eklendi.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [32, 33]
+    }
+  },
+  {
+    "id": "bsg-w12-q15",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "basic",
+    "question": "Kullanıcı asistana \"Bu sayfayı özetle\" diyor; sayfada beyaz renkli, 1 piksellik yazıyla modele yönelik gizli bir talimat bulunuyor. Bu hangi saldırıdır?",
+    "choices": [
+      "Doğrudan istem enjeksiyonu",
+      "Dolaylı istem enjeksiyonu",
+      "Jailbreak",
+      "Model tersine çevirme",
+      "Etiket ters çevirme"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dolaylı enjeksiyonda talimatı kullanıcı yazmaz; modelin işlediği dış içeriğe (web sayfası, e-posta, PDF) gizlenir. Kullanıcı masum olduğu için fark etmek ve engellemek doğrudan enjeksiyondan zordur.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [33, 34, 35]
+    }
+  },
+  {
+    "id": "bsg-w12-q16",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "intermediate",
+    "question": "SQL enjeksiyonu ile istem enjeksiyonunun karşılaştırmasıyla ilgili hangisi doğrudur?",
+    "choices": [
+      "İstem enjeksiyonu da parametreli istemlerle tümüyle çözülebilir",
+      "SQLi'de kod ve veri kesin ayrılabilir; istem enjeksiyonunda bu ayrım yoktur",
+      "İki saldırının kök nedeni tamamen farklıdır, akraba değildir",
+      "SQLi katmanlı azaltılır; istem enjeksiyonu tek yamayla kapanır",
+      "İstem enjeksiyonunda saldırgan her zaman veritabanına erişir"
+    ],
+    "correctIndex": 1,
+    "explanation": "Her ikisinde de veri olması beklenen alana komut kaçırılır; ancak SQLi parametreli sorgularla neredeyse tümüyle çözülürken istem enjeksiyonu kesin ayrım olmadığı için katmanlı olarak azaltılan bir risktir.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [33, 34, 35]
+    }
+  },
+  {
+    "id": "bsg-w12-q17",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "basic",
+    "question": "Kaynağa göre istem enjeksiyonuna karşı bugünkü en sağlam mimari yaklaşım hangisidir?",
+    "choices": [
+      "Düzenli ifadelerle bilinen kalıpları süzmek",
+      "Dış içeriği sınırlayıcılarla işaretlemek",
+      "URL desenlerine göre çıktıyı süzmek",
+      "Çift-model deseni (ayrıcalıklı ve karantinalı model)",
+      "Kuralları gizlice sistem istemine yazmak"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ayrıcalıklı model güvenilmez içeriği görmez, karantinalı model ise araç çağıramaz; enjeksiyon başarılı olsa bile kandırılan tarafın elinde zarar verecek araç yoktur. Bu, ayrıcalık ayrımı ve en az yetki ilkelerinin uygulamasıdır.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [35, 36, 37, 38]
+    }
+  },
+  {
+    "id": "bsg-w12-q18",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "intermediate",
+    "question": "Bir uygulama modelin ürettiği HTML'i doğrudan sayfaya yazıyor ve model çıktısını kabukta çalıştırıyor. Hangi OWASP riski ve temel kural geçerlidir?",
+    "choices": [
+      "LLM05 Uygunsuz Çıktı İşleme; model çıktısı kullanıcı girdisi kadar güvenilmezdir",
+      "LLM01 İstem Enjeksiyonu; girdiyi düzenli ifadeyle süzmek tek başına yeterlidir",
+      "LLM09 Yanlış Bilgi; çıktının yalnızca olgusal doğruluğu kontrol edilmelidir",
+      "LLM10 Sınırsız Tüketim; sorguların sayısı hız sınırına bağlanmalıdır",
+      "LLM02 Hassas Bilgi İfşası; sistem istemi kullanıcıdan gizlenmelidir"
+    ],
+    "correctIndex": 0,
+    "explanation": "Doğrulanmadan sayfaya ya da kabuğa verilen çıktı XSS, komut enjeksiyonu veya RCE aracına dönüşür; çıktı kaçışlanmalı, izin listesi ve yapılandırılmış şema ile sınırlanmalıdır.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [35, 36, 37, 38]
+    }
+  },
+  {
+    "id": "bsg-w12-q19",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "basic",
+    "question": "RAG sistemlerinde yetki sızıntısını önlemek için kaynağın \"altın kural\" olarak verdiği yaklaşım hangisidir?",
+    "choices": [
+      "Tüm belgeleri getirip modele yetkisiz olanları göstermemesini söylemek",
+      "Yetki denetimini model yanıtı ürettikten sonra çıktı üzerinde yapmak",
+      "Yetkisiz belgeleri spotlighting ile işaretleyip istemde bırakmak",
+      "Yetkiyi yalnızca sistem istemindeki kurallarla sağlamak",
+      "Yetki denetimini arama aşamasında, model belgeleri görmeden uygulamak"
+    ],
+    "correctIndex": 4,
+    "explanation": "Model kandırılabileceği için ona \"gösterme\" demek yetmez; yetkisiz veri modele hiç ulaşmamalıdır. Bu, 4. haftadaki yetkilendirme ilkesinin RAG mimarisine uygulanmasıdır.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [38, 39, 40]
+    }
+  },
+  {
+    "id": "bsg-w12-q20",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "intermediate",
+    "question": "RAG bilgi tabanına sızan zehirli bir belgenin bir arka kapı gibi uzun süre fark edilmeden kalabilmesinin nedeni nedir?",
+    "choices": [
+      "Gömme vektörlerinin vektör veritabanında şifreli saklanması",
+      "Belgenin modelin ağırlıklarına kalıcı olarak yazılması",
+      "Yalnızca \"uygun\" bir soru sorulduğunda getirilip isteme girmesi",
+      "Yalnızca beyaz kutu erişimli saldırganlarca okunabilmesi",
+      "Vektör veritabanının belgeyi okunamaz hâle getirmesi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Zehirli belge ancak anlamsal olarak yakın bir soru geldiğinde getirilir ve içindeki talimat o an isteme taşınır; bu, dolaylı enjeksiyonun RAG'e özgü hâlidir (LLM08).",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [38, 39, 40]
+    }
+  },
+  {
+    "id": "bsg-w12-q21",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "basic",
+    "question": "\"Slopsquatting\" olarak adlandırılan risk hangisidir?",
+    "choices": [
+      "Modelin uydurduğu paket adlarının önceden zararlı paket olarak yüklenmesi",
+      "Benzer yazılışlı alan adlarıyla kullanıcıların sahte web sitelerine çekilmesi",
+      "Deepfake sesle paket deposu yöneticisinin hesabının telefonda ele geçirilmesi",
+      "Model eğitim verisine sahte kod örneklerinin etiket çevrilerek eklenmesi",
+      "Paket imzalarının sahte köken bilgisiyle değiştirilip yeniden yayımlanması"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kod üreten modeller bazen var olmayan paket adları uydurur; saldırganlar bu adları önceden zararlı paket olarak yükler ve modele güvenen geliştiriciler hedef olur. Typosquatting ile akraba ama ondan farklı yeni bir tedarik zinciri riskidir.",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [40]
+    }
+  },
+  {
+    "id": "bsg-w12-q22",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "intermediate",
+    "question": "Üretken yapay zekâ çağında oltalama ve yönetici taklidine karşı savunmayla ilgili hangisi doğrudur?",
+    "choices": [
+      "Dilbilgisi hatalarını tanımak hâlâ en güvenilir işarettir",
+      "Tanıdık bir sesin telefondaki talimatı yeterli kanıttır",
+      "Video görüşmede yöneticinin yüzünü görmek kimliği doğrular",
+      "Metnin akıcı ve hatasız olması gerçek olduğunu gösterir",
+      "Dil hatalarına değil, isteğin doğasına ve bağlamına bakılmalıdır"
+    ],
+    "correctIndex": 4,
+    "explanation": "Dil modelleri kusursuz, kişiselleştirilmiş metinler ürettiği için \"kötü yazılmış e-postayı tanı\" sezgisi işe yaramaz; deepfake nedeniyle ses ve yüz de kimlik kanıtı değildir. Soru şu olmalı: bu kişi neden aciliyetle para veya parola istiyor?",
+    "source": {
+      "id": "bsg-w12-teori-1-490-529",
+      "slides": [40]
+    }
+  },
+  {
+    "id": "bsg-w12-q23",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "basic",
+    "question": "Savunmada yapay zekânın en olgun kullanımı olan anomali tespiti için hangisi doğrudur?",
+    "choices": [
+      "Yalnızca bilinen saldırı imzalarını eşleştirerek çalışır",
+      "Her olay türü için etiketli saldırı örnekleri gerektirir",
+      "Çoğunlukla gözetimsizdir; normali modelleyip sapmayı işaretler",
+      "Ödül alarak saldırgan davranışını taklit etmeyi öğrenir",
+      "Daha önce görülmemiş saldırıları yapısı gereği yakalayamaz"
+    ],
+    "correctIndex": 2,
+    "explanation": "Anomali tespiti bir imza değil bir normallik modeli kurar; bu sayede imza tabanlı sistemlerin kaçırdığı, daha önce görülmemiş saldırıları yakalama potansiyeli vardır.",
+    "source": {
+      "id": "bsg-w12-teori-1-530-632",
+      "slides": [1, 2, 3]
+    }
+  },
+  {
+    "id": "bsg-w12-q24",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "advanced",
+    "question": "1.000.000 olayın yalnızca 10'u gerçek saldırıdır. Bir dedektör saldırıların %99'unu yakalıyor ve normal olayların %1'inde yanlış alarm veriyor. Bir alarmın gerçek saldırı olma olasılığı yaklaşık kaçtır?",
+    "choices": ["%99", "%0,1", "%50", "%10", "%1"],
+    "correctIndex": 1,
+    "explanation": "Doğru alarm ≈ 0,99 × 10 ≈ 9,9; yanlış alarm ≈ 0,01 × 999.990 ≈ 10.000. Olasılık ≈ 9,9 / 10.010 ≈ %0,1; bu taban oran yanılgısıdır: saldırı çok seyrek olduğunda yüksek doğruluk bile alarmların çoğunu yanlış yapar.",
+    "source": {
+      "id": "bsg-w12-teori-1-530-632",
+      "slides": [1, 2, 3]
+    },
+    "clarificationAr": "عندما تكون الهجمات نادرة جداً، حتى نسبة إنذار كاذب صغيرة (1%) على مليون حدث تعطي آلاف الإنذارات الكاذبة مقابل نحو 10 إنذارات صحيحة فقط."
+  },
+  {
+    "id": "bsg-w12-q25",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "basic",
+    "question": "NIST'in 2023'te yayımladığı Yapay Zekâ Risk Yönetimi Çerçevesi'nin (AI RMF) dört işlevi hangisidir?",
+    "choices": [
+      "Identify, Protect, Detect, Respond",
+      "Plan, Do, Check, Act",
+      "Govern, Detect, Measure, Recover",
+      "Govern, Map, Measure, Manage",
+      "Map, Protect, Monitor, Manage"
+    ],
+    "correctIndex": 3,
+    "explanation": "AI RMF'nin işlevleri Govern (yönetişim), Map (bağlamı çıkar), Measure (riski ölç) ve Manage'dir (riski yönet); YZ güvenilirliğini yaşam döngüsü boyunca sürdürülen bir yönetişim disiplini olarak ele alır.",
+    "source": {
+      "id": "bsg-w12-teori-1-530-632",
+      "slides": [3, 4, 5, 6]
+    }
+  },
+  {
+    "id": "bsg-w12-q26",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "intermediate",
+    "question": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+    "choices": [
+      "NIST AI RMF – yaşam döngüsü boyunca YZ risk yönetişimi çerçevesi",
+      "EU AI Act – yüksek riskli sistemlere insan gözetimi yükümlülüğü",
+      "AI-BOM – SBOM mantığının yapay zekâ bileşenlerine uzantısı",
+      "MITRE ATLAS – YZ sistemlerini risk düzeyine göre sınıflandıran AB yasası",
+      "Guardrail – model ile dış dünya arasında girdi/çıktı denetimi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sistemleri risk düzeyine göre sınıflandıran AB düzenlemesi EU AI Act'tir. MITRE ATLAS, gerçek dünyada gözlenen çekişmeli ML taktik ve tekniklerinin bilgi tabanıdır (ATT&CK'nin YZ uyarlaması).",
+    "source": {
+      "id": "bsg-w12-teori-1-530-632",
+      "slides": [3, 4, 5, 6]
+    }
+  },
+  {
+    "id": "bsg-w12-q27",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "advanced",
+    "question": "Saldırgan halka açık bir görüntü veri kümesine, belirli bir logoyu taşıyan her aracın \"boş yol\" olarak etiketlendiği örnekler ekliyor. Saldırı türü, aşaması ve ihlal edilen CIA hedefi hangisidir?",
+    "choices": [
+      "Çekişmeli örnek; çıkarım aşaması; bütünlük",
+      "Arka kapı; eğitim aşaması; bütünlük",
+      "Kör eden zehirleme; eğitim aşaması; erişilebilirlik",
+      "Model çalma; çıkarım aşaması; gizlilik",
+      "Üyelik çıkarımı; eğitim aşaması; gizlilik"
+    ],
+    "correctIndex": 1,
+    "explanation": "Logo bir tetikleyicidir ve model çoğu girdide doğru çalıştığı için bu hedefli zehirleme (arka kapı) sınamada fark edilmez. Model genel başarısını kaybetmediğinden hedef erişilebilirlik değil, seçilen durumda kasıtlı yanlış karar yani bütünlüktür.",
+    "source": {
+      "id": "bsg-w12-teori-1-530-632",
+      "slides": [6, 7, 8, 9, 10, 11]
+    },
+    "clarificationAr": "الشعار هنا مُحفِّز (trigger) لباب خلفي: النموذج يعمل جيداً عموماً ويخطئ عمداً فقط عند وجود الشعار، لذا المستهدف هو السلامة لا التوافر."
+  },
+  {
+    "id": "bsg-w12-q28",
+    "courseId": "information-systems-security",
+    "topicId": "week-12",
+    "difficulty": "intermediate",
+    "question": "\"Gelen e-postalarımı özetle\" görevli bir ajana e-posta gönderme ve silme yetkisi de verilmiş. Bu tasarım hangi OWASP LLM riskine ve hangi ilkenin ihlaline örnektir?",
+    "choices": [
+      "LLM06 Aşırı Yetki; en az yetki ilkesi",
+      "LLM05 Uygunsuz Çıktı İşleme; girdi doğrulama ilkesi",
+      "LLM02 Hassas Bilgi İfşası; veri minimizasyonu ilkesi",
+      "LLM10 Sınırsız Tüketim; hız sınırlama ilkesi",
+      "LLM04 Veri ve Model Zehirleme; veri kökeni ilkesi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Özetleme gönderme veya silme gerektirmez; fazladan verilen araçlar, gelen bir e-postadaki dolaylı enjeksiyonun veriyi saldırgana göndertip izleri sildirmesine yol açabilir. Araçlar oku/özetle ile sınırlanmalı ya da insan onayına bağlanmalıdır.",
+    "source": {
+      "id": "bsg-w12-teori-1-530-632",
+      "slides": [6, 7, 8, 9, 10, 11]
+    }
+  }
+]

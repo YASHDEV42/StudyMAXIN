@@ -1,0 +1,524 @@
+[
+  {
+    "id": "bsg-w11-q01",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "basic",
+    "question": "Yalnızca taşıma şifrelemesi (TLS) kullanan bir mesajlaşma uygulamasında mesaj içeriği nerede düz metin hâline gelir?",
+    "choices": [
+      "Hiçbir yerde; içerik yalnızca alıcının cihazında çözülür",
+      "Yalnızca kafe Wi-Fi'si gibi yerel ağ üzerinde",
+      "Sunucunun içinde, iki TLS tünelinin arasında",
+      "Yalnızca internet servis sağlayıcısının yönlendiricilerinde",
+      "Yalnızca gönderenin cihazındaki önbellekte"
+    ],
+    "correctIndex": 2,
+    "explanation": "TLS yalnızca cihaz ↔ sunucu bacağını korur; sunucu mesajı çözer ve alıcıya giden ikinci tünel için yeniden şifreler. Ağdaki dinleyici ise TLS sayesinde içeriği okuyamaz.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [12, 13, 14, 15, 16, 17, 18]
+    }
+  },
+  {
+    "id": "bsg-w11-q02",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "intermediate",
+    "question": "Bir kurumsal e-posta sistemi gelen kutularını sunucuda saklıyor ve yöneticiye sunucu tarafında içerik araması sunuyor. Bu sistem için hangisi doğrudur?",
+    "choices": [
+      "Sunucu içeriği görebildiği için E2EE olamaz",
+      "Sunucuda şifreli depolama yapılıyorsa E2EE sayılır",
+      "Arama yalnızca metadata üzerinde çalıştığı için E2EE'dir",
+      "TLS 1.3 kullanılıyorsa sunucu içeriği göremez",
+      "Yönetici yetkili olduğu için mahremiyet sorunu doğmaz"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sunucu tarafı içerik araması için sunucunun mesajları düz metin (veya kendi çözebildiği anahtarla) görmesi gerekir; anahtar sağlayıcıda olduğu için sistem en fazla taşıma şifrelemesi + sunucuda şifreli depolamadır.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [12, 13, 14, 15, 16, 17, 18]
+    }
+  },
+  {
+    "id": "bsg-w11-q03",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "basic",
+    "question": "Kırılamayan, çok güvenli bir hastane veritabanında çalışanlar gereksiz yere hasta kayıtlarını okuyor. Bu durumla ilgili hangisi doğrudur?",
+    "choices": [
+      "Erişim yetkili olduğu için hiçbir ihlal yoktur",
+      "Bu durum yalnızca yetkisiz erişime dayalı bir güvenlik ihlalidir",
+      "Veritabanı kırılamadığı için mahremiyet de korunmuştur",
+      "Sorun yalnızca TLS yerine E2EE kullanılarak çözülür",
+      "Sistem güvenli olsa da mahremiyet ihlal edilmektedir"
+    ],
+    "correctIndex": 4,
+    "explanation": "Güvenlik yetkisiz erişime karşı korumadır; mahremiyet ise yetkili tarafların bile veriyi hangi amaçla ve ne kadar işleyeceğini sınırlar. Bu yüzden güvenli bir sistem mahremiyeti yine de ihlal edebilir.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [12, 13, 14, 15, 16, 17, 18]
+    }
+  },
+  {
+    "id": "bsg-w11-q04",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "basic",
+    "question": "AEAD şemalarındaki ilişkili veri (associated data) alanı için hangisi doğrudur?",
+    "choices": [
+      "Şifrelenir ama bütünlüğü korunmaz",
+      "Şifrelenmez ama bütünlüğü etiketle korunur",
+      "Şifrelenir ve kimlik doğrulama etiketinin yerine geçer",
+      "Ne şifrelenir ne de bütünlüğü korunur",
+      "Gizli tutulması gereken nonce değerini taşır"
+    ],
+    "correctIndex": 1,
+    "explanation": "İlişkili veri (ör. mesaj başlığı) gizli değildir ama değiştirilmemelidir; AEAD onu şifrelemez fakat etikete dahil ederek kurcalamayı yakalar.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [15, 18]
+    }
+  },
+  {
+    "id": "bsg-w11-q05",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "advanced",
+    "question": "Bir geliştirici AES-GCM'de hız kazanmak için aynı anahtarla nonce'u sabit tutuyor. Bunun sonucu hangisidir?",
+    "choices": [
+      "Yalnızca performans etkilenir, güvenlik etkilenmez",
+      "Yalnızca bütünlük zayıflar, gizlilik korunur",
+      "Yalnızca gizlilik zayıflar, etiket koruması sürer",
+      "Düz metinlerin XOR'u sızar ve sahte mesaj üretilebilir",
+      "Simetrik anahtar doğrudan nonce'tan hesaplanır"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sayaç kipli AEAD'de (anahtar, nonce) tekrarı aynı anahtar akışını üretir: C1 ⊕ C2 = M1 ⊕ M2 olur ve GCM'in kimlik doğrulama anahtarı kurtarılabilir; yani gizlilik ve bütünlük birlikte çöker.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [15, 18]
+    },
+    "clarificationAr": "تكرار nonce مع نفس المفتاح يكشف XOR النصين الأصليين ويسمح باستعادة مفتاح المصادقة في GCM، فينهار السرّية والسلامة معاً."
+  },
+  {
+    "id": "bsg-w11-q06",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "basic",
+    "question": "PGP'nin de kullandığı hibrit şifrelemede mesajın kendisi nasıl şifrelenir?",
+    "choices": [
+      "Rastgele simetrik oturum anahtarıyla; o anahtar alıcının açık anahtarıyla kilitlenir",
+      "Doğrudan alıcının açık anahtarıyla; ortada hiçbir simetrik anahtar kullanılmaz",
+      "Gönderenin özel anahtarıyla; alıcı gönderenin açık anahtarıyla çözer",
+      "Alıcının özel anahtarıyla; gönderen bu anahtarı önceden alıcıdan ister",
+      "Sabit bir simetrik anahtarla; anahtar pakete düz metin olarak eklenir"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hibrit yapı simetriğin hızını asimetriğin anahtar dağıtım kolaylığıyla birleştirir: mesaj simetrik oturum anahtarıyla şifrelenir, yalnızca bu küçük anahtar alıcının açık anahtarıyla kilitlenir.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [18, 19, 20, 21]
+    }
+  },
+  {
+    "id": "bsg-w11-q07",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "intermediate",
+    "question": "HKDF'nin expand aşamasında kullanılan bağlam etiketinin (info) temel işlevi nedir?",
+    "choices": [
+      "Ham DH sonucunun cebirsel yapısını tekdüze hâle getirmek",
+      "Oturum anahtarını alıcının açık anahtarıyla kilitlemek",
+      "Aynı kaynak sırdan farklı amaçlar için farklı anahtarlar türetmek",
+      "Türetilen anahtarı gizli bir tuz olarak saklamak",
+      "Karşı tarafın kimliğini MITM'e karşı doğrulamak"
+    ],
+    "correctIndex": 2,
+    "explanation": "Bağlam etiketi anahtar ayrımı sağlar; bir bağlamın anahtarı başka bağlamda yeniden kullanılmaz. Ham DH sonucunu tekdüze hâle getirmek ise extract aşamasının işidir.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [18, 19, 20, 21]
+    }
+  },
+  {
+    "id": "bsg-w11-q08",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "intermediate",
+    "question": "X3DH'de Ayşe, Barış'ın imzalı ön-anahtarı (SPK) üzerindeki imzayı doğrulamadan devam ederse hangi risk doğar?",
+    "choices": [
+      "Tek seferlik ön-anahtarlar tükenir ve protokol hiç çalışmaz",
+      "Kimlik doğrulama korunur ama ileri gizlilik kaybolur",
+      "Barış çevrimiçi olana kadar ilk mesaj gönderilemez",
+      "Ayşe'nin geçici anahtarı sunucuya düz metin olarak gider",
+      "Sunucu sahte ön-anahtar sunarak ortadaki adam olabilir"
+    ],
+    "correctIndex": 4,
+    "explanation": "İmza SPK_B'yi Barış'ın uzun ömürlü kimlik anahtarına çıpalar; bu adım atlanırsa sunucu sahte ön-anahtar sunarak ortadaki adam olabilir. Bu yüzden imza doğrulaması atlanamaz.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [21, 22, 23, 24, 28]
+    }
+  },
+  {
+    "id": "bsg-w11-q09",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "advanced",
+    "question": "X3DH'de ortak sır yalnızca DH3 = DH(EK_A, SPK_B) ile hesaplansaydı (kimlik anahtarları hiç karışmasaydı), kitabın çözümüne göre hangi özellik kaybolurdu?",
+    "choices": [
+      "İleri gizlilik",
+      "Kimlik doğrulama",
+      "Çevrimdışı alıcıya ilk mesajı gönderebilme",
+      "AEAD'in sağladığı bütünlük koruması",
+      "Mesaj başına anahtar tazeleme"
+    ],
+    "correctIndex": 1,
+    "explanation": "DH3 hiçbir tarafın uzun ömürlü kimlik anahtarını içermez; saldırgan iki tarafla ayrı sırlar kurabilir. Kimlik doğrulamayı DH1 ve DH2 sağlar; DH3 zaten taze geçici anahtarla ileri gizlilik verdiği için ileri gizlilik kaybolmaz.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [21, 22, 23, 24, 28]
+    }
+  },
+  {
+    "id": "bsg-w11-q10",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "basic",
+    "question": "Double Ratchet'ta her mesajda dönen ve ileri gizliliği sağlayan bileşen hangisidir?",
+    "choices": [
+      "DH cırcırı",
+      "X3DH el sıkışması",
+      "Gönderen anahtarları (sender keys)",
+      "Simetrik anahtar cırcırı",
+      "Güvenlik numarası karşılaştırması"
+    ],
+    "correctIndex": 3,
+    "explanation": "Simetrik cırcır her mesajda zincir anahtarını tek yönlü bir fonksiyonla ilerletip eskisini siler; bu geçmişi koruyan ileri gizliliği verir. DH cırcırı ise sıra değişince döner ve gelecek gizliliğini (self-healing) sağlar.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [24, 25, 26, 27, 28]
+    }
+  },
+  {
+    "id": "bsg-w11-q11",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "intermediate",
+    "question": "Saldırgan Ayşe'nin telefonundan yalnızca o anki mesaj anahtarını çalıyor. Double Ratchet'a göre hangisi doğrudur?",
+    "choices": [
+      "Geçmiş mesajları okuyabilir ama gelecek mesajları okuyamaz",
+      "Gelecekteki tüm mesajları okuyabilir ama geçmişi okuyamaz",
+      "Kök anahtarı geri hesaplayıp tüm konuşmayı çözebilir",
+      "Ne geçmiş mesajları ne de sonraki DH turundan sonraki mesajları okuyabilir",
+      "Güvenlik numarası doğrulanmadıysa tüm arşivi çözebilir"
+    ],
+    "correctIndex": 3,
+    "explanation": "Geçmiş anahtarlar tek yönlü cırcırla yok edildiği için geçmiş korunur (ileri gizlilik); sonraki DH turu taze rastgelelik ekleyince çalınan anahtar geçersizleşir (self-healing). Saldırgan yalnızca dar bir pencereyi görür.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [24, 25, 26, 27, 28]
+    }
+  },
+  {
+    "id": "bsg-w11-q12",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "intermediate",
+    "question": "Double Ratchet'taki anahtarlarla ilgili hangisi yanlıştır?",
+    "choices": [
+      "Mesaj anahtarı tek mesaj için kullanılıp hemen silinir",
+      "Kök anahtarı her mesajda bir adım ilerletilir",
+      "Zincir anahtarından HMAC ile hem mesaj anahtarı hem yeni zincir anahtarı türetilir",
+      "X3DH'nin ürettiği SK ilk kök anahtar (RK0) olur",
+      "Alıcı başlıkta yeni bir DH açık anahtarı görünce DH cırcırını döndürür"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kök anahtarı yalnızca DH cırcırı döndüğünde (sıra değişince) güncellenir; her mesajda bir adım ilerleyen zincir anahtarıdır.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [24, 25, 26, 27, 28]
+    }
+  },
+  {
+    "id": "bsg-w11-q13",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "intermediate",
+    "question": "Bir açık kaynak proje, herkese açık kurulum dosyasının kendisinden geldiğini ve değişmediğini kanıtlamak istiyor; içerik gizli değil. En uygun GPG kullanımı hangisidir?",
+    "choices": [
+      "`--detach-sign` ile ayrık imza dosyası yayımlamak",
+      "`--encrypt --sign` ile dosyayı her kullanıcıya şifrelemek",
+      "`--export-secret-keys` çıktısını dosyayla yayımlamak",
+      "`--decrypt` ile dosyanın bütünlüğünü sınamak",
+      "`--armor --export` ile yalnızca açık anahtarı yayımlamak"
+    ],
+    "correctIndex": 0,
+    "explanation": "Yalnızca kimlik ve bütünlük gerektiği için ayrık imza (.asc) yeterlidir; kullanıcı parmak izini doğruladıktan sonra `gpg --verify` çalıştırır. Şifreleme gereksizdir, özel anahtar ise asla paylaşılmaz.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [29, 30, 31, 32, 33, 34]
+    }
+  },
+  {
+    "id": "bsg-w11-q14",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "advanced",
+    "question": "`gpg --verify` çıktısında \"Good signature\" görmek tek başına neyi gösterir?",
+    "choices": [
+      "Anahtarın gerçekten iddia edilen kişiye ait olduğunu",
+      "Dosyanın iletim sırasında şifreli kaldığını",
+      "İmzalayanın güven ağında tam güvenli olduğunu",
+      "İmzalama anahtarının hiç ele geçirilmediğini",
+      "İmzanın matematiksel olarak geçerli olduğunu"
+    ],
+    "correctIndex": 4,
+    "explanation": "\"Good signature\" yalnızca imzanın matematiksel geçerliliğini söyler; anahtarın gerçekten o kişiye ait olup olmadığı ayrı bir sorudur ve parmak izi teyidi ile güven ağı tarafından yanıtlanır.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [29, 30, 31, 32, 33, 34]
+    }
+  },
+  {
+    "id": "bsg-w11-q15",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "basic",
+    "question": "Bir muhabir kaynağıyla E2EE bir uygulamada yazışıyor ve devlet içeriği çözemiyor. Muhabiri kaynağına yine de bağlayabilecek bilgi hangisidir?",
+    "choices": [
+      "AEAD etiketinden geri hesaplanan içerik",
+      "Cırcırın sildiği eski mesaj anahtarları",
+      "Düzenli haberleşme saatleri gibi metadata",
+      "Nonce değerlerinden çıkarılan düz metin",
+      "Güvenlik numarasından türetilen anahtar"
+    ],
+    "correctIndex": 2,
+    "explanation": "E2EE içeriği korur ama kimin kiminle, ne zaman ve ne sıklıkta haberleştiğini (metadata) genelde gizlemez; yayın tarihiyle örtüşen düzenli yazışma örüntüsü kaynağı ele verebilir.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [34, 35]
+    }
+  },
+  {
+    "id": "bsg-w11-q16",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "basic",
+    "question": "Varsayılan üç düğümlü bir Tor devresinde giriş düğümü için hangisi doğrudur?",
+    "choices": [
+      "Hedefi bilir ama kullanıcının IP'sini bilmez",
+      "Kullanıcının IP'sini bilir ama hedefi bilmez",
+      "Hem kullanıcının IP'sini hem hedefi bilir",
+      "Ne kaynağı ne hedefi bilir; tıpkı orta düğüm gibidir",
+      "HTTPS yoksa trafiğin içeriğini okuyabilir"
+    ],
+    "correctIndex": 1,
+    "explanation": "Giriş düğümü kim olduğunu bilir, nereye gittiğini bilmez; çıkış düğümü ise nereye gidildiğini bilir, kim olduğunu bilmez. HTTPS yoksa içeriği görebilen çıkış düğümüdür.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [35, 36, 37, 38, 39, 40]
+    }
+  },
+  {
+    "id": "bsg-w11-q17",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "intermediate",
+    "question": "Bir kullanıcı Tor Browser'a reklam engelleyici ve özel yazı tipleri kurup pencereyi tam ekran yapıyor. Anonimliğine etkisi nedir?",
+    "choices": [
+      "Artar; reklam engelleyici izleyicileri durdurur",
+      "Değişmez; IP gizli kaldıkça site onu tanıyamaz",
+      "Artar; tam ekran pencere boyut izlemeyi zorlaştırır",
+      "Değişmez; parmak izi yalnızca çıkış düğümünde oluşur",
+      "Azalır; tarayıcı parmak izi onu kalabalıktan ayırır"
+    ],
+    "correctIndex": 4,
+    "explanation": "Tor Browser herkesi aynı pencere boyutu, yazı tipi listesi ve eklenti setine benzeterek korur; kişiselleştirme kullanıcıyı benzersiz yapar ve IP gizli olsa bile ziyaretler arasında tanınabilir.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [35, 36, 37, 38, 39, 40]
+    }
+  },
+  {
+    "id": "bsg-w11-q18",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "advanced",
+    "question": "Tor'un teleskopik devre kurulumunda istemci orta düğümle K2 anahtarını nasıl kurar?",
+    "choices": [
+      "Orta düğüme doğrudan bağlanıp kendi IP'siyle DH yapar",
+      "Giriş düğümü K2'yi üretip istemciye ve orta düğüme dağıtır",
+      "Giriş üzerinden, K1 altında şifreli DH mesajlarıyla; giriş K2'yi öğrenemez",
+      "Çıkış düğümü üzerinden, K3 altında geriye doğru kurar",
+      "K2 HKDF ile K1'den türetilir; ayrı bir DH yapılmaz"
+    ],
+    "correctIndex": 2,
+    "explanation": "Devre bir teleskop gibi uzatılır: istemci K1 altında şifreli bir 'orta ile DH kur' komutu gönderir, DH mesajları giriş üzerinden aktarılır ama giriş K2'yi öğrenemez; orta düğüm bağlantıyı girişten gelmiş görür.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [35, 36, 37, 38, 39, 40]
+    },
+    "clarificationAr": "الدارة تُمدَّد خطوة خطوة: المفتاح K2 يُتفق عليه عبر عقدة الدخول لكن رسائله مشفّرة بـK1، فلا ترى عقدة الدخول K2 ولا ترى العقدة الوسطى عنوان IP الخاص بالمستخدم."
+  },
+  {
+    "id": "bsg-w11-q19",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "intermediate",
+    "question": "Hassas bir hastalık için ilçe düzeyinde sayım (Δf = 1) yayımlanacak ve birey gizliliği önceliklidir. Hangi seçim ve Laplace gürültü ölçeği doğrudur?",
+    "choices": [
+      "ε = 0,1 ve b = 10",
+      "ε = 5 ve b = 0,2",
+      "ε = 0,1 ve b = 0,1",
+      "ε = 5 ve b = 5",
+      "ε = 0,1 ve b = 1"
+    ],
+    "correctIndex": 0,
+    "explanation": "Küçük ε güçlü gizlilik demektir ve ölçek b = Δf/ε = 1/0,1 = 10 olur. ε = 5 seçilseydi b = 0,2 ile neredeyse gürültüsüz, zayıf bir koruma elde edilirdi.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [40, 41, 42]
+    }
+  },
+  {
+    "id": "bsg-w11-q20",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "intermediate",
+    "question": "Homomorfik şifreleme ile ilgili hangisi yanlıştır?",
+    "choices": [
+      "Paillier şeması şifreli veriler üzerinde toplamayı destekler",
+      "FHE toplama ve çarpmayı sınırsız biçimde birleştirebilir",
+      "FHE'nin mümkün olduğu 2009'da Craig Gentry tarafından kanıtlandı",
+      "Ders kitabı RSA şifreli veriler üzerinde toplamayı destekler",
+      "Hesap bulutta yapılırken çözme anahtarı kullanıcıda kalır"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ders kitabı RSA çarpmaya göre homomorfiktir: E(m1)·E(m2) = E(m1·m2) mod n. Toplamayı destekleyen kısmi homomorfik şema Paillier'dir.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [40, 41, 42]
+    }
+  },
+  {
+    "id": "bsg-w11-q21",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "advanced",
+    "question": "Schnorr protokolünde Ayşe iki farklı turda (c₁ ≠ c₂) aynı r değerini kullanırsa ne olur?",
+    "choices": [
+      "Yalnızca sağlamlık zayıflar, x yine gizli kalır",
+      "Doğrulama başarısız olur ve dürüst Ayşe reddedilir",
+      "Barış c'yi tahmin edebilir ama x'i öğrenemez",
+      "Tamlık bozulur ama sıfır-bilgi özelliği korunur",
+      "s₁ − s₂ = (c₁ − c₂)x olduğundan gizli x kurtarılabilir"
+    ],
+    "correctIndex": 4,
+    "explanation": "x her turda taze rastgele r ile maskelenir; aynı r iki kez kullanılırsa x = (s₁ − s₂)(c₁ − c₂)⁻¹ ile hesaplanır. Bu, ECDSA nonce tekrarıyla aynı hatadır.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [42]
+    }
+  },
+  {
+    "id": "bsg-w11-q22",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "basic",
+    "question": "Üç çalışan maaşlarını açıklamadan ortalama maaşı öğrenmek istiyor; her biri maaşını, toplamı ona eşit (mod p) rastgele paylara bölüp diğerlerine dağıtıyor. Bu yaklaşım hangisidir?",
+    "choices": [
+      "Gizli paylaşıma dayalı çok taraflı hesaplama (MPC)",
+      "Laplace mekanizmalı diferansiyel gizlilik",
+      "Paillier ile kısmi homomorfik şifreleme",
+      "Schnorr tabanlı sıfır-bilgi ispatı",
+      "Katmanlı şifrelemeli soğan yönlendirme"
+    ],
+    "correctIndex": 0,
+    "explanation": "Toplamsal gizli paylaşımda tek bir pay hiçbir bilgi vermez; yalnızca kısmi toplamlar birleştirilir ve taraflar sadece sonucu öğrenir. Bu, MPC'nin klasik örneğidir.",
+    "source": {
+      "id": "bsg-w11-teori-1-448-489",
+      "slides": [42]
+    }
+  },
+  {
+    "id": "bsg-w11-q23",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "basic",
+    "question": "Kriptografların büyük çoğunluğuna göre \"yalnızca iyilere açık arka kapı\" neden mümkün değildir?",
+    "choices": [
+      "Arka kapı anahtarlarını saklamak her ülkede yasal olarak yasaktır",
+      "Modern şifreleme algoritmaları ikinci bir anahtarı matematiksel olarak kabul etmez",
+      "Snowden ifşalarından sonra arka kapılar uluslararası anlaşmayla yasaklanmıştır",
+      "Zafiyeti bulan herkes onu kullanabilir; şifreleme ya herkes için sağlamdır ya kimse için",
+      "Arka kapılar yalnızca metadata'ya erişebildiği için içerik açılamaz"
+    ],
+    "correctIndex": 3,
+    "explanation": "Seçici zafiyet inşa etmenin bilinen bir yolu yoktur; düşman devletler, suçlular ve iç tehditler de aynı kapıyı kullanabilir ve arka kapı anahtarının kendisi de çalınabilir bir varlıktır.",
+    "source": {
+      "id": "bsg-w11-teori-1-490-529",
+      "slides": [4, 5, 6]
+    }
+  },
+  {
+    "id": "bsg-w11-q24",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "basic",
+    "question": "Bir hava durumu uygulaması kayıtta ad, telefon, tam adres, doğum tarihi ve rehber erişimi istiyor. Öncelikle hangi ilke ihlal edilmektedir?",
+    "choices": [
+      "Doğruluk",
+      "Veri minimizasyonu",
+      "Hesap verebilirlik",
+      "Bütünlük ve gizlilik",
+      "Saklama sınırı"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hava durumu için yaklaşık konum yeterlidir; amaç için gereğinden fazla veri toplamak veri minimizasyonunu ihlal eder. Var olmayan veri çalınamayacağı için düzeltme saldırı yüzeyini de küçültür.",
+    "source": {
+      "id": "bsg-w11-teori-1-490-529",
+      "slides": [6, 7, 8]
+    }
+  },
+  {
+    "id": "bsg-w11-q25",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "intermediate",
+    "question": "\"Varsayılandan gizlilik\" (privacy by default) ilkesini en iyi hangisi ifade eder?",
+    "choices": [
+      "Mahremiyetin sonradan değil en baştan mimariye dahil edilmesi",
+      "Kullanıcının istediğinde gizlilik ayarını arayıp açabilmesi",
+      "Kullanıcı hiçbir şey yapmasa bile en koruyucu ayarların açık olması",
+      "Her veri işleme faaliyetinde varsayılan olarak rıza alınması",
+      "İhlallerin varsayılan olarak otoriteye bildirilmesi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Varsayılandan gizlilikte koruma kutudan çıktığı gibi açıktır, kullanıcının arayıp açması gereken bir seçenek değildir. Mahremiyetin baştan mimariye dahil edilmesi ise tasarımdan gizliliktir (privacy by design).",
+    "source": {
+      "id": "bsg-w11-teori-1-490-529",
+      "slides": [6, 7, 8]
+    }
+  },
+  {
+    "id": "bsg-w11-q26",
+    "courseId": "information-systems-security",
+    "topicId": "week-11",
+    "difficulty": "intermediate",
+    "question": "Haftanın katmanlı mahremiyet özetine göre aşağıdaki eşleştirmelerden hangisi doğrudur?",
+    "choices": [
+      "Taşıma şifrelemesi – içeriği sunucudan da gizler",
+      "E2EE – kim, kime, ne zaman bilgisini de gizler",
+      "Tor – kimliği ve iletişimin varlığını gizlemeye çalışır",
+      "GDPR/KVKK – şifreli veri üzerinde hesap yapmayı sağlar",
+      "PET'ler – veriyi yalnızca yol boyunca korur"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tor metadata boşluğunu iletişimin varlığını gizleyerek doldurmaya çalışır. Taşıma şifrelemesinde sunucu düz metin görür, E2EE metadata'yı genelde gizlemez, şifreli veri üzerinde hesap ise bir PET olan homomorfik şifrelemedir.",
+    "source": {
+      "id": "bsg-w11-teori-1-490-529",
+      "slides": [8, 9, 10, 11]
+    }
+  }
+]

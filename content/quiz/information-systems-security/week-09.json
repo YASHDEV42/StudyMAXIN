@@ -1,0 +1,526 @@
+[
+  {
+    "id": "bsg-w09-q01",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "basic",
+    "question": "Kaynağa göre bir kötücül yazılımın türü (virüs, solucan, fidye yazılımı vb.) neye göre belirlenir?",
+    "choices": [
+      "Dosya boyutuna ve uzantısına göre",
+      "Hedef aldığı işletim sistemine göre",
+      "Davranışına ve yayılma biçimine göre",
+      "Kodu yazan saldırgan grubunun adına göre",
+      "Yazıldığı programlama diline göre"
+    ],
+    "correctIndex": 2,
+    "explanation": "Tanıma göre tür, zararlının davranışına ve yayılma biçimine göre belirlenir; tek bir modern zararlı birden çok türün özelliğini aynı anda taşıyabilir.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [13, 14, 15]
+    }
+  },
+  {
+    "id": "bsg-w09-q02",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "basic",
+    "question": "Zararlı anatomisinin altı parçasından hangisi kodu sıkıştırarak veya şifreleyerek statik analizi köreltmeyi amaçlar?",
+    "choices": [
+      "Kalıcılık modülü",
+      "Taşıyıcı (dropper / loader)",
+      "Komuta-kontrol (C2) istemcisi",
+      "Paketleyici / gizleyici",
+      "Yük (payload)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Paketleyici/gizleyici kodu sıkıştırır veya şifreler ve statik analizi köreltir. Taşıyıcı ise zararlıyı hedefe ulaştıran dış katmandır, kodu gizlemekle görevli değildir.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [13, 14, 15]
+    }
+  },
+  {
+    "id": "bsg-w09-q03",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "basic",
+    "question": "Solucanı virüsten ayıran belirleyici özellik hangisidir?",
+    "choices": [
+      "Her bulaşmada farklı bir anahtarla kendi gövdesini şifrelemesi",
+      "Masum bir program gibi görünerek kullanıcıyı kandırması",
+      "Dosyaları şifreleyip erişim karşılığında fidye istemesi",
+      "Çoğalmak için konağa veya insan etkileşimine ihtiyaç duymaması",
+      "Çekirdek katmanına yerleşip kendi süreçlerini listelerden gizlemesi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Solucan ağ açığını veya zayıf kimlik doğrulamayı sömürerek kendi başına yayılır; virüs ise konak programa iliştirilir ve çoğu zaman bir insanın onu açmasına muhtaçtır.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [16, 17, 18, 19]
+    }
+  },
+  {
+    "id": "bsg-w09-q04",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "intermediate",
+    "question": "Her bulaşmada gövdesini farklı bir anahtarla şifreleyen ve kopyaları arasında yalnızca küçük çözücüsü (decryptor) değişen virüs türü hangisidir?",
+    "choices": [
+      "Rootkit",
+      "Polimorfik virüs",
+      "Bootkit",
+      "Metamorfik virüs",
+      "Dosyasız zararlı"
+    ],
+    "correctIndex": 1,
+    "explanation": "Polimorfik virüste yalnızca küçük çözücü değişir; metamorfik virüs ise her nesilde kodunu baştan yazar ve çözücü bile içermez. İkisi de imza tabanlı savunmanın tek başına yetersiz olduğunu gösterir.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [16, 17, 18, 19]
+    },
+    "clarificationAr": "البوليمورفي يشفّر جسمه بمفتاح مختلف ويبقى فيه مفكّك صغير متغيّر، أما الميتامورفي فيعيد كتابة كوده بالكامل بلا مفكّك."
+  },
+  {
+    "id": "bsg-w09-q05",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "basic",
+    "question": "Stuxnet (2010) zararlı tarihinde neden bir dönüm noktası sayılır?",
+    "choices": [
+      "İnternetin ilk büyük ve kendi kendine yayılan solucanıydı",
+      "Zararlının fiziksel dünyaya da zarar verebileceğini gösterdi",
+      "Hizmet olarak fidye (RaaS) modelini ilk kez başlatan zararlıydı",
+      "Fidye kılığına girmiş yıkıcı bir silici (wiper) olarak çalıştı",
+      "Adres defterindeki herkese kendini e-postayla gönderip yayıldı"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stuxnet, Siemens PLC'leri üzerinden santrifüjleri sabote eden siber-fiziksel bir silahtı ve OT/ICS güvenliği alanının doğuşuna yol açtı. Fidye kılığındaki silici ise NotPetya'dır.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [20, 21, 22, 23]
+    }
+  },
+  {
+    "id": "bsg-w09-q06",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "intermediate",
+    "question": "Morris Solucanı (1988) ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "choices": [
+      "Yeniden bulaşma denetimindeki hata makineleri kopyalarıyla boğmuştur",
+      "Yazarı CFAA uyarınca mahkûm edilen ilk kişi olmuştur",
+      "fingerd ve sendmail açıklarını sömürmüştür",
+      "Yazarı solucanı verileri şifreleyip fidye almak amacıyla yaymıştır",
+      "İlk CERT koordinasyon merkezinin kurulmasını tetiklemiştir"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kaynağa göre Morris'in amacı internetin büyüklüğünü ölçmekti, zarar vermek değil; felaket, yeniden bulaşma denetimindeki hatadan doğdu.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [20, 21, 22, 23]
+    }
+  },
+  {
+    "id": "bsg-w09-q07",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "advanced",
+    "question": "Melez şifreleme kullanan bir fidye yazılımında kurbanın dosyalarını kendi kaynaklarıyla geri getirememesinin nedeni nedir?",
+    "choices": [
+      "Dosyalar geri döndürülemeyen bir hash fonksiyonuyla işlenir",
+      "Dosyalar bilinmeyen, gizli bir şifreleme algoritmasıyla kilitlenir",
+      "Dosya anahtarları, özel eşi yalnızca saldırganda olan açık anahtarla şifrelenir",
+      "Simetrik dosya anahtarları şifrelemeden hemen sonra diskten tümüyle silinir",
+      "Dosyalar hiç simetrik anahtar kullanılmadan yalnızca asimetrik algoritmayla şifrelenir"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dosyalar hızlı simetrik algoritmayla (ör. AES) şifrelenir, bu anahtarlar da saldırganın açık anahtarıyla şifrelenip diskte kalır; açacak özel anahtar yalnızca saldırgandadır. Bu yüzden kurtarma kriptografiyi kırmaktan değil, önceden alınmış yedekten gelir.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [23, 24, 26]
+    }
+  },
+  {
+    "id": "bsg-w09-q08",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "basic",
+    "question": "Fidye yazılımlarında çifte şantaj (double extortion) taktiğinin ortaya çıkmasının nedeni nedir?",
+    "choices": [
+      "DDoS saldırılarının çok ucuzlaması",
+      "Kripto para ödemelerinin izlenmesinin kolaylaşması",
+      "Kurbanların yedeklerden geri dönmeye başlaması",
+      "Kullanılan şifreleme algoritmalarının kırılabilmesi",
+      "Antivirüslerin fidye notlarını tanımaya başlaması"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kurbanlar yedekten dönmeye başlayınca saldırganlar veriyi şifrelemeden önce çalıp 'ödemezsen sızdırırız' tehdidine geçti; böylece iyi yedeklenmiş kurum bile ödemeye zorlanabilir.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [23, 24, 26]
+    }
+  },
+  {
+    "id": "bsg-w09-q09",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "basic",
+    "question": "WannaCry (2017) kendi kendine yayılmak için hangi açığı kullandı?",
+    "choices": [
+      "EternalBlue adlı Windows SMB protokolü açığını",
+      "Siemens PLC yazılımındaki sıfırıncı gün açığını",
+      "E-posta ekindeki çift uzantılı (.txt.vbs) betiği",
+      "Tarayıcı eklentilerini sömüren bir sömürü kitini",
+      "fingerd ve sendmail servislerindeki açıkları"
+    ],
+    "correctIndex": 0,
+    "explanation": "WannaCry, EternalBlue SMB açığıyla ağ içinde ve internette kendi kendine yayıldı; Microsoft bu açığın yamasını (MS17-010) aylar önce yayımlamıştı.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [23, 24, 25, 26]
+    }
+  },
+  {
+    "id": "bsg-w09-q10",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "advanced",
+    "question": "Kaynağa göre WannaCry'daki öldürme anahtarı (kill switch) denetiminin varlığına dair en güçlü açıklama hangisidir?",
+    "choices": [
+      "MS17-010 yaması uygulanmış makineleri algılayıp onları atlamak istemesi",
+      "İnceleme ortamları her alan adına yanıt verdiği için izlendiğini sanıp susması",
+      "Araştırmacıların kullanması için koda kasıtlı bir arka kapı bırakılması",
+      "Aynı makineye ikinci kez bulaşıp kaynakları boşa tüketmeyi önlemek istemesi",
+      "Fidye ödendikten sonra saldırganın salgını uzaktan durdurabilmeyi istemesi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kaynak, denetimi sandbox sezgisiyle açıklar: zararlı, sabit alan adına bağlanabilirse izlendiğini varsayıp durur. Hutchins kayıtsız alan adını kaydedince bu anti-analiz mantığı tüm internet için tersine döndü.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [23, 24, 25, 26]
+    },
+    "clarificationAr": "الفكرة: بيئات التحليل ترد على أي دومين، فإذا نجح الاتصال يظن الفيروس أنه مراقَب فيتوقف؛ تسجيل الدومين جعل كل الأجهزة 'تنجح' فتوقف."
+  },
+  {
+    "id": "bsg-w09-q11",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "basic",
+    "question": "Lockheed Martin Siber Ölüm Zinciri'nde sömürü kodunun zararlı yükle birlikte makrolu bir Office belgesi gibi bir taşıyıcıya paketlendiği aşama hangisidir?",
+    "choices": [
+      "Teslim (Delivery)",
+      "Komuta-Kontrol (C2)",
+      "Kurulum (Installation)",
+      "Keşif (Reconnaissance)",
+      "Silahlandırma (Weaponization)"
+    ],
+    "correctIndex": 4,
+    "explanation": "Silahlandırma, sömürü ile yükün bir taşıyıcıya paketlenmesidir; teslim ise bu paketin oltalama e-postası, bağlantı veya USB ile kurbana ulaştırılmasıdır.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [26, 27, 28]
+    }
+  },
+  {
+    "id": "bsg-w09-q12",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "intermediate",
+    "question": "MITRE ATT&CK'teki 'taktik' ve 'teknik' kavramları için hangisi doğrudur?",
+    "choices": [
+      "Taktik hash ve IP gibi göstergeleri, teknik ise davranışları listeler",
+      "Taktik kullanılan aracı, teknik ise hedef kurumu tanımlar",
+      "Taktik yedi sıralı aşamadır, teknik onların kaba bir özetidir",
+      "Taktik bir şeyin niçin yapıldığını, teknik nasıl yapıldığını anlatır",
+      "Taktik tek bir olayı, teknik saldırının tüm yaşam döngüsünü kapsar"
+    ],
+    "correctIndex": 3,
+    "explanation": "ATT&CK'te taktik amacı (ör. Kalıcılık), teknik somut yöntemi (ör. T1547 başlangıçta otomatik çalıştırma) ifade eder. Yedi sıralı kaba aşama Kill Chain'e aittir.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [26, 27, 28]
+    }
+  },
+  {
+    "id": "bsg-w09-q13",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "basic",
+    "question": "'fatura.pdf' adlı bir dosyanın ilk iki baytı 0x4D 0x5A ('MZ') çıkıyor. Analist buradan hangi sonuca varır?",
+    "choices": [
+      "Dosyanın SHA-256 özeti bozulmuş demektir",
+      "Dosya bir Linux betiğidir ve Windows'ta çalışmaz",
+      "Dosya şifrelenmiş bir fidye notudur",
+      "Dosya sıkıştırılmış ama zararsız bir PDF belgesidir",
+      "Dosya PDF değil, bir Windows PE çalıştırılabiliridir"
+    ],
+    "correctIndex": 4,
+    "explanation": "Dosya türü uzantıya göre değil magic bytes'a göre belirlenir; Windows PE dosyaları 'MZ' (0x4D 0x5A) ile başlar, bu yüzden PDF uzantılı bir PE güçlü bir kırmızı bayraktır.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [28, 29, 30, 31, 32]
+    }
+  },
+  {
+    "id": "bsg-w09-q14",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "intermediate",
+    "question": "Statik analizde Shannon entropisiyle ilgili hangisi doğrudur?",
+    "choices": [
+      "Paketlenmiş dosyalar diğerlerine göre belirgin biçimde düşük entropi verir",
+      "Entropi 0–256 aralığında ölçülür ve 256 değeri verinin tam rastgele olduğunu gösterir",
+      "Yüksek entropi tek başına zararlı kanıtı değildir; meşru kurulumlar da sıkıştırılmış olabilir",
+      "Entropisi 7,5'i aşan her dosya başka bulguya gerek kalmadan kesin olarak zararlıdır",
+      "Sıradan metin ve makine kodu genellikle 7,5 bit/bayt'ın üzerinde bir entropi değeri verir"
+    ],
+    "correctIndex": 2,
+    "explanation": "Entropi 0–8 bit/bayt aralığındadır; metin/kod yaklaşık 4–6, sıkıştırılmış/şifreli veri 7,5'in üzerindedir. Yüksek entropi ancak alışılmadık bölüm adları, boş IAT ve anlamsız strings ile birleşince güçlü bir paketleme işaretidir.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [28, 29, 30, 31, 32]
+    }
+  },
+  {
+    "id": "bsg-w09-q15",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "intermediate",
+    "question": "Bir YARA kuralının condition bölümündeki `2 of ($not1, $not2, $uzanti)` ifadesinin temel amacı nedir?",
+    "choices": [
+      "Birden çok bağımsız kanıt arayarak yanlış pozitifleri azaltmak",
+      "Dosyanın bir PE başlığıyla başladığını doğrulamak",
+      "Büyük meşru kurulum paketlerini boyutlarına göre elemek",
+      "Taramayı alt klasörlere de yaymak",
+      "Metni UTF-16 (wide) kodlamasında da yakalamak"
+    ],
+    "correctIndex": 0,
+    "explanation": "'2 of (...)' tek bir dize yerine birkaç bağımsız kanıtın birlikte bulunmasını şart koşar ve tesadüfen bir metin içeren zararsız dosyanın işaretlenmesini önler. Boyut elemesi 'filesize', PE kontrolü '$mz at 0', alt klasör taraması '-r' ile yapılır.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [32, 33, 34]
+    }
+  },
+  {
+    "id": "bsg-w09-q16",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "basic",
+    "question": "Bir YARA kuralı hangi üç bölümden oluşur?",
+    "choices": [
+      "rule, match, action",
+      "import, section, export",
+      "meta, strings, condition",
+      "header, body, footer",
+      "source, filter, alert"
+    ],
+    "correctIndex": 2,
+    "explanation": "meta kuralın açıklamasını ve yazarını, strings aranacak dize ve bayt örüntülerini, condition ise eşleşme için gereken mantık koşulunu içerir.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [32, 33, 34]
+    }
+  },
+  {
+    "id": "bsg-w09-q17",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "intermediate",
+    "question": "Paketlenmiş bir zararlının gerçek davranışı dinamik analizde statik analize göre neden çok daha iyi görülür?",
+    "choices": [
+      "Çalışabilmek için kendini bellekte açmak (unpack) zorunda olduğu için",
+      "Sahte DNS servisleri paketin şifresini çözdüğü için",
+      "Dinamik analiz kodu derlenmeden önceki hâliyle okuduğu için",
+      "Sanal alan dosyanın hash'ini otomatik olarak değiştirdiği için",
+      "Paketleyiciler sanal makinelerde hiç çalışamadığı için"
+    ],
+    "correctIndex": 0,
+    "explanation": "Paketli zararlı icra anında kendini bellekte açmak zorundadır; bu yüzden statik analizi kör eden paketleme ve gizleme dinamik analizde büyük ölçüde aşılır.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [34, 35, 36, 37]
+    }
+  },
+  {
+    "id": "bsg-w09-q18",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "advanced",
+    "question": "Sanal alan raporundan düzenli ifadelerle (regex) otomatik IOC çıkarılmasıyla ilgili hangisi doğrudur?",
+    "choices": [
+      "Beyaz liste, görüldüğünde alarm üretilmesi gereken bilinen zararlı alan adlarını tutan bir listedir",
+      "Çıktı ham bir başlangıçtır; meşru adresleri de yakaladığından beyaz liste ve elle inceleme gerekir",
+      "Otomatik çıkarım küçük raporlarda yavaş kaldığından IOC'lerin elle toplanması önerilir",
+      "Çıkarılan IOC'ler yalnızca anlık engelleme içindir, geçmişe dönük avlanmada kullanılamaz",
+      "Desen eşleştirme yalnızca zararlı alan adlarını yakaladığı için elle gözden geçirme gereksizdir"
+    ],
+    "correctIndex": 1,
+    "explanation": "Regex, işletim sistemi güncelleme sunucuları gibi meşru adresleri de yakalar; beyaz liste bilinen iyi alan adlarını ayıklar ve analist sonucu elle gözden geçirir. IOC'ler ayrıca 'son 30 günde bu C2'ye kim ulaştı?' gibi retrospektif avlanmada da kullanılır.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [34, 35, 36, 37]
+    }
+  },
+  {
+    "id": "bsg-w09-q19",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "intermediate",
+    "question": "Tersine mühendislikle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "choices": [
+      "Dekompilasyon özgün kaynak kodu değişken adları ve yorumlarıyla birebir geri getirir",
+      "Ghidra, NSA tarafından 2019 yılında ücretsiz ve açık kaynak olarak yayımlanmıştır",
+      "Disassembly, ham makine kodunu insanın okuyabileceği assembly diline çevirir",
+      "Paketli kod çoğu zaman ancak çalışma anında veya bellek dökümünde görünür",
+      "Analist kritik ve güvenilmez noktalarda sözde-C'yi assembly üzerinden doğrular"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dekompilasyon C benzeri sözde-C üretir ama değişken adları, yorumlar ve özgün yapı derlemede kaybolduğu için kaynak kodu asla birebir geri getirmez.",
+    "source": {
+      "id": "bsg-w09-teori-1-360-397",
+      "slides": [37, 38]
+    }
+  },
+  {
+    "id": "bsg-w09-q20",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "advanced",
+    "question": "Bir istihbarat beslemesi iki öğe veriyor: bilinen bir C2 sunucusunun IP adresi ve 'kısa sürede çok sayıda dosyanın yeniden adlandırılıp şifrelenmesi' örüntüsü. Hiç görülmemiş yeni bir fidye yazılımını hangisi daha iyi yakalar?",
+    "choices": [
+      "Davranış örüntüsü; IOA olduğu için IP veya hash değişse de aynı kalır",
+      "İkisi de eşittir; IOC ve IOA aynı kavramın iki adıdır",
+      "IP adresi; somut kanıt olduğu için davranıştan daha kalıcıdır",
+      "Davranış örüntüsü; IOC olduğu için geçmiş saldırının kanıtıdır",
+      "IP adresi; IOC olduğu için bilinmeyen zararlıları da yakalar"
+    ],
+    "correctIndex": 0,
+    "explanation": "IP adresi geçmişe dayalı somut bir IOC'dir ve yalnız o altyapı yeniden kullanılırsa işe yarar; 'çok dosyayı hızla şifreleme' bir IOA'dır ve yeni zararlıyı da yakalar.",
+    "source": {
+      "id": "bsg-w09-teori-1-398-447",
+      "slides": [1, 2, 3]
+    },
+    "clarificationAr": "IOC دليل ملموس من الماضي (IP، hash) فيلتقط المعروف فقط؛ IOA نمط سلوك/نية فيلتقط حتى البرمجيات الجديدة."
+  },
+  {
+    "id": "bsg-w09-q21",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "basic",
+    "question": "YARA ile Sigma arasındaki temel fark hangisidir?",
+    "choices": [
+      "YARA dosyalar, Sigma ise günlük (log) kayıtları için kural dilidir",
+      "Sigma tek bir üreticiye bağlıdır, YARA üretici-bağımsızdır",
+      "YARA yalnızca ağ trafiğini, Sigma yalnızca belleği tarar",
+      "YARA günlük kayıtları, Sigma ise dosyalar için kural dilidir",
+      "YARA bir veri modeli, Sigma ise bir aktarım protokolüdür"
+    ],
+    "correctIndex": 0,
+    "explanation": "YARA dosya içeriğindeki örüntüleri eşleştirir; Sigma günlükler için üretici-bağımsız bir dildir ve farklı SIEM/EDR ürünlerinin sorgu diline çevrilebilir. Veri modeli ve aktarım protokolü ise STIX ve TAXII'dir.",
+    "source": {
+      "id": "bsg-w09-teori-1-398-447",
+      "slides": [1, 2, 3]
+    }
+  },
+  {
+    "id": "bsg-w09-q22",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "intermediate",
+    "question": "İmza tabanlı antivirüsün dosyasız (fileless) zararlıya karşı yetersiz kalması ve EDR'nin bu boşluğu kapatması en doğru nasıl açıklanır?",
+    "choices": [
+      "Dosyasız zararlı şifrelidir; EDR şifre çözme anahtarını tahmin ederek açar",
+      "İmza veritabanı çok büyüktür; EDR imzaları sıkıştırarak taramayı belirgin biçimde hızlandırır",
+      "İmza tabanlı AV hash kullanmaz; EDR her dosyanın hash'ini daha sık hesaplar",
+      "Dosyasız zararlı yalnız ağda yaşar; EDR yalnızca güvenlik duvarı kurallarını okur",
+      "İmza bilinen dosyaları arar, dosyasız zararlı diske yazmaz; EDR davranış zincirini izler"
+    ],
+    "correctIndex": 4,
+    "explanation": "Dosyasız zararlı diske dosya yazmadığı için dosya imzasıyla yakalanamaz; ancak icra ettiği davranış iz bırakır ve EDR bu süreç zincirini (ör. Word → PowerShell → registry → şifreleme) izleyerek alarm üretir.",
+    "source": {
+      "id": "bsg-w09-teori-1-398-447",
+      "slides": [1, 2, 3]
+    }
+  },
+  {
+    "id": "bsg-w09-q23",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "basic",
+    "question": "Fidye çağında 3-2-1 yedekleme kuralına eklenen '+1' maddesi hangisidir?",
+    "choices": [
+      "Tüm kopyaların ağa bağlı ve sürekli senkronize olması",
+      "Verinin, asıl veri de dahil en az üç ayrı kopyasının bulunması",
+      "En az bir kopyanın tesis dışında, uzak bir konumda (offsite) tutulması",
+      "En az bir kopyanın çevrimdışı veya değiştirilemez (immutable) olması",
+      "Kopyaların disk ve bulut gibi iki farklı ortam türünde saklanması"
+    ],
+    "correctIndex": 3,
+    "explanation": "Çevrimdışı/değiştirilemez kopya, saldırgan canlı sistemleri şifrelerken yedeği de şifreleyemesin diye gereklidir. Tesis dışı kopya zaten klasik 3-2-1'deki '1'dir; sürekli senkronize ağ yedeği ise sahte güven verir.",
+    "source": {
+      "id": "bsg-w09-teori-1-398-447",
+      "slides": [4, 5, 6]
+    }
+  },
+  {
+    "id": "bsg-w09-q24",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "intermediate",
+    "question": "Olgun bir yama yönetimi süreciyle ilgili aşağıdakilerden hangisi yanlıştır?",
+    "choices": [
+      "Hangi sistemin hangi yamada olduğu bir envanterle sürekli izlenir",
+      "Kesinti olmasın diye yamalar test edilmeden tüm filoya aynı anda yayılır",
+      "Yama filoya yayılmadan önce bir test ortamında denenir",
+      "Açıklar ciddiyete göre önceliklendirilir; internete açık kritik sistemler önce gelir",
+      "Ne zaman yamalanacağı, sömürü ve kesinti maliyetleri tartılarak verilen bir risk kararıdır"
+    ],
+    "correctIndex": 1,
+    "explanation": "Olgun süreç yamayı önce test ortamında dener ve filoya kademeli yayar; önceliklendirme, envanter takibi ve risk kararı ise doğru uygulamalardır.",
+    "source": {
+      "id": "bsg-w09-teori-1-398-447",
+      "slides": [4, 5, 6]
+    }
+  },
+  {
+    "id": "bsg-w09-q25",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "intermediate",
+    "question": "Bir örnek, otomatik sanal alanda kısa bir koşu boyunca hiçbir şüpheli davranış göstermedi. Kaynağa göre doğru yaklaşım hangisidir?",
+    "choices": [
+      "Statik analizi tümüyle atlayıp aynı kısa sanal alan koşusunu birkaç kez tekrarlamak",
+      "Örneği temiz kabul edip karantinadan çıkarmak ve dağıtıma izin vermek",
+      "Gerçek davranışı görmek için örneği gerçek ağa bağlı kişisel makinede çalıştırmak",
+      "Doğrulama için dosyayı herkese açık bir çevrimiçi tarama servisine yüklemek",
+      "Statik bulgularla birleştirmek; zararlı sanal alanı fark edip bilerek uyuyor olabilir"
+    ],
+    "correctIndex": 4,
+    "explanation": "'Sessiz kaldı' diye zararsız ilan etmek yaygın bir hatadır; birçok zararlı sanal alanı fark edip uyur. Dosyayı çevrimiçi servise yüklemek ve yalıtılmamış ortamda çalıştırmak da kaynağın saydığı diğer hatalardır.",
+    "source": {
+      "id": "bsg-w09-teori-1-398-447",
+      "slides": [6]
+    }
+  },
+  {
+    "id": "bsg-w09-q26",
+    "courseId": "information-systems-security",
+    "topicId": "week-09",
+    "difficulty": "advanced",
+    "question": "Savunan yalnızca bir zararlının SHA-256 hash'ini engelledi; saldırgan ertesi gün az çabayla engeli aştı. Kalıcı üstünlük için savunanın neye yatırım yapması gerekir?",
+    "choices": [
+      "Daha sık güncellenen, daha büyük bir hash listesine",
+      "C2 IP adreslerinin güvenlik duvarında engellenmesine",
+      "Zararlı alan adlarının DNS süzgecinde kara listeye alınmasına",
+      "Dosyanın çevrimiçi tarama servislerine yüklenip imza beklenmesine",
+      "Saldırganın TTP'lerini hedefleyen davranışsal (IOA) tespite"
+    ],
+    "correctIndex": 4,
+    "explanation": "Hash Acı Piramidi'nin en altındadır; tek bayt değişikliği onu boşa çıkarır. IP ve alan adı da kolay değiştirilir; saldırganı en çok 'acıtan' piramidin tepesindeki TTP'lerdir.",
+    "source": {
+      "id": "bsg-w09-teori-1-398-447",
+      "slides": [7, 8, 9, 10, 11]
+    },
+    "clarificationAr": "هرم الألم: الهاش في الأسفل (أسهل تغيير)، وTTP في القمة (الأغلى على المهاجم)، لذا الاستثمار في كشف السلوك."
+  }
+]

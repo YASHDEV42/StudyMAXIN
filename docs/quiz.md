@@ -90,3 +90,23 @@ The database quiz exposes a `Kitap soruları` practice mode using five choices
 Some chapter 3 book topics (WAL, MVCC, 2PC, consensus, HA/DR) go beyond the
 first six lecture decks; these questions explicitly identify that boundary in
 their explanations or Arabic clarification.
+
+## Information Systems Security multiple-choice bank
+
+The trainer is also available at `/tr/quiz/information-systems-security/` and
+`/ar/quiz/information-systems-security/`, with one topic file per course week
+in `content/quiz/information-systems-security/`. This is a **326-question
+Turkish five-choice bank** (A–E): weeks 1–12 have 22–30 questions each and the
+short-summary weeks 13–14 have 8 each. Every question has one answer, a Turkish
+explanation and, for some tricky items, an Arabic clarification.
+
+The questions were written from the published StudyMAXIN Turkish lessons and
+cheat sheets for this course, not from a fresh reading of the private theory
+PDFs. Each question cites the physical pages of the theory notes that its lesson
+cites, and the audit ledger `docs/bsg-quiz-audit.json` records the lesson as
+`studymaxin-teaching` evidence with a link to that lesson. The trainer shows
+these citations as pages and links back to the lesson in the current locale.
+A few items rest on passages that the lessons mark "Ek açıklama (kaynak dışı)".
+
+Weekly practice uses the existing topic mode (one topic per week); the 60-question
+mock samples across all fourteen weeks in proportion to the bank.
